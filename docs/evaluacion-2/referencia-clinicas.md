@@ -2,7 +2,7 @@
 
 Paso 118 del plan. La hace el autor leyendo los documentos de `ejemplos/grande-clinicas-veterinarias/`, **sin mirar ningún catálogo ni backlog generado**. Sirve para medir la cobertura del catálogo y del backlog en el paso 120 (SOL solo, Kimi solo y Concilia).
 
-**Hecha por:** el autor, el 26-11-2026. Claude comprobó después, contra los documentos y sin mirar salidas de los modelos, que cada línea es cierta y que el formato se lee bien; no añadió ni quitó funcionalidades, y el único cambio (F09, la prioridad sin decidir, como dice G15) lo decidió el autor.
+**Hecha por:** Claude Code, el 26-11-2026, con la guía que el autor le pasó (solo los documentos, sin mirar salidas de los modelos). Otra sesión de Claude comprobó después, contra los documentos, que cada línea es cierta y que el formato se lee bien; no añadió ni quitó funcionalidades, y su único cambio en la lista (F09, la prioridad sin decidir, como dice G15) lo aprobó el autor. **Revisión exhaustiva del autor:** pendiente (decisión del 26-11-2026); se hace leyendo todo el proyecto, antes del paso 120, y cada cambio se anota en «Revisión del autor», al final, con su motivo.
 
 ## Cómo se escribe
 
@@ -102,7 +102,9 @@ F80 · Reasignar en bloque las citas de un veterinario y avisar a los clientes a
 F81 · Dar una cita seguida para varias mascotas · 20-taller-agenda-y-citas.vtt  
 F82 · Consultar la agenda y las fichas del día sin conexión · 21-requisitos-tecnicos-y-seguridad.pdf  
 
-## Notas del autor
+## Notas de la lista
+
+<!-- Las escribió Claude Code al hacer la lista. Las del autor, al revisarla, van en «Revisión del autor», al final. -->
 
 - **Salen 82 líneas, más de las 40–60 previstas.** El proyecto es grande y, con la regla del botón, el menú o lo automático, cada documento añade funciones propias. Para no pasarme más, he juntado en una sola línea:
   - las pantallas con el proceso al que sirven: la pantalla de turno va con la sala de espera (F08) y la nota de traspaso de turno con la hoja de hospitalización (F23);
@@ -144,3 +146,7 @@ F82 · Consultar la agenda y las fichas del día sin conexión · 21-requisitos-
   - tiene 72 diagnósticos y «Otro (texto libre)», pero en la reunión con veterinarios (03) se habla de «unos 300»;
   - los cinco diagnósticos de exóticos tienen la misma lista de especies («conejo, hurón, reptil»), aunque cada uno es de una sola especie, como el insulinoma del hurón;
   - no hay ningún diagnóstico de aves, aunque Huellas Centro las atiende.
+
+## Revisión del autor
+
+<!-- Pendiente. Cada cambio en una línea: qué se cambia (línea añadida, quitada o modificada), por qué y en qué documento se ve. Al terminar, una línea final: «Revisado por el autor el DD-MM-AAAA: N líneas sin cambios, N modificadas, N añadidas y N quitadas». -->

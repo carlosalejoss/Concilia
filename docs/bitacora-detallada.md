@@ -4058,3 +4058,16 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Resultado:** 75 funcionalidades en la cobertura y 26 trampas (15 resueltas, 4 abiertas, 6 huecos y 1 fuera de alcance; antes, 14, 5, 6 y 1). La hoja de cobertura del 120 tendrá 450 filas (unas 2–3 horas del autor). El script compila.
 - **Docs:** `docs/evaluacion-2/referencia.md` con el bloque en palabras sencillas; plan, CLAUDE.md, trazabilidad y punto 23 de la memoria. El autor cerró el 133 el 17-11-2026.
 - **Pendiente:** que el autor cierre el 118; después, el 134 (PURE en inglés), con el coste estimado antes de lanzar y la decisión sobre un documento más de PURE.
+
+## 26-11-2026, 11:01 (sesión, hito 27, paso 118: corrección de quién hizo la referencia)
+
+- **Corrección, a petición del autor:** la entrada de las 10:12 y el commit del paso 118 decían que la referencia la había hecho el autor a mano. **No fue así:** la hizo Claude Code, en otra sesión a la que el autor pasó la guía paso a paso que Claude había escrito para él (solo los documentos, sin mirar salidas de los modelos). Esta sesión la comprobó después contra los documentos, con los cuatro retoques que aprobó el autor. La entrada anterior se deja como estaba; esta la corrige.
+- **Decisión del autor (26-11-2026):** contarlo tal como fue y hacer una revisión exhaustiva propia, leyendo todo el proyecto de clínicas y revisando cada línea de la lista y de las dos tablas, con cada cambio anotado y su motivo. **Motivo:** con la IA se gana completitud y precisión al hacer la lista; con su revisión, el criterio humano sobre esa completitud.
+- **Opinión de Claude:** la decisión es la correcta, y el motivo es defendible (anotación asistida por IA con verificación humana). En la memoria hay que contar también sus límites:
+  - el tutor advirtió de que una referencia con IA da menos confianza;
+  - documentos, trampas y lista son todos de Claude, aunque Claude no sea ninguno de los modelos evaluados;
+  - existe el riesgo de anclaje.
+
+  Y lo que los compensa: la revisión registrada, la lectura completa del autor, el PURE extra con requisitos escritos por personas (SPRAT, propuesto) y un posible segundo revisor. Recomendado: decírselo al tutor, que había entendido que la referencia se hacía a mano.
+- **Qué hay que repetir:** nada. Los pasos 134 (en marcha), 135, 119 y 121 no usan la referencia; el 120 sí, y sus hojas se generan con la versión revisada. Condición: el autor termina la revisión antes de ver salidas de los modelos de clínicas.
+- **Corregido** en `docs/evaluacion-2/referencia.md` (reescrito), `referencia-clinicas.md` (cabecera, notas y una sección «Revisión del autor» vacía), las líneas «Revisado por…» de `ejemplos/README.md`, README, plan (el 118 vuelve a `[ ]` hasta la revisión), CLAUDE.md, trazabilidad y los puntos 22 y 23 de la memoria (compila).

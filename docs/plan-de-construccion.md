@@ -41,7 +41,7 @@ Plan por hitos, con una web mínima operativa desde el hito 1. Cada hito termina
 - **Hito 25 cerrado por el autor (13-11-2026)** con el backlog de Kimi pendiente de la v0.14 (paso 143).
 - **Hito 26 en curso:** pasos 126 (el aviso de un par «mismo» separado dice en qué elemento está el otro), 138 (la duración real de cada repetición) 139 (la «lectura relacionada» en el código) 140 (los textos de la plataforma en el idioma del proyecto) 141 (la marca de las historias que juntan varias de una propuesta) hechos el 13-11-2026. Del 142, el código y sus tests, el mismo día.
 - **Hito 27 en curso:** paso 133 hecho el 17-11-2026 (versión congelada, etiqueta `evaluacion-2`, `docs/evaluacion-2/version.md`). El hito 26 lo cerró el autor el 16-11-2026, con el 143.
-- **Paso 118 hecho (26-11-2026):** la referencia del autor (`docs/evaluacion-2/referencia.md`): 82 funcionalidades, 75 sin las de fuera de alcance; G13, G15, G17 y G25 corregidas; I2-1, I2-2 e I2-3 corregidas. El autor cerró el 133 el 17-11-2026.
+- **Paso 118 (26-11-2026):** la referencia (`docs/evaluacion-2/referencia.md`), preparada por Claude Code con la guía para el autor y comprobada por Claude: 82 funcionalidades, 75 sin las de fuera de alcance; G13, G15, G17 y G25 corregidas; I2-1, I2-2 e I2-3 corregidas. **Falta la revisión exhaustiva del autor** (decisión del 26-11-2026), antes del paso 120. El autor cerró el 133 el 17-11-2026.
 - **Siguiente:** el paso 134 (PURE en inglés), cuando el autor cierre el 118, con su coste estimado antes de lanzar.
 
 ### Lo que queda, en orden
@@ -73,7 +73,7 @@ Lista única de todo lo pendiente, para no dejarse nada. Cada paso del plan tien
 **Hito 27, evaluación 2** (en este orden):
 
 15. ~~**133,** congelar la versión (`evaluacion-2`), con los hitos 25 y 26 terminados~~ (hecho el 17-11-2026).
-16. ~~**118,** la referencia del autor: revisar las trampas y hacer la lista de funcionalidades. No depende del modelo~~ (hecho el 26-11-2026).
+16. **118,** la referencia: revisar las trampas y hacer la lista de funcionalidades. No depende del modelo. Preparada por Claude Code y comprobada por Claude el 26-11-2026; **falta la revisión exhaustiva del autor**, que tiene que terminar antes de las hojas del paso 120.
 17. **134,** el flujo con el documento de PURE, en inglés, con el nuevo B (repite el 105).
 18. **135,** AQUSA y `vale-ears` sobre lo del 134 (repite el 104).
 19. **119,** las 9 ejecuciones de clínicas.
@@ -1276,11 +1276,13 @@ Decidido por el autor el 10-11-2026: una evaluación nueva, desde cero, con el m
     - el modelo y el proveedor de cada papel;
     - los umbrales y `Catalog:MaxParallelLots`;
     - la versión de Claude Code.
-- [x] 118. La referencia del autor (instrucciones en el hito 23). No depende del modelo. Hecho el 26-11-2026 (`docs/evaluacion-2/referencia.md`).
-  - **Lista de funcionalidades** (`docs/evaluacion-2/referencia-clinicas.md`): 82, de las que 75 cuentan en la cobertura. Las 7 marcadas «(fuera de alcance)» no cuentan, porque un catálogo que las deja fuera hace bien; `un-solo-modelo.cs` las quita de la hoja (autor, como recomendaba Claude).
+- [ ] 118. La referencia (instrucciones en el hito 23). No depende del modelo. Preparada el 26-11-2026 (`docs/evaluacion-2/referencia.md`).
+  - **Quién (corregido el 26-11-2026, autor):** la hizo Claude Code, en otra sesión, con la guía paso a paso que Claude escribió para el autor (solo los documentos, sin mirar salidas de los modelos). Esta sesión de Claude la comprobó contra los documentos, sin añadir ni quitar funcionalidades, con cuatro retoques que aprobó el autor. La primera versión de los documentos decía que la había hecho el autor a mano: no era cierto, y se corrigió el mismo día.
+  - **Revisión exhaustiva del autor (pendiente):** lee todo el proyecto de clínicas, revisa cada línea de la lista y de las dos tablas y anota cada cambio con su motivo (en «Revisión del autor» de `referencia-clinicas.md` y debajo de cada tabla). Tiene que terminar **antes de ver salidas de los modelos de clínicas**, es decir, antes de las hojas del paso 120. Los pasos 134, 135, 119 y 121 no usan la referencia: un cambio no obliga a repetirlos.
+  - **Motivo del autor:** con la IA se gana completitud y precisión al hacer la lista; con su revisión, el criterio humano sobre esa completitud. En la memoria se cuenta así, con sus límites (el tutor advirtió de que una referencia con IA da menos confianza; documentos, trampas y lista son de Claude; riesgo de anclaje) y con lo que los compensa (cambios registrados, el PURE extra con requisitos escritos por personas y, si se hace, un segundo revisor).
+  - **Lista de funcionalidades** (`docs/evaluacion-2/referencia-clinicas.md`): 82, de las que 75 cuentan en la cobertura; las 7 marcadas «(fuera de alcance)» no cuentan, y `un-solo-modelo.cs` las quita de la hoja (autor, como recomendaba Claude).
   - **Trampas:** G13 pasa a resuelta y G17 a hueco; G15 y G25, descripción completada. Quedan 15 resueltas, 4 abiertas, 6 huecos y 1 fuera de alcance.
-  - **Segunda iteración:** I2-1, I2-2 e I2-3 corregidas por el autor.
-  - **Revisión:** Claude lo comprobó todo contra los documentos, sin mirar salidas de los modelos, y no añadió ni quitó funcionalidades. Los cuatro retoques los aprobó el autor.
+  - **Segunda iteración:** I2-1, I2-2 e I2-3 corregidas por Claude Code.
 - [ ] 134. **El flujo con el documento de PURE, en inglés** (repite el 105, con el mismo documento y el mismo protocolo: sin editar, sugerencias aprobadas y la primera opción en las decisiones del cliente).
   - Resultados en `docs/evaluacion-2/pure.md`, comparados con `docs/evaluacion/pure.md`.
   - El mockup es de SOL y no cambia con B: se genera solo si el autor lo aprueba, por su coste.

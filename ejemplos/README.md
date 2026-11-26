@@ -114,7 +114,7 @@ Como en un proyecto real, los documentos no siempre coinciden. Esta lista es la 
 | G25 | Depósito del 50 % al ingresar | Protocolo de urgencias: 50 % del presupuesto estimado, salvo plan Senior o aseguradora con convenio, y se descuenta de la factura final. CU-07: el cliente puede pagar el depósito desde la app, sin porcentaje. | — |
 | G26 | Programa de puntos | Reunión con gerencia: para el año siguiente. | Fuera de alcance |
 
-Revisado por el autor el 26-11-2026: G13, las fotos también están en el protocolo de urgencias y en CU-06, que las dan por buenas como opcionales, así que sí se resuelve; G15, CU-02 recoge la petición del correo como huecos preferentes en la app, no como prioridad en la lista de espera; G25, el depósito también aparece en CU-07 (pago desde la app); G17 pasa de «No» a «—», porque no hay contradicción que preguntar: solo el documento de sistemas lo pide, y con claridad, como G23 a G25; el resto, sin cambios. Comprobado por Claude contra los documentos (sin mirar salidas de los modelos); los cambios de G15 (CU-03 no menciona la prioridad) y G17 los decidió el autor.
+Revisado por Claude Code el 26-11-2026, a petición del autor y con su guía (pendiente de la revisión exhaustiva del autor): G13, las fotos también están en el protocolo de urgencias y en CU-06, que las dan por buenas como opcionales, así que sí se resuelve; G15, CU-02 recoge la petición del correo como huecos preferentes en la app, no como prioridad en la lista de espera; G25, el depósito también aparece en CU-07 (pago desde la app); G17 pasa de «No» a «—», porque no hay contradicción que preguntar: solo el documento de sistemas lo pide, y con claridad, como G23 a G25; el resto, sin cambios. Comprobado después por otra sesión de Claude contra los documentos (sin mirar salidas de los modelos); los cambios de G15 (CU-03 no menciona la prioridad) y G17 los aprobó el autor.
 
 ## Grande: segunda iteración
 
@@ -161,7 +161,7 @@ Las respuestas que se citan son las del proyecto de clínicas de la v0.11 («Cli
 | I2-17 | Plan Adulto | Acta: se confirman las mismas condiciones. | Nada: coincide con G2 resuelto | — |
 | I2-18 | Jaula de aislamiento y disponibilidad | Veterinarios y auditoría repiten lo que ya se decidió (P-036 y P-039). | Nada | — |
 
-Revisado por el autor el 26-11-2026: I2-1, la teleconsulta sí choca: la especificación deja fuera de alcance el chat y la videoconsulta; I2-2, los pedidos desde la app sí chocan: la especificación deja fuera de alcance la tienda en línea; I2-3, el acta dice que Huellas Puerto tendrá peluquería, que hasta ahora era solo de Montaña; el resto, sin cambios.
+Revisado por Claude Code el 26-11-2026, a petición del autor y con su guía (pendiente de la revisión exhaustiva del autor): I2-1, la teleconsulta sí choca: la especificación deja fuera de alcance el chat y la videoconsulta; I2-2, los pedidos desde la app sí chocan: la especificación deja fuera de alcance la tienda en línea; I2-3, el acta dice que Huellas Puerto tendrá peluquería, que hasta ahora era solo de Montaña; el resto, sin cambios.
 
 ## Cómo se generaron
 
