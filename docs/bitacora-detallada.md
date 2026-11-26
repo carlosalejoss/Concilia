@@ -4084,3 +4084,9 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Docs:** `docs/evaluacion-2/pure.md` y `pure/` (Word, PDF, Gherkin, CSV, mockup y respuestas); costes regenerados; plan, CLAUDE.md, trazabilidad, README y punto 24 de la memoria (compila).
 - **Go tras el paso:** quedan 2,02 $ de Kimi en las 5 horas, 6,52 $ en la semana y 8,50 $ en el mes.
 - **Pendiente:** que el autor cierre el 134; el 135 (antes, el autor lanza `metricas-externas.cs extraer`); SPRAT (preguntas y catálogo), con su coste antes de lanzar; la revisión de la referencia por el autor, antes del 120.
+
+## 26-11-2026, 12:01 (sesión, hito 27: cierre del 134 y cómo seguir con la revisión del 118)
+
+- **El autor cerró el 134** y confirmó SPRAT (`2004 - sprat.pdf`) como documento extra de PURE.
+- **Aislamiento de la sesión que hizo el 118 (autor):** se abrió Claude Code en una carpeta nueva con solo `docs/` y `ejemplos/`, sin el resto del repositorio ni `data/`. Matiz de Claude: `docs/` incluye salidas de modelos de clínicas de pruebas anteriores (`docs/resultados-paso-116/salidas/`, `docs/calibracion-embeddings/`), así que el aislamiento no basta para afirmar que no vio ninguna. El registro de esa sesión dice qué ficheros leyó: Claude propone comprobarlo, con permiso del autor.
+- **Opciones planteadas al autor para seguir con su revisión del 118 pendiente:** parar todo; seguir con todo menos el 120; o, la recomendada, hacer solo lo que no toca clínicas (135 y SPRAT) y parar antes del 119 hasta que termine la revisión. Pendiente su decisión.
