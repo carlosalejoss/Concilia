@@ -1,0 +1,9 @@
+{
+  "P-001": "The release covers the database and priority-1/2 UAM, SSM, FRE and RACAF features, including the Ponder editor interface, plus only the priority-3 GSM, ADM or RS prerequisites needed to make them work. Other priority-3 work, including LC, P3P, the P3P/EPAL sections and Ponder-to-Alloy translation, is deferred unless a dependency is explicitly promoted into this release.",
+  "P-002": "Legal Compliance is limited to providing the trial version of SPRAT; it does not assess privacy policies against legislation.",
+  "P-033": "The exact trial limit and which entities count are still to be decided by the client. The limit applies per user. Reaching it blocks only new entries, while existing entries remain readable and editable.",
+  "P-035": "The allowed purpose and recipient vocabularies, retention durations or categories, and consent states and defaults are still to be decided by the client. Preferences on a data type also apply to its subordinate types and objects, and an explicit object preference overrides the inherited one.",
+  "P-041": "The supported P3P standard version, the accepted user-preference document format, and the data-item usage fields and acceptance/rejection preference rules to extract are still to be decided by the client. Unsupported inputs produce an explicit error.",
+  "P-045": "The log retention period is still to be decided by the client. Access to the logs is limited to administrators, and failed logins and reads are recorded in addition to add, edit and delete actions. Historical entries are protected against ordinary alteration or deletion, and log viewing and export are audited.",
+  "P-046": "The peak concurrent users, repository sizes, response-time targets for searches, comparisons, readability calculations and RACAF flow analysis, and the availability target are still to be decided by the client."
+}

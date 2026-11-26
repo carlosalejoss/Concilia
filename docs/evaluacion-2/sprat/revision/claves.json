@@ -1,0 +1,1477 @@
+{
+  "proyecto": "PURE · sprat (evaluación 2)",
+  "trabajo": "0f20d346-5b80-4698-9bff-1cdeadf0d6e4",
+  "fecha": "26-11-2026 12:26",
+  "cobertura": {
+    "1": {
+      "requisito": "FR-GSM 2",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.613
+    },
+    "2": {
+      "requisito": "FR-ADM 7",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-038",
+      "similitud": 0.522
+    },
+    "3": {
+      "requisito": "FR-GSM 4",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-031",
+      "similitud": 0.643
+    },
+    "4": {
+      "requisito": "FR-RACAF 4",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-080",
+      "similitud": 0.59
+    },
+    "5": {
+      "requisito": "FR-RACAF 1",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-064",
+      "similitud": 0.575
+    },
+    "6": {
+      "requisito": "FR-GSM 4",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-045",
+      "similitud": 0.651
+    },
+    "7": {
+      "requisito": "FR-GSM 15",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-044",
+      "similitud": 0.659
+    },
+    "8": {
+      "requisito": "FR-P3P 4",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-076",
+      "similitud": 0.609
+    },
+    "9": {
+      "requisito": "FR-RS 4",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-065",
+      "similitud": 0.663
+    },
+    "10": {
+      "requisito": "FR-RACAF 5",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RI-001",
+      "similitud": 0.533
+    },
+    "11": {
+      "requisito": "FR-UA 4",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-022",
+      "similitud": 0.53
+    },
+    "12": {
+      "requisito": "FR-GSM 14",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-043",
+      "similitud": 0.756
+    },
+    "13": {
+      "requisito": "FR-SSM 2",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-051",
+      "similitud": 0.807
+    },
+    "14": {
+      "requisito": "FR-RACAF 6",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-051",
+      "similitud": 0.653
+    },
+    "15": {
+      "requisito": "FR-GSM 10",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-038",
+      "similitud": 0.721
+    },
+    "16": {
+      "requisito": "FR-GSM 16",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-045",
+      "similitud": 0.74
+    },
+    "17": {
+      "requisito": "FR-ADM 3",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-020",
+      "similitud": 0.756
+    },
+    "18": {
+      "requisito": "FR-GSM 8",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-064",
+      "similitud": 0.617
+    },
+    "19": {
+      "requisito": "FR-ADM 3",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-026",
+      "similitud": 0.765
+    },
+    "20": {
+      "requisito": "FR-GSM 20",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-052",
+      "similitud": 0.735
+    },
+    "21": {
+      "requisito": "FR-RS 5",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-062",
+      "similitud": 0.59
+    },
+    "22": {
+      "requisito": "FR-GSM 10",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-044",
+      "similitud": 0.774
+    },
+    "23": {
+      "requisito": "FR-SSM 2",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-058",
+      "similitud": 0.773
+    },
+    "24": {
+      "requisito": "FR-GSM 20",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-056",
+      "similitud": 0.744
+    },
+    "25": {
+      "requisito": "FR-P3P 4",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-071",
+      "similitud": 0.554
+    },
+    "26": {
+      "requisito": "FR-SSM 7",
+      "prioridad": "2",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.578
+    },
+    "27": {
+      "requisito": "FR-UA 1",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-027",
+      "similitud": 0.656
+    },
+    "28": {
+      "requisito": "FR-RS 3",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-064",
+      "similitud": 0.704
+    },
+    "29": {
+      "requisito": "FR-RACAF 14",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RI-001",
+      "similitud": 0.609
+    },
+    "30": {
+      "requisito": "FR-GSM 7",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-035",
+      "similitud": 0.622
+    },
+    "31": {
+      "requisito": "FR-ADM 1",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-016",
+      "similitud": 0.727
+    },
+    "32": {
+      "requisito": "FR-UA 2",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-007",
+      "similitud": 0.696
+    },
+    "33": {
+      "requisito": "FR-SSM 3",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-059",
+      "similitud": 0.722
+    },
+    "34": {
+      "requisito": "FR-UA 3",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RI-001",
+      "similitud": 0.67
+    },
+    "35": {
+      "requisito": "FR-P3P 1",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-038",
+      "similitud": 0.512
+    },
+    "36": {
+      "requisito": "FR-RACAF 9",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-075",
+      "similitud": 0.524
+    },
+    "37": {
+      "requisito": "FR-RACAF 5",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-072",
+      "similitud": 0.549
+    },
+    "38": {
+      "requisito": "FR-RS 3",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-069",
+      "similitud": 0.732
+    },
+    "39": {
+      "requisito": "FR-SSM 1",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-051",
+      "similitud": 0.591
+    },
+    "40": {
+      "requisito": "FR-GSM 1",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-048",
+      "similitud": 0.578
+    },
+    "41": {
+      "requisito": "FR-ADM 5",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-032",
+      "similitud": 0.666
+    },
+    "42": {
+      "requisito": "FR-GSM 7",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-048",
+      "similitud": 0.608
+    },
+    "43": {
+      "requisito": "FR-RACAF 3",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-074",
+      "similitud": 0.563
+    },
+    "44": {
+      "requisito": "FR-GSM 12",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.667
+    },
+    "45": {
+      "requisito": "FR-GSM 17",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-060",
+      "similitud": 0.613
+    },
+    "46": {
+      "requisito": "FR-GSM 18",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.474
+    },
+    "47": {
+      "requisito": "FR-RACAF 10",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-077",
+      "similitud": 0.553
+    },
+    "48": {
+      "requisito": "FR-GSM 20",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-062",
+      "similitud": 0.704
+    },
+    "49": {
+      "requisito": "FR-UA 1",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-030",
+      "similitud": 0.669
+    },
+    "50": {
+      "requisito": "FR-GSM 19",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RI-001",
+      "similitud": 0.413
+    },
+    "51": {
+      "requisito": "FR-P3P 1",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-034",
+      "similitud": 0.53
+    },
+    "52": {
+      "requisito": "FR-GSM 9",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-038",
+      "similitud": 0.592
+    },
+    "53": {
+      "requisito": "FR-RS 4",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-068",
+      "similitud": 0.713
+    },
+    "54": {
+      "requisito": "FR-P3P 3",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-038",
+      "similitud": 0.542
+    },
+    "55": {
+      "requisito": "FR-GSM 16",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-064",
+      "similitud": 0.7
+    },
+    "56": {
+      "requisito": "FR-GSM 22",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-029",
+      "similitud": 0.512
+    },
+    "57": {
+      "requisito": "FR-RACAF 3",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-081",
+      "similitud": 0.615
+    },
+    "58": {
+      "requisito": "FR-GSM 12",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-042",
+      "similitud": 0.701
+    },
+    "59": {
+      "requisito": "FR-SSM 6",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-056",
+      "similitud": 0.805
+    },
+    "60": {
+      "requisito": "FR-RACAF 12",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-076",
+      "similitud": 0.551
+    },
+    "61": {
+      "requisito": "FR-RACAF 1",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-051",
+      "similitud": 0.572
+    },
+    "62": {
+      "requisito": "FR-RACAF 8",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-076",
+      "similitud": 0.585
+    },
+    "63": {
+      "requisito": "FR-RACAF 7",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-076",
+      "similitud": 0.694
+    },
+    "64": {
+      "requisito": "FR-RACAF 1",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-032",
+      "similitud": 0.565
+    },
+    "65": {
+      "requisito": "FR-ADM 7",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RNF-011",
+      "similitud": 0.574
+    },
+    "66": {
+      "requisito": "NFR-UAM 3",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-005",
+      "similitud": 0.585
+    },
+    "67": {
+      "requisito": "FR-RACAF 12",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-072",
+      "similitud": 0.589
+    },
+    "68": {
+      "requisito": "FR-GSM 14",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-051",
+      "similitud": 0.643
+    },
+    "69": {
+      "requisito": "FR-GSM 3",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-050",
+      "similitud": 0.738
+    },
+    "70": {
+      "requisito": "FR-GSM 10",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-049",
+      "similitud": 0.783
+    },
+    "71": {
+      "requisito": "NFR-UAM 2",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RNF-001",
+      "similitud": 0.672
+    },
+    "72": {
+      "requisito": "FR-RACAF 7",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-081",
+      "similitud": 0.709
+    },
+    "73": {
+      "requisito": "FR-ADM 5",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-035",
+      "similitud": 0.697
+    },
+    "74": {
+      "requisito": "FR-GSM 2",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-049",
+      "similitud": 0.602
+    },
+    "75": {
+      "requisito": "FR-SSM 7",
+      "prioridad": "2",
+      "propuesta": "A",
+      "mas_parecido": "RF-056",
+      "similitud": 0.584
+    },
+    "76": {
+      "requisito": "FR-GSM 8",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-069",
+      "similitud": 0.639
+    },
+    "77": {
+      "requisito": "FR-SSM 1",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-080",
+      "similitud": 0.625
+    },
+    "78": {
+      "requisito": "FR-RACAF 5",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-080",
+      "similitud": 0.571
+    },
+    "79": {
+      "requisito": "FR-RACAF 8",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-074",
+      "similitud": 0.595
+    },
+    "80": {
+      "requisito": "FR-UA 2",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-031",
+      "similitud": 0.712
+    },
+    "81": {
+      "requisito": "FR-GSM 5",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.63
+    },
+    "82": {
+      "requisito": "FR-P3P 2",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-076",
+      "similitud": 0.584
+    },
+    "83": {
+      "requisito": "FR-GSM 6",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-032",
+      "similitud": 0.79
+    },
+    "84": {
+      "requisito": "FR-UA 3",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RI-001",
+      "similitud": 0.669
+    },
+    "85": {
+      "requisito": "FR-ADM 5",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-022",
+      "similitud": 0.724
+    },
+    "86": {
+      "requisito": "FR-P3P 3",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-037",
+      "similitud": 0.546
+    },
+    "87": {
+      "requisito": "FR-P3P 4",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-069",
+      "similitud": 0.55
+    },
+    "88": {
+      "requisito": "FR-SSM 5",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-056",
+      "similitud": 0.722
+    },
+    "89": {
+      "requisito": "FR-UA 1",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-009",
+      "similitud": 0.661
+    },
+    "90": {
+      "requisito": "FR-GSM 21",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-032",
+      "similitud": 0.461
+    },
+    "91": {
+      "requisito": "FR-RACAF 9",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-083",
+      "similitud": 0.569
+    },
+    "92": {
+      "requisito": "NFR-UAM 1",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-022",
+      "similitud": 0.524
+    },
+    "93": {
+      "requisito": "FR-GSM 13",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-039",
+      "similitud": 0.708
+    },
+    "94": {
+      "requisito": "FR-GSM 18",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.464
+    },
+    "95": {
+      "requisito": "FR-RS 4",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-063",
+      "similitud": 0.685
+    },
+    "96": {
+      "requisito": "FR-SSM 4",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-061",
+      "similitud": 0.685
+    },
+    "97": {
+      "requisito": "FR-GSM 6",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-045",
+      "similitud": 0.62
+    },
+    "98": {
+      "requisito": "FR-GSM 22",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RI-001",
+      "similitud": 0.496
+    },
+    "99": {
+      "requisito": "FR-RACAF 10",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-082",
+      "similitud": 0.586
+    },
+    "100": {
+      "requisito": "FR-RACAF 11",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-013",
+      "similitud": 0.513
+    },
+    "101": {
+      "requisito": "FR-ADM 6",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-016",
+      "similitud": 0.665
+    },
+    "102": {
+      "requisito": "NFR-UAM 1",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-011",
+      "similitud": 0.562
+    },
+    "103": {
+      "requisito": "FR-GSM 17",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-046",
+      "similitud": 0.779
+    },
+    "104": {
+      "requisito": "FR-ADM 4",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-018",
+      "similitud": 0.721
+    },
+    "105": {
+      "requisito": "FR-P3P 5",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-069",
+      "similitud": 0.558
+    },
+    "106": {
+      "requisito": "FR-ADM 1",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-029",
+      "similitud": 0.736
+    },
+    "107": {
+      "requisito": "FR-ADM 4",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-028",
+      "similitud": 0.69
+    },
+    "108": {
+      "requisito": "SR 1",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-077",
+      "similitud": 0.624
+    },
+    "109": {
+      "requisito": "FR-RS 2",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-063",
+      "similitud": 0.549
+    },
+    "110": {
+      "requisito": "FR-RACAF 8",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-081",
+      "similitud": 0.599
+    },
+    "111": {
+      "requisito": "FR-GSM 19",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RI-001",
+      "similitud": 0.428
+    },
+    "112": {
+      "requisito": "FR-GSM 14",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-055",
+      "similitud": 0.649
+    },
+    "113": {
+      "requisito": "FR-UA 2",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-028",
+      "similitud": 0.701
+    },
+    "114": {
+      "requisito": "FR-RACAF 11",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-001",
+      "similitud": 0.451
+    },
+    "115": {
+      "requisito": "FR-FRE 1",
+      "prioridad": "2",
+      "propuesta": "A",
+      "mas_parecido": "RF-071",
+      "similitud": 0.789
+    },
+    "116": {
+      "requisito": "FR-RACAF 6",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-080",
+      "similitud": 0.745
+    },
+    "117": {
+      "requisito": "FR-GSM 8",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-037",
+      "similitud": 0.591
+    },
+    "118": {
+      "requisito": "FR-RACAF 14",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RI-001",
+      "similitud": 0.593
+    },
+    "119": {
+      "requisito": "FR-SSM 3",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-059",
+      "similitud": 0.688
+    },
+    "120": {
+      "requisito": "FR-SSM 5",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-052",
+      "similitud": 0.712
+    },
+    "121": {
+      "requisito": "FR-GSM 11",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.663
+    },
+    "122": {
+      "requisito": "FR-SSM 3",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-055",
+      "similitud": 0.672
+    },
+    "123": {
+      "requisito": "FR-SSM 6",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-062",
+      "similitud": 0.702
+    },
+    "124": {
+      "requisito": "FR-GSM 9",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-048",
+      "similitud": 0.596
+    },
+    "125": {
+      "requisito": "FR-RACAF 4",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-067",
+      "similitud": 0.546
+    },
+    "126": {
+      "requisito": "FR-ADM 6",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-028",
+      "similitud": 0.631
+    },
+    "127": {
+      "requisito": "FR-GSM 4",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-042",
+      "similitud": 0.627
+    },
+    "128": {
+      "requisito": "NFR-UAM 3",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RNF-002",
+      "similitud": 0.625
+    },
+    "129": {
+      "requisito": "FR-ADM 1",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-032",
+      "similitud": 0.744
+    },
+    "130": {
+      "requisito": "FR-RACAF 3",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-076",
+      "similitud": 0.601
+    },
+    "131": {
+      "requisito": "FR-RACAF 14",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RI-001",
+      "similitud": 0.593
+    },
+    "132": {
+      "requisito": "FR-RACAF 10",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-075",
+      "similitud": 0.538
+    },
+    "133": {
+      "requisito": "FR-GSM 19",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-048",
+      "similitud": 0.439
+    },
+    "134": {
+      "requisito": "NFR-UAM 2",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RNF-001",
+      "similitud": 0.63
+    },
+    "135": {
+      "requisito": "FR-GSM 7",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-051",
+      "similitud": 0.628
+    },
+    "136": {
+      "requisito": "FR-GSM 5",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.628
+    },
+    "137": {
+      "requisito": "FR-GSM 12",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.66
+    },
+    "138": {
+      "requisito": "FR-RACAF 11",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-002",
+      "similitud": 0.461
+    },
+    "139": {
+      "requisito": "FR-RS 5",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-064",
+      "similitud": 0.612
+    },
+    "140": {
+      "requisito": "FR-RACAF 6",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-060",
+      "similitud": 0.628
+    },
+    "141": {
+      "requisito": "FR-RACAF 9",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-077",
+      "similitud": 0.556
+    },
+    "142": {
+      "requisito": "FR-SSM 6",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-052",
+      "similitud": 0.802
+    },
+    "143": {
+      "requisito": "FR-SSM 7",
+      "prioridad": "2",
+      "propuesta": "B",
+      "mas_parecido": "RF-049",
+      "similitud": 0.578
+    },
+    "144": {
+      "requisito": "FR-ADM 6",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-031",
+      "similitud": 0.63
+    },
+    "145": {
+      "requisito": "FR-P3P 5",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-076",
+      "similitud": 0.606
+    },
+    "146": {
+      "requisito": "FR-ADM 3",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-029",
+      "similitud": 0.765
+    },
+    "147": {
+      "requisito": "FR-RACAF 12",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-081",
+      "similitud": 0.569
+    },
+    "148": {
+      "requisito": "FR-FRE 1",
+      "prioridad": "2",
+      "propuesta": "unión",
+      "mas_parecido": "RF-066",
+      "similitud": 0.774
+    },
+    "149": {
+      "requisito": "FR-UA 3",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RI-001",
+      "similitud": 0.67
+    },
+    "150": {
+      "requisito": "FR-GSM 9",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-052",
+      "similitud": 0.606
+    },
+    "151": {
+      "requisito": "FR-SSM 4",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-060",
+      "similitud": 0.691
+    },
+    "152": {
+      "requisito": "FR-FRE 1",
+      "prioridad": "2",
+      "propuesta": "B",
+      "mas_parecido": "RF-053",
+      "similitud": 0.734
+    },
+    "153": {
+      "requisito": "NFR-UAM 2",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RNF-001",
+      "similitud": 0.631
+    },
+    "154": {
+      "requisito": "NFR-UAM 1",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-005",
+      "similitud": 0.565
+    },
+    "155": {
+      "requisito": "SR 1",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-084",
+      "similitud": 0.597
+    },
+    "156": {
+      "requisito": "FR-GSM 22",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-032",
+      "similitud": 0.522
+    },
+    "157": {
+      "requisito": "FR-SSM 2",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-055",
+      "similitud": 0.814
+    },
+    "158": {
+      "requisito": "FR-RACAF 2",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-072",
+      "similitud": 0.683
+    },
+    "159": {
+      "requisito": "FR-GSM 18",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-039",
+      "similitud": 0.476
+    },
+    "160": {
+      "requisito": "FR-GSM 11",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-042",
+      "similitud": 0.705
+    },
+    "161": {
+      "requisito": "FR-RS 1",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-067",
+      "similitud": 0.63
+    },
+    "162": {
+      "requisito": "FR-GSM 15",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-001",
+      "similitud": 0.569
+    },
+    "163": {
+      "requisito": "FR-LC 1",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-040",
+      "similitud": 0.459
+    },
+    "164": {
+      "requisito": "FR-UA 4",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-002",
+      "similitud": 0.468
+    },
+    "165": {
+      "requisito": "NFR-UAM 3",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-004",
+      "similitud": 0.574
+    },
+    "166": {
+      "requisito": "FR-RACAF 4",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-052",
+      "similitud": 0.577
+    },
+    "167": {
+      "requisito": "FR-RS 1",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-038",
+      "similitud": 0.58
+    },
+    "168": {
+      "requisito": "FR-GSM 21",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-029",
+      "similitud": 0.451
+    },
+    "169": {
+      "requisito": "FR-RACAF 13",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RI-001",
+      "similitud": 0.584
+    },
+    "170": {
+      "requisito": "FR-RS 2",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-065",
+      "similitud": 0.56
+    },
+    "171": {
+      "requisito": "FR-GSM 5",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-032",
+      "similitud": 0.67
+    },
+    "172": {
+      "requisito": "FR-GSM 13",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.671
+    },
+    "173": {
+      "requisito": "FR-GSM 3",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-052",
+      "similitud": 0.656
+    },
+    "174": {
+      "requisito": "FR-RACAF 13",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RI-001",
+      "similitud": 0.602
+    },
+    "175": {
+      "requisito": "FR-GSM 1",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-035",
+      "similitud": 0.639
+    },
+    "176": {
+      "requisito": "FR-RS 5",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-067",
+      "similitud": 0.711
+    },
+    "177": {
+      "requisito": "FR-RACAF 7",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-074",
+      "similitud": 0.673
+    },
+    "178": {
+      "requisito": "FR-SSM 1",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-058",
+      "similitud": 0.6
+    },
+    "179": {
+      "requisito": "FR-GSM 3",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-050",
+      "similitud": 0.758
+    },
+    "180": {
+      "requisito": "FR-RS 3",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-066",
+      "similitud": 0.66
+    },
+    "181": {
+      "requisito": "FR-RS 1",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-063",
+      "similitud": 0.567
+    },
+    "182": {
+      "requisito": "FR-P3P 2",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-071",
+      "similitud": 0.539
+    },
+    "183": {
+      "requisito": "FR-GSM 6",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-050",
+      "similitud": 0.645
+    },
+    "184": {
+      "requisito": "FR-UA 4",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-019",
+      "similitud": 0.504
+    },
+    "185": {
+      "requisito": "FR-GSM 17",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-050",
+      "similitud": 0.667
+    },
+    "186": {
+      "requisito": "FR-ADM 7",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-042",
+      "similitud": 0.543
+    },
+    "187": {
+      "requisito": "FR-SSM 5",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-062",
+      "similitud": 0.7
+    },
+    "188": {
+      "requisito": "FR-RACAF 13",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RI-001",
+      "similitud": 0.584
+    },
+    "189": {
+      "requisito": "FR-GSM 15",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-001",
+      "similitud": 0.576
+    },
+    "190": {
+      "requisito": "FR-RS 2",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-067",
+      "similitud": 0.576
+    },
+    "191": {
+      "requisito": "FR-ADM 4",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-031",
+      "similitud": 0.692
+    },
+    "192": {
+      "requisito": "FR-RACAF 2",
+      "prioridad": "1",
+      "propuesta": "B",
+      "mas_parecido": "RF-070",
+      "similitud": 0.674
+    },
+    "193": {
+      "requisito": "FR-P3P 2",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-069",
+      "similitud": 0.542
+    },
+    "194": {
+      "requisito": "FR-SSM 4",
+      "prioridad": "1",
+      "propuesta": "unión",
+      "mas_parecido": "RF-057",
+      "similitud": 0.671
+    },
+    "195": {
+      "requisito": "FR-ADM 2",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-019",
+      "similitud": 0.644
+    },
+    "196": {
+      "requisito": "FR-GSM 16",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-060",
+      "similitud": 0.706
+    },
+    "197": {
+      "requisito": "FR-P3P 1",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-037",
+      "similitud": 0.536
+    },
+    "198": {
+      "requisito": "FR-GSM 2",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.624
+    },
+    "199": {
+      "requisito": "FR-GSM 13",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-065",
+      "similitud": 0.676
+    },
+    "200": {
+      "requisito": "FR-ADM 2",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-028",
+      "similitud": 0.619
+    },
+    "201": {
+      "requisito": "FR-LC 1",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-026",
+      "similitud": 0.442
+    },
+    "202": {
+      "requisito": "FR-P3P 5",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-071",
+      "similitud": 0.562
+    },
+    "203": {
+      "requisito": "FR-RACAF 2",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-077",
+      "similitud": 0.682
+    },
+    "204": {
+      "requisito": "FR-GSM 1",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-052",
+      "similitud": 0.59
+    },
+    "205": {
+      "requisito": "FR-LC 1",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-037",
+      "similitud": 0.456
+    },
+    "206": {
+      "requisito": "FR-GSM 11",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-061",
+      "similitud": 0.655
+    },
+    "207": {
+      "requisito": "FR-ADM 2",
+      "prioridad": "3",
+      "propuesta": "A",
+      "mas_parecido": "RF-031",
+      "similitud": 0.625
+    },
+    "208": {
+      "requisito": "SR 1",
+      "prioridad": "1",
+      "propuesta": "A",
+      "mas_parecido": "RF-089",
+      "similitud": 0.624
+    },
+    "209": {
+      "requisito": "FR-P3P 3",
+      "prioridad": "3",
+      "propuesta": "unión",
+      "mas_parecido": "RF-034",
+      "similitud": 0.542
+    },
+    "210": {
+      "requisito": "FR-GSM 21",
+      "prioridad": "3",
+      "propuesta": "B",
+      "mas_parecido": "RF-018",
+      "similitud": 0.438
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Consumo de los modelos
 
-Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 11:47, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
+Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 12:28, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
 
 **Cómo leer las cifras:**
 - **Todo lo que se ha ejecutado,** también los experimentos y los intentos fallidos: todo cuenta en el límite.
@@ -14,15 +14,15 @@ Un solo límite para toda la cuenta (comprobado con la consola de OpenCode el 12
 
 | Ventana | Desde | Se reinicia | Usado | Queda | Queda, en dólares de cada modelo |
 | --- | --- | --- | --- | --- | --- |
-| Mes | 11-11 00:00 | 11-12 00:00 | 43 %*† | 57 % | kimi-k3.1-pro 8,50 $, gemini-4-argon 16,99 $, claude-haiku-5-5 8,50 $ |
-| Semana | 23-11 01:00 | 30-11 01:00 | 13 % | 87 % | kimi-k3.1-pro 6,52 $, gemini-4-argon 13,05 $, claude-haiku-5-5 6,52 $ |
-| 5 horas | 26-11 10:26 | 26-11 15:26 | 33 % | 67 % | kimi-k3.1-pro 2,02 $, gemini-4-argon 4,05 $, claude-haiku-5-5 2,02 $ |
+| Mes | 11-11 00:00 | 11-12 00:00 | 47 %*† | 53 % | kimi-k3.1-pro 7,95 $, gemini-4-argon 15,90 $, claude-haiku-5-5 7,95 $ |
+| Semana | 23-11 01:00 | 30-11 01:00 | 20 % | 80 % | kimi-k3.1-pro 5,98 $, gemini-4-argon 11,95 $, claude-haiku-5-5 5,98 $ |
+| 5 horas | 26-11 10:26 | 26-11 15:26 | 51 % | 49 % | kimi-k3.1-pro 1,48 $, gemini-4-argon 2,95 $, claude-haiku-5-5 1,48 $ |
 
 Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descuento de Argon):
 
 | Modelo | Mes | Semana | 5 horas |
 | --- | --- | --- | --- |
-| kimi-k3.1-pro | 4,76 $ | 0,98 $ | 0,98 $ |
+| kimi-k3.1-pro | 5,31 $ | 1,52 $ | 1,52 $ |
 | gemini-4-argon | 3,44 $ | 0,00 $ | 0,00 $ |
 | claude-haiku-5-5 | 0,02 $ | 0,00 $ | 0,00 $ |
 
@@ -35,10 +35,10 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 | Proveedor | Modelo | Ejecuciones | Tokens de entrada | Tokens de salida | De ellos, leídos de la caché | Coste (USD) | A precio completo (USD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | suscripción del autor | claude-sonnet-5-5 | 5 | ≥ 2.459.131 | ≥ 644.901 | — | sin precio | sin precio |
-| pasarela | SS - GPT-6-SOL | 522 | 67.196.012* | 9.746.382* | 3.798.998 | 225,02* | 231,86* |
+| pasarela | SS - GPT-6-SOL | 527 | 67.746.864* | 9.829.692* | 4.173.759 | 226,28* | 233,79* |
 | pasarela | SS - GPT-6.1-SOL | 15 | ≥ 5.819.406 | ≥ 312.408 | — | ≥ 14,76 | ≥ 14,76 |
 | pasarela | SS - GPT-6-LUNA | 111 | ≥ 14.408.431 | ≥ 2.111.683 | 50.155 | ≥ 2,49 | ≥ 2,50 |
-| OpenCode Go (suscripción) | kimi-k3.1-pro | 11 | 1.084.940* | 288.530* | 165.474 | 4,76* | 5,06* |
+| OpenCode Go (suscripción) | kimi-k3.1-pro | 13 | 1.232.468* | 320.158* | 200.674 | 5,31* | 5,67* |
 | OpenCode Go (suscripción) | gemini-4-argon | 5 | 237.264* | 137.861* | 62.784 | 3,47* | 3,71* |
 | OpenCode Go (suscripción) | claude-haiku-5-5 | 1 | 42.258 | 5.704 | 24.162 | 0,02 | 0,04 |
 
@@ -48,6 +48,7 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 
 | Proyecto | Tareas | Pasarela (USD) | OpenCode Go (USD) | Total (USD) | A precio completo (USD) | Última tarea |
 | --- | --- | --- | --- | --- | --- | --- |
+| PURE · sprat (evaluación 2) | 3 | 1,26 | 0,55 | 1,81 | 2,55 | 26-11-2026 12:18 |
 | PURE · microcare (evaluación 2) | 5 | 9,75 | 0,98 | 10,73 | 13,91 | 26-11-2026 10:51 |
 | LasCuarenta | 34 | 22,41* | 0,44* | 22,85* | 23,53* | 19-11-2026 17:26 |
 | PURE · prueba en inglés (paso 133) | 1 | 0,38 | 0,16 | 0,54 | 0,77 | 16-11-2026 14:16 |
@@ -72,6 +73,21 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 ## 4. Cada tarea, por proyecto
 
 De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuenta también los intentos repetidos.
+
+### PURE · sprat (evaluación 2)
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 26-11-2026 12:18 | Catálogo (`0f20d346`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 86.088 | 14.530 | 0,22 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 215.339 | 24.644 | 0,38 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 76.661 | 17.050 | 0,32 |
+| | **Total de la tarea** | | | | | 3 | **378.088** | **56.224** | **0,93** |
+| 26-11-2026 12:14 | Sugerencias de respuesta (`d42598b8`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 76.171 | 16.629 | 0,24 |
+| | **Total de la tarea** | | | | | 1 | **76.171** | **16.629** | **0,24** |
+| 26-11-2026 12:09 | Preguntas (`37f5731e`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 45.539 | 10.039 | 0,15 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 127.715 | 17.468 | 0,27 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 70.867 | 14.578 | 0,22 |
+| | **Total de la tarea** | | | | | 3 | **244.121** | **42.085** | **0,64** |
 
 ### PURE · microcare (evaluación 2)
 

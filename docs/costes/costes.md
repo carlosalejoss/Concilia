@@ -1,6 +1,6 @@
 # Coste en tiempo y en dinero
 
-Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 11:47, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
+Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 12:28, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
 
 **Cómo leer las cifras:**
 - **Tokens:** los que da Claude Code al terminar cada ejecución. Una ejecución que la plataforma detuvo antes del final no tiene dato y se **estima** a partir de su consola (paso 95; error en `estimador.md`). Las cifras con estimación llevan `*`; las que tienen ejecuciones sin dato ni estimación son un mínimo y llevan `≥`.
@@ -171,6 +171,10 @@ Solo los trabajos del flujo, no los experimentos (los nuevos arbitrajes y la ron
 | PURE · microcare (evaluación 2) | Backlog | 1 | 497.392 | 82.113 | 1,22 | 1,82 | 9 |
 | PURE · microcare (evaluación 2) | Mockup | 1 | 1.993.974 | 553.530 | 7,74 | 9,52 | 54 |
 | **PURE · microcare (evaluación 2)** | **Total** | 5 | **3.185.915** | **753.754** | **10,73** | **13,91** | **76** |
+| PURE · sprat (evaluación 2) | Preguntas | 1 | 244.121 | 42.085 | 0,64 | 0,91 | 5 |
+| PURE · sprat (evaluación 2) | Sugerencias de respuesta | 1 | 76.171 | 16.629 | 0,24 | 0,32 | 3 |
+| PURE · sprat (evaluación 2) | Catálogo | 1 | 378.088 | 56.224 | 0,93 | 1,32 | 6 |
+| **PURE · sprat (evaluación 2)** | **Total** | 3 | **698.380** | **114.938** | **1,81** | **2,55** | **14** |
 
 ## 4. Antes y después: la misma fase con distintas versiones del prompt
 
