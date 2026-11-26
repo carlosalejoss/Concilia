@@ -1,6 +1,6 @@
 # Coste en tiempo y en dinero
 
-Generado por `scripts/evaluacion/costes.cs` el 16-11-2026 14:55, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
+Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 11:47, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
 
 **Cómo leer las cifras:**
 - **Tokens:** los que da Claude Code al terminar cada ejecución. Una ejecución que la plataforma detuvo antes del final no tiene dato y se **estima** a partir de su consola (paso 95; error en `estimador.md`). Las cifras con estimación llevan `*`; las que tienen ejecuciones sin dato ni estimación son un mínimo y llevan `≥`.
@@ -135,12 +135,12 @@ Solo los trabajos del flujo, no los experimentos (los nuevos arbitrajes y la ron
 | ReservaSalas analista | Catálogo | 1 | 109.161 | 43.419 | 0,39 | 0,39 | 6 |
 | ReservaSalas analista | Backlog | 1 | 90.908 | 29.944 | 0,33 | 0,33 | 3 |
 | **ReservaSalas analista** | **Total** | 5 | **332.909** | **96.133** | **1,11** | **1,11** | **12** |
-| LasCuarenta | Preguntas | 13 | 5.540.125 | 302.863 | 9,96 | 9,96 | 41 |
+| LasCuarenta | Preguntas | 14 | 6.233.704* | 322.004* | 10,86* | 11,54* | 57 |
 | LasCuarenta | Sugerencias de respuesta | 17 | 2.734.809 | 20.274 | 5,67 | 5,67 | 9 |
 | LasCuarenta | Catálogo | 1 | 478.052* | 86.892* | 1,32* | 1,32* | 8 |
 | LasCuarenta | Backlog | 1 | 316.922 | 62.776 | 0,88 | 0,88 | 5 |
 | LasCuarenta | Mockup | 1 | 878.448 | 235.456 | 4,11 | 4,11 | 17 |
-| **LasCuarenta** | **Total** | 33 | **9.948.356*** | **708.261*** | **21,95*** | **21,95*** | **80** |
+| **LasCuarenta** | **Total** | 34 | **10.641.935*** | **727.402*** | **22,85*** | **23,53*** | **96** |
 | Clínicas SOL 6 | Preguntas | 1 | 420.028 | 51.106 | 1,01 | 1,01 | 8 |
 | Clínicas SOL 6 | Sugerencias de respuesta | 1 | 145.805 | 13.000 | 0,42 | 0,42 | 2 |
 | Clínicas SOL 6 | Catálogo | 4 | 2.126.971* | 430.522* | 8,31* | 9,15* | 87 |
@@ -165,6 +165,12 @@ Solo los trabajos del flujo, no los experimentos (los nuevos arbitrajes y la ron
 | **Clínicas B Argon** | **Total** | 2 | **459.989*** | **64.895*** | **1,50*** | **2,03*** | **11** |
 | PURE · prueba en inglés (paso 133) | Preguntas | 1 | 199.622 | 37.440 | 0,54 | 0,77 | 6 |
 | **PURE · prueba en inglés (paso 133)** | **Total** | 1 | **199.622** | **37.440** | **0,54** | **0,77** | **6** |
+| PURE · microcare (evaluación 2) | Preguntas | 1 | 219.891 | 35.330 | 0,53 | 0,79 | 5 |
+| PURE · microcare (evaluación 2) | Sugerencias de respuesta | 1 | 64.753 | 9.895 | 0,16 | 0,23 | 2 |
+| PURE · microcare (evaluación 2) | Catálogo | 1 | 409.905 | 72.886 | 1,08 | 1,55 | 6 |
+| PURE · microcare (evaluación 2) | Backlog | 1 | 497.392 | 82.113 | 1,22 | 1,82 | 9 |
+| PURE · microcare (evaluación 2) | Mockup | 1 | 1.993.974 | 553.530 | 7,74 | 9,52 | 54 |
+| **PURE · microcare (evaluación 2)** | **Total** | 5 | **3.185.915** | **753.754** | **10,73** | **13,91** | **76** |
 
 ## 4. Antes y después: la misma fase con distintas versiones del prompt
 

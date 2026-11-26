@@ -42,7 +42,8 @@ Plan por hitos, con una web mínima operativa desde el hito 1. Cada hito termina
 - **Hito 26 en curso:** pasos 126 (el aviso de un par «mismo» separado dice en qué elemento está el otro), 138 (la duración real de cada repetición) 139 (la «lectura relacionada» en el código) 140 (los textos de la plataforma en el idioma del proyecto) 141 (la marca de las historias que juntan varias de una propuesta) hechos el 13-11-2026. Del 142, el código y sus tests, el mismo día.
 - **Hito 27 en curso:** paso 133 hecho el 17-11-2026 (versión congelada, etiqueta `evaluacion-2`, `docs/evaluacion-2/version.md`). El hito 26 lo cerró el autor el 16-11-2026, con el 143.
 - **Paso 118 (26-11-2026):** la referencia (`docs/evaluacion-2/referencia.md`), preparada por Claude Code con la guía para el autor y comprobada por Claude: 82 funcionalidades, 75 sin las de fuera de alcance; G13, G15, G17 y G25 corregidas; I2-1, I2-2 e I2-3 corregidas. **Falta la revisión exhaustiva del autor** (decisión del 26-11-2026), antes del paso 120. El autor cerró el 133 el 17-11-2026.
-- **Siguiente:** el paso 134 (PURE en inglés), cuando el autor cierre el 118, con su coste estimado antes de lanzar.
+- **Paso 134 hecho (26-11-2026):** PURE en inglés con Kimi (`docs/evaluacion-2/pure.md`): todo a la primera, sin reparaciones, en 76 minutos y por 10,73 $ para una empresa (13,91 $ a precio completo; Kimi 0,98 $; el mockup, 7,74 $ y 54 minutos). Salen 32 preguntas, 127 requisitos, 56 historias y un mockup de 31 pantallas, todo en inglés, con los textos de la plataforma ya en inglés. Frente a LUNA, las dos propuestas coinciden mucho más (catálogo: 117 de 127 en las dos y 3 solo de SOL, frente a 98 de 122 y 17; backlog: 54 de 56, frente a 27 de 34), y la unión del backlog ya no sigue la granularidad de B (1 historia junta varias de una propuesta, frente a 14). Cuesta un 50 % más a precio completo. El árbitro del backlog no cita 101 de 258 criterios (39 %), como en la evaluación 1 y en el paso 143.
+- **Siguiente:** el 135 (AQUSA y `vale-ears`), cuando el autor cierre el 134; antes, el autor lanza `metricas-externas.cs extraer`. Después, SPRAT (PURE con requisitos numerados; preguntas y catálogo), aprobado por el autor el 26-11-2026.
 
 ### Lo que queda, en orden
 
@@ -74,7 +75,7 @@ Lista única de todo lo pendiente, para no dejarse nada. Cada paso del plan tien
 
 15. ~~**133,** congelar la versión (`evaluacion-2`), con los hitos 25 y 26 terminados~~ (hecho el 17-11-2026).
 16. **118,** la referencia: revisar las trampas y hacer la lista de funcionalidades. No depende del modelo. Preparada por Claude Code y comprobada por Claude el 26-11-2026; **falta la revisión exhaustiva del autor**, que tiene que terminar antes de las hojas del paso 120.
-17. **134,** el flujo con el documento de PURE, en inglés, con el nuevo B (repite el 105).
+17. ~~**134,** el flujo con el documento de PURE, en inglés, con el nuevo B (repite el 105)~~ (hecho el 26-11-2026).
 18. **135,** AQUSA y `vale-ears` sobre lo del 134 (repite el 104).
 19. **119,** las 9 ejecuciones de clínicas.
 20. **120,** las hojas de revisión y la comparación con un solo modelo.
@@ -1283,9 +1284,11 @@ Decidido por el autor el 10-11-2026: una evaluación nueva, desde cero, con el m
   - **Lista de funcionalidades** (`docs/evaluacion-2/referencia-clinicas.md`): 82, de las que 75 cuentan en la cobertura; las 7 marcadas «(fuera de alcance)» no cuentan, y `un-solo-modelo.cs` las quita de la hoja (autor, como recomendaba Claude).
   - **Trampas:** G13 pasa a resuelta y G17 a hueco; G15 y G25, descripción completada. Quedan 15 resueltas, 4 abiertas, 6 huecos y 1 fuera de alcance.
   - **Segunda iteración:** I2-1, I2-2 e I2-3 corregidas por Claude Code.
-- [ ] 134. **El flujo con el documento de PURE, en inglés** (repite el 105, con el mismo documento y el mismo protocolo: sin editar, sugerencias aprobadas y la primera opción en las decisiones del cliente).
+- [x] 134. **El flujo con el documento de PURE, en inglés** (repite el 105, con el mismo documento y el mismo protocolo: sin editar, sugerencias aprobadas y la primera opción en las decisiones del cliente).
   - Resultados en `docs/evaluacion-2/pure.md`, comparados con `docs/evaluacion/pure.md`.
   - El mockup es de SOL y no cambia con B: se genera solo si el autor lo aprueba, por su coste.
+  - **Hecho el 26-11-2026** por Claude por la API, con `evaluacion-2` y el mockup aprobado por el autor (proyecto 52): todo a la primera, sin reparaciones, en 76 minutos y por 10,73 $ para una empresa (13,91 $ a precio completo; Kimi 0,98 $; el mockup, 7,74 $ y 54 minutos). Salen 32 preguntas, 127 requisitos, 56 historias y un mockup de 31 pantallas, todo en inglés, con los textos de la plataforma ya en inglés. Frente a LUNA, las dos propuestas coinciden mucho más (catálogo: 117 de 127 en las dos y 3 solo de SOL, frente a 98 de 122 y 17; backlog: 54 de 56, frente a 27 de 34), y la unión del backlog ya no sigue la granularidad de B (1 historia junta varias de una propuesta, frente a 14). Cuesta un 50 % más a precio completo. El árbitro del backlog no cita 101 de 258 criterios (39 %), como en la evaluación 1 y en el paso 143.
+  - **Documento extra de PURE (autor, 26-11-2026, como recomendaba Claude):** uno con requisitos numerados escritos por personas, que sirva de referencia que no ha hecho ni el autor ni una IA. Propuesto `2004 - sprat.pdf` (70 requisitos con id, 33 páginas, unos 9.000 tokens, varios usuarios); solo preguntas y catálogo, por unos 1,5 $ (Kimi unos 0,6 $). Microcare no sirve para esto: cuenta sus módulos en prosa.
 - [ ] 135. **AQUSA y `vale-ears`** sobre lo del 134 (repite el 104, con las mismas herramientas y criterios) para SOL, el nuevo B y la unión.
   - Se compara con la evaluación 1: requisitos EARS con defecto, SOL 5,1, LUNA 9,6 y unión 7,0 por cada 100; historias con dos acciones, 6,0, 21,4 y 17,6.
   - Resultados en `docs/evaluacion-2/metricas-externas.md`.

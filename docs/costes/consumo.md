@@ -1,6 +1,6 @@
 # Consumo de los modelos
 
-Generado por `scripts/evaluacion/costes.cs` el 16-11-2026 14:55, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
+Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 11:47, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
 
 **Cómo leer las cifras:**
 - **Todo lo que se ha ejecutado,** también los experimentos y los intentos fallidos: todo cuenta en el límite.
@@ -14,15 +14,15 @@ Un solo límite para toda la cuenta (comprobado con la consola de OpenCode el 12
 
 | Ventana | Desde | Se reinicia | Usado | Queda | Queda, en dólares de cada modelo |
 | --- | --- | --- | --- | --- | --- |
-| Mes | 11-11 00:00 | 11-12 00:00 | 34 %*† | 66 % | kimi-k3.1-pro 9,91 $, gemini-4-argon 19,83 $, claude-haiku-5-5 9,91 $ |
-| Semana | 16-11 01:00 | 23-11 01:00 | 12 %* | 88 % | kimi-k3.1-pro 6,58 $, gemini-4-argon 13,17 $, claude-haiku-5-5 6,58 $ |
-| 5 horas | 16-11 13:19 | 16-11 18:19 | 31 %* | 69 % | kimi-k3.1-pro 2,08 $, gemini-4-argon 4,17 $, claude-haiku-5-5 2,08 $ |
+| Mes | 11-11 00:00 | 11-12 00:00 | 43 %*† | 57 % | kimi-k3.1-pro 8,50 $, gemini-4-argon 16,99 $, claude-haiku-5-5 8,50 $ |
+| Semana | 23-11 01:00 | 30-11 01:00 | 13 % | 87 % | kimi-k3.1-pro 6,52 $, gemini-4-argon 13,05 $, claude-haiku-5-5 6,52 $ |
+| 5 horas | 26-11 10:26 | 26-11 15:26 | 33 % | 67 % | kimi-k3.1-pro 2,02 $, gemini-4-argon 4,05 $, claude-haiku-5-5 2,02 $ |
 
 Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descuento de Argon):
 
 | Modelo | Mes | Semana | 5 horas |
 | --- | --- | --- | --- |
-| kimi-k3.1-pro | 3,34 $ | 0,92 $ | 0,92 $ |
+| kimi-k3.1-pro | 4,76 $ | 0,98 $ | 0,98 $ |
 | gemini-4-argon | 3,44 $ | 0,00 $ | 0,00 $ |
 | claude-haiku-5-5 | 0,02 $ | 0,00 $ | 0,00 $ |
 
@@ -35,11 +35,11 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 | Proveedor | Modelo | Ejecuciones | Tokens de entrada | Tokens de salida | De ellos, leídos de la caché | Coste (USD) | A precio completo (USD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | suscripción del autor | claude-sonnet-5-5 | 5 | ≥ 2.459.131 | ≥ 644.901 | — | sin precio | sin precio |
-| pasarela | SS - GPT-6-SOL | 481 | 63.726.326* | 9.046.195* | 1.724.874 | 214,81* | 217,91* |
+| pasarela | SS - GPT-6-SOL | 522 | 67.196.012* | 9.746.382* | 3.798.998 | 225,02* | 231,86* |
 | pasarela | SS - GPT-6.1-SOL | 15 | ≥ 5.819.406 | ≥ 312.408 | — | ≥ 14,76 | ≥ 14,76 |
 | pasarela | SS - GPT-6-LUNA | 111 | ≥ 14.408.431 | ≥ 2.111.683 | 50.155 | ≥ 2,49 | ≥ 2,50 |
+| OpenCode Go (suscripción) | kimi-k3.1-pro | 11 | 1.084.940* | 288.530* | 165.474 | 4,76* | 5,06* |
 | OpenCode Go (suscripción) | gemini-4-argon | 5 | 237.264* | 137.861* | 62.784 | 3,47* | 3,71* |
-| OpenCode Go (suscripción) | kimi-k3.1-pro | 7 | 675.132* | 215.822* | 93.410 | 3,34* | 3,51* |
 | OpenCode Go (suscripción) | claude-haiku-5-5 | 1 | 42.258 | 5.704 | 24.162 | 0,02 | 0,04 |
 
 «De ellos, leídos de la caché»: solo las ejecuciones desde el paso 128, que lo guardan aparte.
@@ -48,6 +48,8 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 
 | Proyecto | Tareas | Pasarela (USD) | OpenCode Go (USD) | Total (USD) | A precio completo (USD) | Última tarea |
 | --- | --- | --- | --- | --- | --- | --- |
+| PURE · microcare (evaluación 2) | 5 | 9,75 | 0,98 | 10,73 | 13,91 | 26-11-2026 10:51 |
+| LasCuarenta | 34 | 22,41* | 0,44* | 22,85* | 23,53* | 19-11-2026 17:26 |
 | PURE · prueba en inglés (paso 133) | 1 | 0,38 | 0,16 | 0,54 | 0,77 | 16-11-2026 14:16 |
 | Clínicas B Kimi | 6 | 7,78* | 2,51* | 10,29* | 12,03* | 16-11-2026 13:19 |
 | Clínicas SOL 6.1 | 8 | 19,24* | — | 19,24* | 19,24* | 16-11-2026 13:02 |
@@ -56,7 +58,6 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 | ReservaSalas humo Haiku | 1 | 0,12 | 0,02 | 0,14 | 0,20 | 11-11-2026 13:25 |
 | ReservaSalas humo Argon | 1 | 0,10 | 0,45 | 0,54 | 0,60 | 11-11-2026 13:19 |
 | ReservaSalas humo Kimi | 1 | 0,11 | 0,07 | 0,18 | 0,24 | 11-11-2026 13:14 |
-| LasCuarenta | 33 | 21,95* | — | 21,95* | 21,95* | 09-11-2026 10:29 |
 | ReservaSalas analista | 5 | 1,11 | — | 1,11 | 1,11 | 05-11-2026 11:58 |
 | PURE · microcare | 5 | 9,29 | — | 9,29 | 9,29 | 04-11-2026 09:43 |
 | PURE PEPPOL VCD (paso 123) | 3 | ≥ 2,24 | — | ≥ 2,24 | ≥ 2,24 | 04-11-2026 08:10 |
@@ -71,6 +72,132 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 ## 4. Cada tarea, por proyecto
 
 De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuenta también los intentos repetidos.
+
+### PURE · microcare (evaluación 2)
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 26-11-2026 10:51 | Mockup (`77d1e40e`) | válido | Mockup | SS - GPT-6-SOL | pasarela | 32 | 1.993.974 | 553.530 | 7,74 |
+| | **Total de la tarea** | | | | | 32 | **1.993.974** | **553.530** | **7,74** |
+| 26-11-2026 10:41 | Backlog (`a225612f`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 80.863 | 21.395 | 0,30 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 337.122 | 29.971 | 0,47 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 79.407 | 30.747 | 0,45 |
+| | **Total de la tarea** | | | | | 3 | **497.392** | **82.113** | **1,22** |
+| 26-11-2026 10:34 | Catálogo (`fa639363`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 81.176 | 20.394 | 0,28 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 233.652 | 26.884 | 0,43 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 95.077 | 25.608 | 0,36 |
+| | **Total de la tarea** | | | | | 3 | **409.905** | **72.886** | **1,08** |
+| 26-11-2026 10:31 | Sugerencias de respuesta (`a4cc5079`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 64.753 | 9.895 | 0,16 |
+| | **Total de la tarea** | | | | | 1 | **64.753** | **9.895** | **0,16** |
+| 26-11-2026 10:26 | Preguntas (`d826dfda`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 50.284 | 8.873 | 0,13 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 125.279 | 16.032 | 0,24 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 44.328 | 10.425 | 0,16 |
+| | **Total de la tarea** | | | | | 3 | **219.891** | **35.330** | **0,53** |
+
+### LasCuarenta
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 19-11-2026 17:26 | Preguntas (`e77d48b5`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 341.914 | 7.665 | 0,28 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 160.669 | 5.548 | 0,17 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 190.996* | 5.928* | 0,44* |
+| | **Total de la tarea** | | | | | 3 | **693.579*** | **19.141*** | **0,90*** |
+| 09-11-2026 10:29 | Mockup (`2e7955c9`) | válido | Mockup | SS - GPT-6-SOL | pasarela | 13 | 878.448 | 235.456 | 4,11 |
+| | **Total de la tarea** | | | | | 13 | **878.448** | **235.456** | **4,11** |
+| 09-11-2026 10:18 | Backlog (`c1aaf6cb`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 89.247 | 22.680 | 0,41 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 141.630 | 17.604 | 0,46 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 86.045 | 22.492 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **316.922** | **62.776** | **0,88** |
+| 09-11-2026 09:54 | Catálogo (`da4b5079`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 142.694 | 23.934 | 0,52 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 198.472* | 37.502* | 0,77* |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 136.886 | 25.456 | 0,03 |
+| | **Total de la tarea** | | | | | 3 | **478.052*** | **86.892*** | **1,32*** |
+| 09-11-2026 09:53 | Sugerencias de respuesta (`2d2a8985`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 120.047 | 1.067 | 0,25 |
+| | **Total de la tarea** | | | | | 1 | **120.047** | **1.067** | **0,25** |
+| 09-11-2026 09:49 | Preguntas (`09abb4a7`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 120.845 | 6.763 | 0,31 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 71.268 | 1.611 | 0,16 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 120.845 | 6.539 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **312.958** | **14.913** | **0,48** |
+| 09-11-2026 09:45 | Preguntas (`6b32ba90`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 120.444 | 5.854 | 0,30 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 63.695 | 797 | 0,14 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 120.472 | 16.970 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **304.611** | **23.621** | **0,46** |
+| 09-11-2026 09:20 | Preguntas (`e671f9aa`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 229.749 | 9.922 | 0,56 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 151.756 | 3.198 | 0,34 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 118.577 | 4.891 | 0,01 |
+| | **Total de la tarea** | | | | | 3 | **500.082** | **18.011** | **0,91** |
+| 09-11-2026 09:15 | Preguntas (`8f74b6cc`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 228.193 | 5.587 | 0,51 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 56.436 | 708 | 0,12 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 118.415 | 15.494 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **403.044** | **21.789** | **0,65** |
+| 09-11-2026 09:11 | Preguntas (`1c7566c5`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 226.790 | 8.008 | 0,53 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 61.355 | 2.437 | 0,15 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 117.390 | 8.417 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **405.535** | **18.862** | **0,70** |
+| 09-11-2026 08:55 | Preguntas (`ba621ee2`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 225.124 | 7.339 | 0,52 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 146.821 | 2.180 | 0,32 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 116.448 | 11.605 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **488.393** | **21.124** | **0,86** |
+| 09-11-2026 08:53 | Sugerencias de respuesta (`854cb3fd`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 218.752 | 1.028 | 0,45 |
+| | **Total de la tarea** | | | | | 1 | **218.752** | **1.028** | **0,45** |
+| 09-11-2026 08:46 | Preguntas (`a63dd928`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 219.554 | 9.510 | 0,53 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 110.064 | 2.650 | 0,25 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 113.747 | 7.465 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **443.365** | **19.625** | **0,80** |
+| 06-11-2026 13:45 | Preguntas (`ce5fa229`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 216.434 | 7.837 | 0,51 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 66.668 | 2.780 | 0,16 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 112.244 | 8.885 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **395.346** | **19.502** | **0,69** |
+| 06-11-2026 13:44 | Sugerencias de respuesta (`b44712a7`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 214.437 | 1.100 | 0,44 |
+| | **Total de la tarea** | | | | | 1 | **214.437** | **1.100** | **0,44** |
+| 06-11-2026 13:28 | Preguntas (`3c1dedab`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 212.610 | 8.112 | 0,51 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 146.574 | 7.032 | 0,36 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 110.133 | 14.104 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **469.317** | **29.248** | **0,89** |
+| 06-11-2026 13:14 | Preguntas (`accae84e`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 208.673 | 7.453 | 0,49 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 65.087 | 2.883 | 0,16 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 108.480 | 12.230 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **382.240** | **22.566** | **0,67** |
+| 06-11-2026 13:12 | Sugerencias de respuesta (`e2f8703a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 206.414 | 1.894 | 0,43 |
+| | **Total de la tarea** | | | | | 1 | **206.414** | **1.894** | **0,43** |
+| 06-11-2026 13:11 | Sugerencias de respuesta (`8d1d0ec2`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 107.186 | 1.795 | 0,23 |
+| | **Total de la tarea** | | | | | 1 | **107.186** | **1.795** | **0,23** |
+| 06-11-2026 13:04 | Preguntas (`89035a4c`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 203.871 | 10.932 | 0,52 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 148.140 | 6.772 | 0,36 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 105.906 | 9.341 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **457.917** | **27.045** | **0,90** |
+| 06-11-2026 13:03 | Sugerencias de respuesta (`45d42a9e`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 105.370 | 767 | 0,22 |
+| | **Total de la tarea** | | | | | 1 | **105.370** | **767** | **0,22** |
+| 06-11-2026 13:02 | Sugerencias de respuesta (`cf17617d`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 200.437 | 1.178 | 0,41 |
+| | **Total de la tarea** | | | | | 1 | **200.437** | **1.178** | **0,41** |
+| 06-11-2026 10:47 | Preguntas (`344e4638`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 197.606 | 9.214 | 0,49 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 197.346 | 4.867 | 0,44 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 102.398 | 10.200 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **497.350** | **24.281** | **0,95** |
+| 06-11-2026 10:46 | Sugerencias de respuesta (`0d8a88fc`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 195.561 | 1.096 | 0,40 |
+| | **Total de la tarea** | | | | | 1 | **195.561** | **1.096** | **0,40** |
+| 06-11-2026 10:31 | Sugerencias de respuesta (`c11136d2`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 98.260 | 882 | 0,21 |
+| | **Total de la tarea** | | | | | 1 | **98.260** | **882** | **0,21** |
+| 06-11-2026 10:19 | Sugerencias de respuesta (`079aa69a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 185.673 | 923 | 0,38 |
+| | **Total de la tarea** | | | | | 1 | **185.673** | **923** | **0,38** |
+| 06-11-2026 10:16 | Sugerencias de respuesta (`0400480d`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 184.432 | 844 | 0,38 |
+| | **Total de la tarea** | | | | | 1 | **184.432** | **844** | **0,38** |
+| 06-11-2026 09:36 | Sugerencias de respuesta (`318dff69`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 183.085 | 1.560 | 0,38 |
+| | **Total de la tarea** | | | | | 1 | **183.085** | **1.560** | **0,38** |
+| 06-11-2026 09:30 | Sugerencias de respuesta (`43d8ccc4`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 94.653 | 1.081 | 0,20 |
+| | **Total de la tarea** | | | | | 1 | **94.653** | **1.081** | **0,20** |
+| 06-11-2026 09:29 | Sugerencias de respuesta (`c9929fbe`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 177.837 | 1.447 | 0,37 |
+| | **Total de la tarea** | | | | | 1 | **177.837** | **1.447** | **0,37** |
+| 06-11-2026 09:26 | Sugerencias de respuesta (`0861b78a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 175.575 | 1.560 | 0,37 |
+| | **Total de la tarea** | | | | | 1 | **175.575** | **1.560** | **0,37** |
+| 06-11-2026 09:25 | Sugerencias de respuesta (`e2a2c3d6`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 175.419 | 933 | 0,36 |
+| | **Total de la tarea** | | | | | 1 | **175.419** | **933** | **0,36** |
+| 06-11-2026 09:23 | Sugerencias de respuesta (`7d997fe3`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 91.671 | 1.119 | 0,19 |
+| | **Total de la tarea** | | | | | 1 | **91.671** | **1.119** | **0,19** |
+| 06-11-2026 09:07 | Preguntas (`097b6d03`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 176.334 | 9.240 | 0,45 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 210.653 | 14.264 | 0,56 |
+|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 92.980 | 18.772 | 0,02 |
+| | **Total de la tarea** | | | | | 3 | **479.967** | **42.276** | **1,03** |
 
 ### PURE · prueba en inglés (paso 133)
 
@@ -202,107 +329,6 @@ De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuent
 |  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 29.086 | 4.135 | 0,06 |
 |  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 15.922 | 4.732 | 0,07 |
 | | **Total de la tarea** | | | | | 3 | **55.912** | **12.832** | **0,18** |
-
-### LasCuarenta
-
-| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 09-11-2026 10:29 | Mockup (`2e7955c9`) | válido | Mockup | SS - GPT-6-SOL | pasarela | 13 | 878.448 | 235.456 | 4,11 |
-| | **Total de la tarea** | | | | | 13 | **878.448** | **235.456** | **4,11** |
-| 09-11-2026 10:18 | Backlog (`c1aaf6cb`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 89.247 | 22.680 | 0,41 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 141.630 | 17.604 | 0,46 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 86.045 | 22.492 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **316.922** | **62.776** | **0,88** |
-| 09-11-2026 09:54 | Catálogo (`da4b5079`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 142.694 | 23.934 | 0,52 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 198.472* | 37.502* | 0,77* |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 136.886 | 25.456 | 0,03 |
-| | **Total de la tarea** | | | | | 3 | **478.052*** | **86.892*** | **1,32*** |
-| 09-11-2026 09:53 | Sugerencias de respuesta (`2d2a8985`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 120.047 | 1.067 | 0,25 |
-| | **Total de la tarea** | | | | | 1 | **120.047** | **1.067** | **0,25** |
-| 09-11-2026 09:49 | Preguntas (`09abb4a7`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 120.845 | 6.763 | 0,31 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 71.268 | 1.611 | 0,16 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 120.845 | 6.539 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **312.958** | **14.913** | **0,48** |
-| 09-11-2026 09:45 | Preguntas (`6b32ba90`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 120.444 | 5.854 | 0,30 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 63.695 | 797 | 0,14 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 120.472 | 16.970 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **304.611** | **23.621** | **0,46** |
-| 09-11-2026 09:20 | Preguntas (`e671f9aa`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 229.749 | 9.922 | 0,56 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 151.756 | 3.198 | 0,34 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 118.577 | 4.891 | 0,01 |
-| | **Total de la tarea** | | | | | 3 | **500.082** | **18.011** | **0,91** |
-| 09-11-2026 09:15 | Preguntas (`8f74b6cc`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 228.193 | 5.587 | 0,51 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 56.436 | 708 | 0,12 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 118.415 | 15.494 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **403.044** | **21.789** | **0,65** |
-| 09-11-2026 09:11 | Preguntas (`1c7566c5`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 226.790 | 8.008 | 0,53 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 61.355 | 2.437 | 0,15 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 117.390 | 8.417 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **405.535** | **18.862** | **0,70** |
-| 09-11-2026 08:55 | Preguntas (`ba621ee2`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 225.124 | 7.339 | 0,52 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 146.821 | 2.180 | 0,32 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 116.448 | 11.605 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **488.393** | **21.124** | **0,86** |
-| 09-11-2026 08:53 | Sugerencias de respuesta (`854cb3fd`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 218.752 | 1.028 | 0,45 |
-| | **Total de la tarea** | | | | | 1 | **218.752** | **1.028** | **0,45** |
-| 09-11-2026 08:46 | Preguntas (`a63dd928`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 219.554 | 9.510 | 0,53 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 110.064 | 2.650 | 0,25 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 113.747 | 7.465 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **443.365** | **19.625** | **0,80** |
-| 06-11-2026 13:45 | Preguntas (`ce5fa229`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 216.434 | 7.837 | 0,51 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 66.668 | 2.780 | 0,16 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 112.244 | 8.885 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **395.346** | **19.502** | **0,69** |
-| 06-11-2026 13:44 | Sugerencias de respuesta (`b44712a7`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 214.437 | 1.100 | 0,44 |
-| | **Total de la tarea** | | | | | 1 | **214.437** | **1.100** | **0,44** |
-| 06-11-2026 13:28 | Preguntas (`3c1dedab`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 212.610 | 8.112 | 0,51 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 146.574 | 7.032 | 0,36 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 110.133 | 14.104 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **469.317** | **29.248** | **0,89** |
-| 06-11-2026 13:14 | Preguntas (`accae84e`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 208.673 | 7.453 | 0,49 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 65.087 | 2.883 | 0,16 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 108.480 | 12.230 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **382.240** | **22.566** | **0,67** |
-| 06-11-2026 13:12 | Sugerencias de respuesta (`e2f8703a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 206.414 | 1.894 | 0,43 |
-| | **Total de la tarea** | | | | | 1 | **206.414** | **1.894** | **0,43** |
-| 06-11-2026 13:11 | Sugerencias de respuesta (`8d1d0ec2`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 107.186 | 1.795 | 0,23 |
-| | **Total de la tarea** | | | | | 1 | **107.186** | **1.795** | **0,23** |
-| 06-11-2026 13:04 | Preguntas (`89035a4c`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 203.871 | 10.932 | 0,52 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 148.140 | 6.772 | 0,36 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 105.906 | 9.341 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **457.917** | **27.045** | **0,90** |
-| 06-11-2026 13:03 | Sugerencias de respuesta (`45d42a9e`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 105.370 | 767 | 0,22 |
-| | **Total de la tarea** | | | | | 1 | **105.370** | **767** | **0,22** |
-| 06-11-2026 13:02 | Sugerencias de respuesta (`cf17617d`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 200.437 | 1.178 | 0,41 |
-| | **Total de la tarea** | | | | | 1 | **200.437** | **1.178** | **0,41** |
-| 06-11-2026 10:47 | Preguntas (`344e4638`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 197.606 | 9.214 | 0,49 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 197.346 | 4.867 | 0,44 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 102.398 | 10.200 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **497.350** | **24.281** | **0,95** |
-| 06-11-2026 10:46 | Sugerencias de respuesta (`0d8a88fc`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 195.561 | 1.096 | 0,40 |
-| | **Total de la tarea** | | | | | 1 | **195.561** | **1.096** | **0,40** |
-| 06-11-2026 10:31 | Sugerencias de respuesta (`c11136d2`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 98.260 | 882 | 0,21 |
-| | **Total de la tarea** | | | | | 1 | **98.260** | **882** | **0,21** |
-| 06-11-2026 10:19 | Sugerencias de respuesta (`079aa69a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 185.673 | 923 | 0,38 |
-| | **Total de la tarea** | | | | | 1 | **185.673** | **923** | **0,38** |
-| 06-11-2026 10:16 | Sugerencias de respuesta (`0400480d`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 184.432 | 844 | 0,38 |
-| | **Total de la tarea** | | | | | 1 | **184.432** | **844** | **0,38** |
-| 06-11-2026 09:36 | Sugerencias de respuesta (`318dff69`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 183.085 | 1.560 | 0,38 |
-| | **Total de la tarea** | | | | | 1 | **183.085** | **1.560** | **0,38** |
-| 06-11-2026 09:30 | Sugerencias de respuesta (`43d8ccc4`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 94.653 | 1.081 | 0,20 |
-| | **Total de la tarea** | | | | | 1 | **94.653** | **1.081** | **0,20** |
-| 06-11-2026 09:29 | Sugerencias de respuesta (`c9929fbe`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 177.837 | 1.447 | 0,37 |
-| | **Total de la tarea** | | | | | 1 | **177.837** | **1.447** | **0,37** |
-| 06-11-2026 09:26 | Sugerencias de respuesta (`0861b78a`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 175.575 | 1.560 | 0,37 |
-| | **Total de la tarea** | | | | | 1 | **175.575** | **1.560** | **0,37** |
-| 06-11-2026 09:25 | Sugerencias de respuesta (`e2a2c3d6`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 175.419 | 933 | 0,36 |
-| | **Total de la tarea** | | | | | 1 | **175.419** | **933** | **0,36** |
-| 06-11-2026 09:23 | Sugerencias de respuesta (`7d997fe3`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 91.671 | 1.119 | 0,19 |
-| | **Total de la tarea** | | | | | 1 | **91.671** | **1.119** | **0,19** |
-| 06-11-2026 09:07 | Preguntas (`097b6d03`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 176.334 | 9.240 | 0,45 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 210.653 | 14.264 | 0,56 |
-|  | |  | B | SS - GPT-6-LUNA | pasarela | 1 | 92.980 | 18.772 | 0,02 |
-| | **Total de la tarea** | | | | | 3 | **479.967** | **42.276** | **1,03** |
 
 ### ReservaSalas analista
 
