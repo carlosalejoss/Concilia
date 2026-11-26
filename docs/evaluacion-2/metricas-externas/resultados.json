@@ -1,0 +1,1596 @@
+{
+  "Project": "PURE · microcare (evaluación 2)",
+  "Measured": "26-11-2026 12:12",
+  "Proposals": [
+    {
+      "Name": "catalogo-sol",
+      "Slot": "A",
+      "Model": "SS - GPT-6-SOL",
+      "Tool": "Vale + vale-ears",
+      "Elements": 159,
+      "Counted": 151,
+      "Alerts": [
+        {
+          "Element": "RF-003",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are created'. Name the actor and use an active verb.",
+          "Match": "are created"
+        },
+        {
+          "Element": "RF-004",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-005",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-005",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is never reused'. Name the actor and use an active verb.",
+          "Match": "is never reused"
+        },
+        {
+          "Element": "RF-006",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-009",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is printed'. Name the actor and use an active verb.",
+          "Match": "is printed"
+        },
+        {
+          "Element": "RF-010",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is printed'. Name the actor and use an active verb.",
+          "Match": "is printed"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is used'. Name the actor and use an active verb.",
+          "Match": "is used"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-013",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are created'. Name the actor and use an active verb.",
+          "Match": "are created"
+        },
+        {
+          "Element": "RF-015",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is attempted'. Name the actor and use an active verb.",
+          "Match": "is attempted"
+        },
+        {
+          "Element": "RF-015",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-016",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-018",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is withheld'. Name the actor and use an active verb.",
+          "Match": "is withheld"
+        },
+        {
+          "Element": "RF-019",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is attempted'. Name the actor and use an active verb.",
+          "Match": "is attempted"
+        },
+        {
+          "Element": "RF-026",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is selected'. Name the actor and use an active verb.",
+          "Match": "is selected"
+        },
+        {
+          "Element": "RF-032",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-034",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-035",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-037",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is generated'. Name the actor and use an active verb.",
+          "Match": "is generated"
+        },
+        {
+          "Element": "RF-040",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reduced'. Name the actor and use an active verb.",
+          "Match": "is reduced"
+        },
+        {
+          "Element": "RF-040",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is replenished'. Name the actor and use an active verb.",
+          "Match": "is replenished"
+        },
+        {
+          "Element": "RF-041",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been confirmed'. Name the actor and use an active verb.",
+          "Match": "been confirmed"
+        },
+        {
+          "Element": "RF-044",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-044",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is purchased'. Name the actor and use an active verb.",
+          "Match": "is purchased"
+        },
+        {
+          "Element": "RF-046",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been recorded'. Name the actor and use an active verb.",
+          "Match": "been recorded"
+        },
+        {
+          "Element": "RF-048",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-049",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-051",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'was not assigned'. Name the actor and use an active verb.",
+          "Match": "was not assigned"
+        },
+        {
+          "Element": "RF-051",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'was already sold'. Name the actor and use an active verb.",
+          "Match": "was already sold"
+        },
+        {
+          "Element": "RF-052",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accepted'. Name the actor and use an active verb.",
+          "Match": "is accepted"
+        },
+        {
+          "Element": "RF-053",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is returned'. Name the actor and use an active verb.",
+          "Match": "is returned"
+        },
+        {
+          "Element": "RF-053",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-054",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is returned'. Name the actor and use an active verb.",
+          "Match": "is returned"
+        },
+        {
+          "Element": "RF-056",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-058",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-060",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is selected'. Name the actor and use an active verb.",
+          "Match": "is selected"
+        },
+        {
+          "Element": "RF-068",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are registered'. Name the actor and use an active verb.",
+          "Match": "are registered"
+        },
+        {
+          "Element": "RF-070",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is selected'. Name the actor and use an active verb.",
+          "Match": "is selected"
+        },
+        {
+          "Element": "RF-070",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be created'. Name the actor and use an active verb.",
+          "Match": "be created"
+        },
+        {
+          "Element": "RF-071",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are submitted'. Name the actor and use an active verb.",
+          "Match": "are submitted"
+        },
+        {
+          "Element": "RF-074",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-075",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are grouped'. Name the actor and use an active verb.",
+          "Match": "are grouped"
+        },
+        {
+          "Element": "RF-076",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is corrected'. Name the actor and use an active verb.",
+          "Match": "is corrected"
+        },
+        {
+          "Element": "RF-077",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is registered'. Name the actor and use an active verb.",
+          "Match": "is registered"
+        },
+        {
+          "Element": "RF-079",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is corrected'. Name the actor and use an active verb.",
+          "Match": "is corrected"
+        },
+        {
+          "Element": "RF-080",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-081",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-081",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be omitted'. Name the actor and use an active verb.",
+          "Match": "be omitted"
+        },
+        {
+          "Element": "RF-082",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are entered'. Name the actor and use an active verb.",
+          "Match": "are entered"
+        },
+        {
+          "Element": "RF-085",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is referred'. Name the actor and use an active verb.",
+          "Match": "is referred"
+        },
+        {
+          "Element": "RF-088",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-090",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'been expressly approved'. Name the actor and use an active verb.",
+          "Match": "been expressly approved"
+        },
+        {
+          "Element": "RF-092",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is assessed'. Name the actor and use an active verb.",
+          "Match": "is assessed"
+        },
+        {
+          "Element": "RF-093",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be verified'. Name the actor and use an active verb.",
+          "Match": "be verified"
+        },
+        {
+          "Element": "RF-094",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is confirmed'. Name the actor and use an active verb.",
+          "Match": "is confirmed"
+        },
+        {
+          "Element": "RF-095",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is suspected'. Name the actor and use an active verb.",
+          "Match": "is suspected"
+        },
+        {
+          "Element": "RF-097",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is rejected'. Name the actor and use an active verb.",
+          "Match": "is rejected"
+        },
+        {
+          "Element": "RF-100",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is amended'. Name the actor and use an active verb.",
+          "Match": "is amended"
+        },
+        {
+          "Element": "RF-102",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is compared'. Name the actor and use an active verb.",
+          "Match": "is compared"
+        },
+        {
+          "Element": "RF-105",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is confirmed'. Name the actor and use an active verb.",
+          "Match": "is confirmed"
+        },
+        {
+          "Element": "RF-107",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is automatically inactivated'. Name the actor and use an active verb.",
+          "Match": "is automatically inactivated"
+        },
+        {
+          "Element": "RF-108",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is authorized'. Name the actor and use an active verb.",
+          "Match": "is authorized"
+        },
+        {
+          "Element": "RF-109",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is calculated'. Name the actor and use an active verb.",
+          "Match": "is calculated"
+        },
+        {
+          "Element": "RF-111",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is claimed'. Name the actor and use an active verb.",
+          "Match": "is claimed"
+        },
+        {
+          "Element": "RF-112",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is calculated'. Name the actor and use an active verb.",
+          "Match": "is calculated"
+        },
+        {
+          "Element": "RF-113",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is resolved'. Name the actor and use an active verb.",
+          "Match": "is resolved"
+        },
+        {
+          "Element": "RF-114",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is approved'. Name the actor and use an active verb.",
+          "Match": "is approved"
+        },
+        {
+          "Element": "RF-115",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reported'. Name the actor and use an active verb.",
+          "Match": "is reported"
+        },
+        {
+          "Element": "RF-117",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are reported'. Name the actor and use an active verb.",
+          "Match": "are reported"
+        },
+        {
+          "Element": "RF-118",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are reviewed'. Name the actor and use an active verb.",
+          "Match": "are reviewed"
+        },
+        {
+          "Element": "RF-119",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is processed'. Name the actor and use an active verb.",
+          "Match": "is processed"
+        },
+        {
+          "Element": "RF-120",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is opened'. Name the actor and use an active verb.",
+          "Match": "is opened"
+        },
+        {
+          "Element": "RF-121",
+          "Check": "ears.WeakWords",
+          "Message": "Weak word 'Good' found. EARS requirements should be precise and unambiguous.",
+          "Match": "Good"
+        },
+        {
+          "Element": "RF-122",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been collected'. Name the actor and use an active verb.",
+          "Match": "been collected"
+        },
+        {
+          "Element": "RF-123",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been collected'. Name the actor and use an active verb.",
+          "Match": "been collected"
+        },
+        {
+          "Element": "RF-124",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-125",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-126",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are reported'. Name the actor and use an active verb.",
+          "Match": "are reported"
+        },
+        {
+          "Element": "RF-127",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reported'. Name the actor and use an active verb.",
+          "Match": "is reported"
+        },
+        {
+          "Element": "RF-128",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-129",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are requested'. Name the actor and use an active verb.",
+          "Match": "are requested"
+        },
+        {
+          "Element": "RF-134",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-137",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accessed'. Name the actor and use an active verb.",
+          "Match": "is accessed"
+        },
+        {
+          "Element": "RF-137",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is exported'. Name the actor and use an active verb.",
+          "Match": "is exported"
+        },
+        {
+          "Element": "RF-137",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is changed'. Name the actor and use an active verb.",
+          "Match": "is changed"
+        },
+        {
+          "Element": "RF-137",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-138",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RNF-001",
+          "Check": "ears.WeakWords",
+          "Message": "Weak word 'approximately' found. EARS requirements should be precise and unambiguous.",
+          "Match": "approximately"
+        }
+      ]
+    },
+    {
+      "Name": "catalogo-kimi",
+      "Slot": "B",
+      "Model": "kimi-k3.1-pro",
+      "Tool": "Vale + vale-ears",
+      "Elements": 135,
+      "Counted": 126,
+      "Alerts": [
+        {
+          "Element": "RF-002",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-004",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-006",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'being edited'. Name the actor and use an active verb.",
+          "Match": "being edited"
+        },
+        {
+          "Element": "RF-006",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'being deleted'. Name the actor and use an active verb.",
+          "Match": "being deleted"
+        },
+        {
+          "Element": "RF-009",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be tracked'. Name the actor and use an active verb.",
+          "Match": "be tracked"
+        },
+        {
+          "Element": "RF-010",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is allocated'. Name the actor and use an active verb.",
+          "Match": "is allocated"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-013",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is amended'. Name the actor and use an active verb.",
+          "Match": "is amended"
+        },
+        {
+          "Element": "RF-015",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is withheld'. Name the actor and use an active verb.",
+          "Match": "is withheld"
+        },
+        {
+          "Element": "RF-019",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be retained'. Name the actor and use an active verb.",
+          "Match": "be retained"
+        },
+        {
+          "Element": "RF-025",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are distributed'. Name the actor and use an active verb.",
+          "Match": "are distributed"
+        },
+        {
+          "Element": "RF-027",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-028",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-031",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reduced'. Name the actor and use an active verb.",
+          "Match": "is reduced"
+        },
+        {
+          "Element": "RF-031",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is replenished'. Name the actor and use an active verb.",
+          "Match": "is replenished"
+        },
+        {
+          "Element": "RF-032",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are selected'. Name the actor and use an active verb.",
+          "Match": "are selected"
+        },
+        {
+          "Element": "RF-033",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'being marked'. Name the actor and use an active verb.",
+          "Match": "being marked"
+        },
+        {
+          "Element": "RF-034",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-036",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is already recorded'. Name the actor and use an active verb.",
+          "Match": "is already recorded"
+        },
+        {
+          "Element": "RF-043",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is sold'. Name the actor and use an active verb.",
+          "Match": "is sold"
+        },
+        {
+          "Element": "RF-043",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-044",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accepted'. Name the actor and use an active verb.",
+          "Match": "is accepted"
+        },
+        {
+          "Element": "RF-045",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accepted'. Name the actor and use an active verb.",
+          "Match": "is accepted"
+        },
+        {
+          "Element": "RF-047",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-052",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are entered'. Name the actor and use an active verb.",
+          "Match": "are entered"
+        },
+        {
+          "Element": "RF-056",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-057",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be saved'. Name the actor and use an active verb.",
+          "Match": "be saved"
+        },
+        {
+          "Element": "RF-058",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-064",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are submitted'. Name the actor and use an active verb.",
+          "Match": "are submitted"
+        },
+        {
+          "Element": "RF-066",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-068",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are received'. Name the actor and use an active verb.",
+          "Match": "are received"
+        },
+        {
+          "Element": "RF-069",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is resubmitted'. Name the actor and use an active verb.",
+          "Match": "is resubmitted"
+        },
+        {
+          "Element": "RF-071",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-075",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-077",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is referred'. Name the actor and use an active verb.",
+          "Match": "is referred"
+        },
+        {
+          "Element": "RF-078",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is saved'. Name the actor and use an active verb.",
+          "Match": "is saved"
+        },
+        {
+          "Element": "RF-080",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is confirmed'. Name the actor and use an active verb.",
+          "Match": "is confirmed"
+        },
+        {
+          "Element": "RF-081",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is identified'. Name the actor and use an active verb.",
+          "Match": "is identified"
+        },
+        {
+          "Element": "RF-082",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is rejected'. Name the actor and use an active verb.",
+          "Match": "is rejected"
+        },
+        {
+          "Element": "RF-088",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be compared'. Name the actor and use an active verb.",
+          "Match": "be compared"
+        },
+        {
+          "Element": "RF-088",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-090",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is inactivated'. Name the actor and use an active verb.",
+          "Match": "is inactivated"
+        },
+        {
+          "Element": "RF-092",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is calculated'. Name the actor and use an active verb.",
+          "Match": "is calculated"
+        },
+        {
+          "Element": "RF-093",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is priced'. Name the actor and use an active verb.",
+          "Match": "is priced"
+        },
+        {
+          "Element": "RF-094",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is resolved'. Name the actor and use an active verb.",
+          "Match": "is resolved"
+        },
+        {
+          "Element": "RF-097",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is approved'. Name the actor and use an active verb.",
+          "Match": "is approved"
+        },
+        {
+          "Element": "RF-097",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-099",
+          "Check": "ears.WeakWords",
+          "Message": "Weak word 'Good' found. EARS requirements should be precise and unambiguous.",
+          "Match": "Good"
+        },
+        {
+          "Element": "RF-100",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be paid'. Name the actor and use an active verb.",
+          "Match": "be paid"
+        },
+        {
+          "Element": "RF-101",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is withheld'. Name the actor and use an active verb.",
+          "Match": "is withheld"
+        },
+        {
+          "Element": "RF-113",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be created'. Name the actor and use an active verb.",
+          "Match": "be created"
+        },
+        {
+          "Element": "RNF-003",
+          "Check": "ears.WeakWords",
+          "Message": "Weak word 'simple' found. EARS requirements should be precise and unambiguous.",
+          "Match": "simple"
+        },
+        {
+          "Element": "RNF-007",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is changed'. Name the actor and use an active verb.",
+          "Match": "is changed"
+        }
+      ]
+    },
+    {
+      "Name": "catalogo-union",
+      "Slot": "unión",
+      "Model": "SS - GPT-6-SOL",
+      "Tool": "Vale + vale-ears",
+      "Elements": 127,
+      "Counted": 119,
+      "Alerts": [
+        {
+          "Element": "RF-002",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-004",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-008",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is printed'. Name the actor and use an active verb.",
+          "Match": "is printed"
+        },
+        {
+          "Element": "RF-009",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is used'. Name the actor and use an active verb.",
+          "Match": "is used"
+        },
+        {
+          "Element": "RF-009",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-010",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is attempted'. Name the actor and use an active verb.",
+          "Match": "is attempted"
+        },
+        {
+          "Element": "RF-011",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-014",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is withheld'. Name the actor and use an active verb.",
+          "Match": "is withheld"
+        },
+        {
+          "Element": "RF-022",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-028",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-029",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is generated'. Name the actor and use an active verb.",
+          "Match": "is generated"
+        },
+        {
+          "Element": "RF-032",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reduced'. Name the actor and use an active verb.",
+          "Match": "is reduced"
+        },
+        {
+          "Element": "RF-032",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is replenished'. Name the actor and use an active verb.",
+          "Match": "is replenished"
+        },
+        {
+          "Element": "RF-034",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-035",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-035",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'was purchased'. Name the actor and use an active verb.",
+          "Match": "was purchased"
+        },
+        {
+          "Element": "RF-037",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is already recorded'. Name the actor and use an active verb.",
+          "Match": "is already recorded"
+        },
+        {
+          "Element": "RF-039",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-040",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is entered'. Name the actor and use an active verb.",
+          "Match": "is entered"
+        },
+        {
+          "Element": "RF-042",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accepted'. Name the actor and use an active verb.",
+          "Match": "is accepted"
+        },
+        {
+          "Element": "RF-043",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accepted'. Name the actor and use an active verb.",
+          "Match": "is accepted"
+        },
+        {
+          "Element": "RF-045",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is created'. Name the actor and use an active verb.",
+          "Match": "is created"
+        },
+        {
+          "Element": "RF-047",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is selected'. Name the actor and use an active verb.",
+          "Match": "is selected"
+        },
+        {
+          "Element": "RF-050",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are entered'. Name the actor and use an active verb.",
+          "Match": "are entered"
+        },
+        {
+          "Element": "RF-052",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-054",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are registered'. Name the actor and use an active verb.",
+          "Match": "are registered"
+        },
+        {
+          "Element": "RF-056",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is selected'. Name the actor and use an active verb.",
+          "Match": "is selected"
+        },
+        {
+          "Element": "RF-056",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be created'. Name the actor and use an active verb.",
+          "Match": "be created"
+        },
+        {
+          "Element": "RF-057",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-061",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is expressly approved'. Name the actor and use an active verb.",
+          "Match": "is expressly approved"
+        },
+        {
+          "Element": "RF-062",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are scheduled'. Name the actor and use an active verb.",
+          "Match": "are scheduled"
+        },
+        {
+          "Element": "RF-065",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is recorded'. Name the actor and use an active verb.",
+          "Match": "is recorded"
+        },
+        {
+          "Element": "RF-066",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is registered'. Name the actor and use an active verb.",
+          "Match": "is registered"
+        },
+        {
+          "Element": "RF-068",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is corrected'. Name the actor and use an active verb.",
+          "Match": "is corrected"
+        },
+        {
+          "Element": "RF-070",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is assessed'. Name the actor and use an active verb.",
+          "Match": "is assessed"
+        },
+        {
+          "Element": "RF-070",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'be omitted'. Name the actor and use an active verb.",
+          "Match": "be omitted"
+        },
+        {
+          "Element": "RF-072",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are entered'. Name the actor and use an active verb.",
+          "Match": "are entered"
+        },
+        {
+          "Element": "RF-075",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is referred'. Name the actor and use an active verb.",
+          "Match": "is referred"
+        },
+        {
+          "Element": "RF-076",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is assessed'. Name the actor and use an active verb.",
+          "Match": "is assessed"
+        },
+        {
+          "Element": "RF-077",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-078",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is confirmed'. Name the actor and use an active verb.",
+          "Match": "is confirmed"
+        },
+        {
+          "Element": "RF-079",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is suspected'. Name the actor and use an active verb.",
+          "Match": "is suspected"
+        },
+        {
+          "Element": "RF-080",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is rejected'. Name the actor and use an active verb.",
+          "Match": "is rejected"
+        },
+        {
+          "Element": "RF-087",
+          "Check": "ears.PassiveVoiceAdverb",
+          "Message": "EARS requires active voice: 'is automatically inactivated'. Name the actor and use an active verb.",
+          "Match": "is automatically inactivated"
+        },
+        {
+          "Element": "RF-088",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reactivated'. Name the actor and use an active verb.",
+          "Match": "is reactivated"
+        },
+        {
+          "Element": "RF-089",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is calculated'. Name the actor and use an active verb.",
+          "Match": "is calculated"
+        },
+        {
+          "Element": "RF-090",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is calculated'. Name the actor and use an active verb.",
+          "Match": "is calculated"
+        },
+        {
+          "Element": "RF-091",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is resolved'. Name the actor and use an active verb.",
+          "Match": "is resolved"
+        },
+        {
+          "Element": "RF-092",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is processed'. Name the actor and use an active verb.",
+          "Match": "is processed"
+        },
+        {
+          "Element": "RF-093",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is approved'. Name the actor and use an active verb.",
+          "Match": "is approved"
+        },
+        {
+          "Element": "RF-093",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-094",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is opened'. Name the actor and use an active verb.",
+          "Match": "is opened"
+        },
+        {
+          "Element": "RF-095",
+          "Check": "ears.WeakWords",
+          "Message": "Weak word 'Good' found. EARS requirements should be precise and unambiguous.",
+          "Match": "Good"
+        },
+        {
+          "Element": "RF-096",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been collected'. Name the actor and use an active verb.",
+          "Match": "been collected"
+        },
+        {
+          "Element": "RF-097",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'been collected'. Name the actor and use an active verb.",
+          "Match": "been collected"
+        },
+        {
+          "Element": "RF-098",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-099",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-100",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are reported'. Name the actor and use an active verb.",
+          "Match": "are reported"
+        },
+        {
+          "Element": "RF-101",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is reported'. Name the actor and use an active verb.",
+          "Match": "is reported"
+        },
+        {
+          "Element": "RF-102",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-103",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'are requested'. Name the actor and use an active verb.",
+          "Match": "are requested"
+        },
+        {
+          "Element": "RF-104",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is requested'. Name the actor and use an active verb.",
+          "Match": "is requested"
+        },
+        {
+          "Element": "RF-110",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RF-112",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is accessed'. Name the actor and use an active verb.",
+          "Match": "is accessed"
+        },
+        {
+          "Element": "RF-112",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is exported'. Name the actor and use an active verb.",
+          "Match": "is exported"
+        },
+        {
+          "Element": "RF-112",
+          "Check": "ears.PassiveVoice",
+          "Message": "EARS requires active voice: 'is changed'. Name the actor and use an active verb.",
+          "Match": "is changed"
+        },
+        {
+          "Element": "RF-112",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        },
+        {
+          "Element": "RNF-002",
+          "Check": "ears.Syntax",
+          "Message": "Requirement containing 'shall' does not match EARS templates.",
+          "Match": "SHALL"
+        }
+      ]
+    },
+    {
+      "Name": "backlog-sol",
+      "Slot": "A",
+      "Model": "SS - GPT-6-SOL",
+      "Tool": "AQUSA",
+      "Elements": 49,
+      "Counted": 49,
+      "Alerts": [
+        {
+          "Element": "HU-002",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to consult a voucher's fixed identity [* and *] linked transactions, so that I can trace its history without changing its number.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-005",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to withhold [* or *] reinstate a created voucher with an audit reason, so that I can control further use while preserving completed activity.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-008",
+          "Check": "atomic.conjunctions",
+          "Message": "As user, I want to register [* and *] identify salesmen, so that I can attribute distributor sales to the required salesman.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-012",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to invoice [* and *] complete a distributor sale after cash receipt, so that I can record the distribution and its historical wholesale charge.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-014",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to record partial [* or *] full returns [* and *] their refunds, so that I can restore only eligible stock and retire unavailable vouchers.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-015",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to register [* and *] activate [* or *] inactivate VSPs, so that I can identify approved providers for treatment and reporting.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-018",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to maintain approved clinical reference data [* and *] shared drug prices, so that I can support matrix-based entry and review.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-025",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinician, I want to record eligible follow-ups [* and *] referred care, so that I can continue a patient's visits in the correct sequence.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-031",
+          "Check": "atomic.conjunctions",
+          "Message": "As reviewer, I want to calculate a claim from eligible treatment items [* and *] dated rates, so that I can determine the amount eligible for payment.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-045",
+          "Check": "atomic.conjunctions",
+          "Message": "As user, I want to select [* or *] add required master values while entering transactions, so that I can complete data entry without orphaned references.",
+          "Match": ""
+        }
+      ]
+    },
+    {
+      "Name": "backlog-kimi",
+      "Slot": "B",
+      "Model": "kimi-k3.1-pro",
+      "Tool": "AQUSA",
+      "Elements": 47,
+      "Counted": 47,
+      "Alerts": [
+        {
+          "Element": "HU-004",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to voucher validity to be checked at every required event [* and *] amended only under authorization, so that I can prevent invalid use while allowing controlled prospective corrections.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-010",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to select valid master values [* and *] create missing references without abandoning an open transaction, so that I can complete entry consistently while protecting records that have dependencies.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-013",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to record all distributor-sale details [* and *] generate an invoice using the historical wholesale rate, so that I can document the distribution and calculate its amount from the separate sale date.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-016",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to record full [* or *] partial distributor returns [* and *] calculate refunds from original invoices, so that I can return only eligible units to the correct stock state and refund their original wholesale rates.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-018",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to maintain complete provider records [* and *] control their availability for transactions, so that I can use approved active VSPs while retaining inactive providers for reporting.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-021",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to register VSP staff [* and *] create missing staff types during entry, so that I can identify clinical staff consistently without interrupting staff registration.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-022",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to maintain the coded reference data [* and *] visit-specific treatment rules used by claims, so that I can support consistent clinical entry and assessment against the approved TA-OBA framework.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-027",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to start claims only from received forms not yet entered [* and *] capture their slip barcodes, so that I can create one correctly identified claim for each patient visit.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-029",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinician, I want to follow-up eligibility [* and *] referrals to follow the patient's voucher and visit sequence, so that I can support eligible continuing care without allowing out-of-order claims.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-031",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinical reviewer, I want to claim status changes [* and *] amendments to preserve authorization, reasons and prior values, so that I can maintain an auditable record from review through payment without duplicating [* or *] silently changing settlements.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-035",
+          "Check": "atomic.conjunctions",
+          "Message": "As finance-approval user, I want to approved financial [* and *] medical reports for each agreed VSP payment-report period, so that I can support external provider payment without making the system initiate disbursements.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-036",
+          "Check": "atomic.conjunctions",
+          "Message": "As finance-approval user, I want to record approvals, withholding reasons [* and *] externally disbursed payments including partial amounts, so that I can maintain outstanding balances and reconciled previous-payment totals.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-041",
+          "Check": "atomic.conjunctions",
+          "Message": "As reporting user, I want to distinct assessed patient-visit claims to be counted by treatment date [* and *] compared across calendar periods, so that I can monitor documentation and algorithm compliance per provider and overall.",
+          "Match": ""
+        }
+      ]
+    },
+    {
+      "Name": "backlog-union",
+      "Slot": "unión",
+      "Model": "SS - GPT-6-SOL",
+      "Tool": "AQUSA",
+      "Elements": 56,
+      "Counted": 56,
+      "Alerts": [
+        {
+          "Element": "HU-004",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to check [* and *] amend voucher [* or *] batch validity with an audited reason, so that I can control future use without changing completed transactions.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-005",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to withhold [* or *] reinstate a created voucher with an audit reason, so that I can block subsequent use without erasing completed activity.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-006",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to consult a voucher's immutable identity [* and *] linked transactions, so that I can trace its commercial, clinical and payment history.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-008",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to maintain [* and *] select geographic reference entries, so that I can record consistent distributor and patient addresses.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-012",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to receive [* and *] adjust an ordered proposal for the requested voucher quantity, so that I can allocate only eligible stock without partial finalization.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-016",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to record full [* or *] partial returns [* and *] refund accepted units at their original wholesale rates, so that I can restore only eligible stock and retire expired or withheld units.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-018",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to register VSPs [* and *] manage their active status, so that I can select only approved active providers for transactions while retaining reporting history.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-020",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized user, I want to register provider staff [* and *] create missing staff types in context, so that I can identify the clinician on treatment forms.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-027",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to start claims from unentered received forms [* and *] read their slip barcodes, so that I can identify each VSP, voucher, patient and visit without duplicate entry.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-028",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to enter mandatory [* and *] applicable patient and clinical details while allowing optional fields, so that I can supply the information needed for claim assessment.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-029",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinician, I want to record follow-ups [* and *] referred care against the patient's voucher in order, so that I can continue eligible treatment without reusing [* or *] skipping visit slips.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-030",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinical reviewer, I want to see automated claim checks [* and *] route incomplete, ineligible [* or *] suspicious visits, so that I can accept only valid claims and document review decisions.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-032",
+          "Check": "atomic.conjunctions",
+          "Message": "As clinical reviewer, I want to capture claim impressions [* and *] record digital [* or *] manual comparisons, so that I can verify only earlier claims for the same voucher and patient type.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-034",
+          "Check": "atomic.conjunctions",
+          "Message": "As authorized reviewer, I want to count confirmed thumbprint mismatches [* and *] control the provider at the third event, so that I can review flagged claims and withhold unsettled payments without reversing completed ones.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-036",
+          "Check": "atomic.conjunctions",
+          "Message": "As reporting user, I want to view a VSP's claims [* and *] reconciled cumulative payments, so that I can review progress and outstanding balances.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-038",
+          "Check": "atomic.conjunctions",
+          "Message": "As finance-approval user, I want to record decisions, reasons [* and *] externally paid bank [* or *] cash amounts, so that I can reconcile partial disbursements and outstanding claim balances.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-049",
+          "Check": "atomic.conjunctions",
+          "Message": "As system administrator, I want to enforce group business rights [* and *] category-specific access and export rights, so that I can separate duties and protect sensitive patient, customer, claim and payment data.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-050",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to select valid master values [* and *] add missing references without abandoning a transaction, so that I can complete entry without orphaned dependent records.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-053",
+          "Check": "atomic.conjunctions",
+          "Message": "As field-office user, I want to process pilot work within documented load [* and *] agreed availability and response targets, so that I can operate the one-year Mbarara pilot at approximately 20,000 vouchers.",
+          "Match": ""
+        },
+        {
+          "Element": "HU-054",
+          "Check": "atomic.conjunctions",
+          "Message": "As system administrator, I want to establish the required database, front end [* and *] reporting stack, so that I can deploy the specified pilot technology.",
+          "Match": ""
+        }
+      ]
+    }
+  ]
+}

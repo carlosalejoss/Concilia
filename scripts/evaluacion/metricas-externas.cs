@@ -31,6 +31,8 @@
 // Uso, desde la raíz del repositorio:
 //   dotnet run scripts/evaluacion/metricas-externas.cs -- extraer "PURE · microcare" http://localhost:8080 data
 //   dotnet run scripts/evaluacion/metricas-externas.cs -- medir ../herramientas
+// Con --carpeta <ruta> en cualquiera de las dos, los ficheros van a esa carpeta
+// (evaluación 2: docs/evaluacion-2/metricas-externas).
 
 using System.Diagnostics;
 using System.Globalization;
@@ -40,7 +42,11 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
 
-var folder = Path.Combine("docs", "evaluacion", "metricas-externas");
+// --carpeta <ruta> (paso 135, evaluación 2): dónde dejar entradas.json, resultados.json
+// y tablas.md. Sin ella, la carpeta de la evaluación 1, como antes.
+var folderAt = Array.IndexOf(args, "--carpeta");
+var folder = folderAt >= 0 && folderAt + 1 < args.Length ? args[folderAt + 1] : Path.Combine("docs", "evaluacion", "metricas-externas");
+if (folderAt >= 0) args = args.Where((_, i) => i != folderAt && i != folderAt + 1).ToArray();
 var inputsFile = Path.Combine(folder, "entradas.json");
 var json = new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
 var utf8 = new UTF8Encoding(false);
@@ -123,8 +129,11 @@ void Measure(string tools)
     Console.WriteLine($"Escritos resultados.json y tablas.md en {folder}");
 }
 
-// SOL, LUNA or unión: the last part of the model id names it ("SS - GPT-6-SOL" → SOL).
-static string Short(Proposal p) => p.Slot == "unión" ? "union" : p.Model.Split('-').Last().Trim().ToLowerInvariant();
+// SOL, LUNA, Kimi or unión: the last part of a gateway model id names it ("SS - GPT-6-SOL" → SOL);
+// an OpenCode Go id, its first part ("kimi-k3.1-pro" → kimi; step 135).
+static string Short(Proposal p) => p.Slot == "unión" ? "union"
+    : p.Model.StartsWith("SS - ") ? p.Model.Split('-').Last().Trim().ToLowerInvariant()
+    : p.Model.Split('-').First().Trim().ToLowerInvariant();
 
 // Vale with vale-ears: one EARS requirement per paragraph, as ears.Syntax works by paragraph.
 Measured RunVale(string tools, string work, string name, Proposal proposal)
