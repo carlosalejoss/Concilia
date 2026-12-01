@@ -1,6 +1,6 @@
 # Consumo de los modelos
 
-Generado por `scripts/evaluacion/costes.cs` el 26-11-2026 12:28, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
+Generado por `scripts/evaluacion/costes.cs` el 01-12-2026 11:05, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
 
 **Cómo leer las cifras:**
 - **Todo lo que se ha ejecutado,** también los experimentos y los intentos fallidos: todo cuenta en el límite.
@@ -15,16 +15,16 @@ Un solo límite para toda la cuenta (comprobado con la consola de OpenCode el 12
 | Ventana | Desde | Se reinicia | Usado | Queda | Queda, en dólares de cada modelo |
 | --- | --- | --- | --- | --- | --- |
 | Mes | 11-11 00:00 | 11-12 00:00 | 47 %*† | 53 % | kimi-k3.1-pro 7,95 $, gemini-4-argon 15,90 $, claude-haiku-5-5 7,95 $ |
-| Semana | 23-11 01:00 | 30-11 01:00 | 20 % | 80 % | kimi-k3.1-pro 5,98 $, gemini-4-argon 11,95 $, claude-haiku-5-5 5,98 $ |
-| 5 horas | 26-11 10:26 | 26-11 15:26 | 51 % | 49 % | kimi-k3.1-pro 1,48 $, gemini-4-argon 2,95 $, claude-haiku-5-5 1,48 $ |
+| Semana | 30-11 01:00 | 07-12 01:00 | 0 % | 100 % | kimi-k3.1-pro 7,50 $, gemini-4-argon 15,00 $, claude-haiku-5-5 7,50 $ |
+| 5 horas | — | — | 0 % | 100 % | kimi-k3.1-pro 3,00 $, gemini-4-argon 6,00 $, claude-haiku-5-5 3,00 $ |
 
 Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descuento de Argon):
 
 | Modelo | Mes | Semana | 5 horas |
 | --- | --- | --- | --- |
-| kimi-k3.1-pro | 5,31 $ | 1,52 $ | 1,52 $ |
-| gemini-4-argon | 3,44 $ | 0,00 $ | 0,00 $ |
-| claude-haiku-5-5 | 0,02 $ | 0,00 $ | 0,00 $ |
+| kimi-k3.1-pro | 5,31 $ | 0,00 $ | — |
+| gemini-4-argon | 3,44 $ | 0,00 $ | — |
+| claude-haiku-5-5 | 0,02 $ | 0,00 $ | — |
 
 `†`: incluye consumo que la plataforma no registra (ejecuciones cortadas o canceladas, sin evento final), tomado de la consola de OpenCode (`_go.ajustes` en `precios.json`):
 

@@ -4112,3 +4112,20 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Referencia:** `docs/evaluacion-2/sprat/requisitos-sprat.md`, los 70 con atribución (CC BY 4.0), extraídos con `pdftotext` y emparejados con su id y su prioridad (comprobados a mano por muestreo).
 - **Cobertura:** nuevo `scripts/evaluacion/sprat-cobertura.cs`. `hojas` toma las tres propuestas de `/jobs/{id}/comparison` (sin `data/`) y escribe `sprat/revision/cobertura.csv`: 210 filas, a ciegas y con los 3 más parecidos por embeddings. `calcular` escribe `sprat/cobertura.md`. La estimación automática (similitud ≥ 0,70) da entre el 12 y el 27 %, inútil por la diferencia de estilo entre EARS y el documento: la juzga el autor. Pendiente.
 - **Go tras SPRAT:** quedan 1,48 $ de Kimi en las 5 horas, 5,98 $ en la semana (hasta el 30-11 a la 1:00) y 7,95 $ en el mes. El 119 (unos 5,1 $) cabe el lunes, con la semana nueva.
+
+## 01-12-2026, 11:07 (sesión, hito 27: paso 118, revisión de la referencia por el autor)
+
+- **Revisión del autor, del 30-11 al 01-12-2026,** en otra sesión de Claude Code con solo `docs/` y `ejemplos/`. El autor revisó línea a línea, con las citas de las fuentes que le daba Claude, y tomó todas las decisiones de criterio. El autor copió al repositorio `docs/evaluacion-2/referencia-clinicas.md` y `ejemplos/README.md`.
+- **Resultado:** 89 funcionalidades de la iteración 1 (antes 82), de las que 83 cuentan en la cobertura. Las 6 fuera de alcance son F56, F67, F68, F69, F72 y F85; F37 (prescripción) deja de serlo, porque es de la fase 2 del proyecto.
+  - **Criterio de agrupación:** se separa por canal, persona o momento (F06/F07, F24/F82, F26/F27, F52/F53, F59/F60 y F77/F78).
+  - **Nueva:** F83. **Ampliada:** F08.
+  - **Detalles con la decisión final:** F47, F08, F32 y F10.
+  - **Tablas:** I2-1 e I2-2 se quedan en «N», e I2-3 recoge la tarifa de peluquería. Sin trampas nuevas.
+- **G17:** la copia del escritorio había devuelto «No» (la versión de antes del 26-11). El autor confirma «—» (hueco). Trampas: 15 resueltas, 4 abiertas, 6 huecos y 1 fuera de alcance.
+- **Textos (autor):**
+  - **Cabecera de la lista:** el autor, como responsable, que la revisó y decidió el criterio, y la IA como ayuda para el borrador, sin faltar a la verdad. Sus notas, «Notas del autor (redactadas con ayuda de Claude)». Se vuelve a poner la regla de lo «fuera de alcance».
+  - **Las dos líneas «Revisado por…» de `ejemplos/README.md`:** «Revisado por el autor, con ayuda de Claude Code, el 01-12-2026», con la fecha que pidió el autor.
+  - **`docs/contenido-memoria.md`:** el autor no quiere cambiar su frase («la referencia es de una sola persona»).
+- **Comprobado:** `un-solo-modelo.cs` lee 89 líneas (83 en la cobertura) y las tablas como corresponde. La hoja de cobertura del 120 tendrá 498 filas.
+- **Docs:** `referencia.md` al día (la revisión del autor y las cifras); plan (118 `[x]`), CLAUDE.md, trazabilidad y punto 23 de la memoria (compila).
+- **El 119 se lanzó a la vez** (autor: «lánzalo ya si no interfiere»), repartido en ventanas de 5 horas de Go, mientras el autor rellena la cobertura de SPRAT. No interfiere: son proyectos distintos y las hojas del 118 y de SPRAT ya están hechas.
