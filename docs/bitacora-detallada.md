@@ -4129,3 +4129,12 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Comprobado:** `un-solo-modelo.cs` lee 89 líneas (83 en la cobertura) y las tablas como corresponde. La hoja de cobertura del 120 tendrá 498 filas.
 - **Docs:** `referencia.md` al día (la revisión del autor y las cifras); plan (118 `[x]`), CLAUDE.md, trazabilidad y punto 23 de la memoria (compila).
 - **El 119 se lanzó a la vez** (autor: «lánzalo ya si no interfiere»), repartido en ventanas de 5 horas de Go, mientras el autor rellena la cobertura de SPRAT. No interfiere: son proyectos distintos y las hojas del 118 y de SPRAT ya están hechas.
+
+## 01-12-2026, 12:31 (sesión, hito 27: la cobertura de SPRAT)
+
+- **El autor rellenó a ciegas** las 210 filas de `docs/evaluacion-2/sprat/revision/cobertura.csv` (114 sí, 41 en parte y 55 no). `sprat-cobertura.cs calcular` escribe `sprat/cobertura.md`.
+- **Prioridad 1 y 2 (25), lo que el cliente pidió:** SOL 78,0 %, Kimi 92,0 % y unión 84,0 %. Enteras: 17, 22 y 19. La unión pierde algo respecto al mejor de los dos en FR-RACAF 3, FR-RACAF 5, FR-UA 3 y FR-SSM 7. Ninguna recoge FR-RACAF 1.
+- **Prioridad 3 (45), aplazada por P-001:** 47,8, 66,7 y 43,3 %. Comprobado con la comparación: el árbitro descartó 19 requisitos, todos de Kimi y de prioridad 3, citando P-001 en cada uno. Kimi los escribió igualmente; SOL casi siempre los dejó fuera. Frente a los 70: 58,6, 75,7 y 57,9 %.
+- **La unión nunca cubre más que el mejor de A y B;** cubre menos en 20 requisitos (16 de prioridad 3). La estimación automática (similitud ≥ 0,70) da entre el 16 y el 27 %, inútil.
+- **Límite:** se juzgó con los 3 elementos más parecidos de cada propuesta, así que las cifras absolutas pueden quedarse cortas, igual en las tres. Conviene comprobar FR-GSM 1 («add a new goal»), que no recoge ninguna.
+- **Docs:** `docs/evaluacion-2/sprat.md`, plan, CLAUDE.md, trazabilidad y punto 26 de la memoria (compila).

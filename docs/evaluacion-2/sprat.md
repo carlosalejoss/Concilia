@@ -53,16 +53,38 @@ Todo salió a la primera: ninguna reparación ni ejecución fallida, y todas con
 - 39 llevan la marca «Suposición de la IA» y 7 tienen `[TBD]`;
 - se guardan el Word, el PDF y el informe del proyecto en `sprat/`.
 
-## La cobertura frente a los requisitos del documento (pendiente del autor)
+## La cobertura frente a los requisitos del documento
 
-**Quién la juzga:** el autor, a ciegas, en `sprat/revision/cobertura.csv`. La hoja tiene 210 filas: cada requisito del documento frente a cada propuesta (A, B y la unión), en orden aleatorio y sin decir de quién es. En cada fila van los 3 elementos más parecidos de esa propuesta por embeddings, y el autor rellena «cubierta» con *sí*, *en parte* o *no*.
+**Cómo se midió.** El autor la juzgó a ciegas el 01-12-2026 en `sprat/revision/cobertura.csv`: 210 filas, cada requisito del documento frente a cada propuesta (A, B y la unión), en orden aleatorio y sin saber de quién es. En cada fila iban los 3 elementos más parecidos de esa propuesta por embeddings, y el autor marcó «cubierta» como *sí*, *en parte* o *no*. Cobertura = (sí + ½·en parte) / requisitos. La calcula `scripts/evaluacion/sprat-cobertura.cs calcular` (`sprat/cobertura.md`).
 
-**Cómo se calcula:** `scripts/evaluacion/sprat-cobertura.cs calcular` escribe `sprat/cobertura.md`, con la cobertura de cada propuesta frente a los 70, frente a los 25 de prioridad 1 y 2 y frente a los 45 de prioridad 3.
+| | SOL (A) | Kimi (B) | Unión |
+| --- | --- | --- | --- |
+| **Prioridad 1 y 2 (25), lo que el cliente pidió para esta versión** | 78,0 % | **92,0 %** | 84,0 % |
+| Prioridad 3 (45), lo que P-001 deja para más adelante | 47,8 % | 66,7 % | 43,3 % |
+| Los 70 | 58,6 % | 75,7 % | 57,9 % |
+| *Estimación automática (similitud ≥ 0,70), los 70* | *22,9 %* | *27,1 %* | *15,7 %* |
 
-**Por qué no basta una estimación automática.** Sí se calcula una, que cuenta un requisito como cubierto si el elemento más parecido llega a 0,70 de similitud. Da muy poco, entre el 12 y el 27 %, porque el catálogo escribe en EARS («WHEN…, SPRAT SHALL…») y el documento con «The system shall provide the ability to…»: los embeddings no llegan al umbral aunque digan lo mismo. Hace falta que lo juzgue una persona.
+**Qué se ve:**
+- **En lo que se pidió para esta versión, la unión mejora a SOL, pero no llega a Kimi:**
+  - en las 25 de prioridad 1 y 2, Kimi recoge 22 enteras, la unión 19 y SOL 17;
+  - la unión pierde algo respecto al mejor de los dos en 4: FR-RACAF 3, FR-RACAF 5 y FR-UA 3, que se quedan en «en parte», y FR-SSM 7, que se queda en «no»;
+  - ninguna propuesta recoge FR-RACAF 1 («add new objects (names, types and other attributes)»).
+- **En lo de prioridad 3, la unión cubre menos porque aplica la decisión del cliente:**
+  - la respuesta a P-001 aplaza ese trabajo, salvo lo que haga falta como base;
+  - Kimi escribió esos requisitos igualmente; SOL casi siempre los dejó fuera;
+  - el árbitro descartó 19 requisitos, todos de Kimi y de prioridad 3, y en cada uno explica que P-001 los aplaza (por ejemplo: «Renombrar dominios es trabajo ADM de prioridad 3 no imprescindible para la gestión documental de esta entrega; P-001 lo difiere»).
+
+  Frente a los 70, la unión sale por debajo de SOL y de Kimi, pero no por perder información: hace lo que el cliente decidió. Por eso la cifra que cuenta es la de prioridad 1 y 2.
+- **La unión nunca cubre más que el mejor de A y B** en ningún requisito. Cubre menos en 20: 16 son de prioridad 3, aplazados, y 4 de prioridad 1 y 2.
+- **La estimación automática no sirve:** se queda entre el 16 y el 27 %, frente al 58–76 % del autor, por la diferencia de estilo entre EARS y el documento.
+
+**Límites:**
+- **Lo que se juzga son los 3 elementos más parecidos por embeddings.** Si el elemento que cubre un requisito no sale entre los 3, la fila queda en «no» aunque esté en el catálogo. Afecta igual a las tres propuestas, pero puede bajar las cifras absolutas. Por ejemplo, FR-GSM 1 («add a new goal»), que no recoge ninguna, es de las que conviene comprobar.
+- **Un solo revisor y una sola ejecución.**
+- **El alcance lo fija una respuesta del cliente simulado** (P-001), dada con la regla del protocolo.
 
 ## En palabras sencillas
 
 Se pasó por Concilia, en inglés y sin tocar nada, un segundo documento público que trae su propia lista de requisitos escrita por sus autores. Salió a la primera, en un cuarto de hora y por menos de 2 dólares.
 
-Falta lo más importante: que el autor compare, sin saber de qué modelo es cada propuesta, si los catálogos recogen esos 70 requisitos. Así se mide la cobertura con una regla que no ha escrito nadie del proyecto.
+Después, el autor comparó a ciegas, sin saber de qué modelo era cada propuesta, si los catálogos recogen esos 70 requisitos. En lo que el cliente pidió para esta versión, la versión final de Concilia recoge el 84 %, más que SOL solo (78 %) y menos que Kimi solo (92 %). En lo que el cliente dejó para más adelante, la versión final recoge menos, y es lo correcto: el árbitro quitó lo aplazado, y Kimi lo había escrito igualmente. Es una regla que no ha escrito nadie del proyecto.
