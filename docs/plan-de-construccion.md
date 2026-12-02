@@ -88,7 +88,7 @@ Lista única de todo lo pendiente, para no dejarse nada. Cada paso del plan tien
 22. **136,** el sesgo del árbitro con el nuevo B (repite el 103), con tope de consumo de Go.
 23. **137,** el coste para una empresa que paga por uso: por fase y del flujo completo, de cada configuración.
 
-**En paralelo, desde el 10-11-2026 (autor):** la memoria. Es de tipo B: unas 20 páginas, resumen en castellano e inglés y el anexo VII sobre el uso de la IA. Está en `memoria/tfg/memoria.tex`, fuera de git, y se compila con MiKTeX (instalado el 22-10-2026) y `memoria/tfg/compilar.ps1`.
+**En paralelo, desde el 10-11-2026 (autor):** la memoria. Es de tipo B: unas 20 páginas, resumen en castellano e inglés y el anexo VII sobre el uso de la IA. Está fuera de git y se compila con MiKTeX (instalado el 22-10-2026). Desde el 02-12-2026 (autor) se trabaja en `memoria/tfg-v2/memoria.tex`, que se compila con `memoria/tfg-v2/compilar.ps1`. La primera versión, la que corrigió el ponente, queda congelada en `memoria/tfg-v1/`, y la v2 la reorienta hacia la evaluación del uso de los LLM, como pidió el ponente.
 - **Estructura del autor (22-10-2026):** 1 Introducción; 2 Desarrollo (2.1 especificación del sistema, 2.2 construcción del sistema, 2.3 validación de la solución); 3 Conclusiones.
 - **Empezada el 04-11-2026.**
 - **Lo que hay que llevar a su sitio** está en su sección temporal «Cosas que añadir a la memoria», al final de `memoria.tex` (10-11-2026).
