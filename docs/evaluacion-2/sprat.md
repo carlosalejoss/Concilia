@@ -78,7 +78,7 @@ Todo salió a la primera: ninguna reparación ni ejecución fallida, y todas con
 - **La unión nunca cubre más que el mejor de A y B** en ningún requisito. Cubre menos en 20: 16 son de prioridad 3, aplazados, y 4 de prioridad 1 y 2.
 - **La estimación automática no sirve:** se queda entre el 16 y el 27 %, frente al 58–76 % del autor, por la diferencia de estilo entre EARS y el documento.
 
-### Comprobación con los catálogos completos (02-12-2026)
+### Comprobación con los catálogos completos (02-12-2026, confirmada por el autor)
 
 En la hoja, cada requisito se juzgaba con los 3 elementos más parecidos de cada propuesta, no con el catálogo entero. Claude repasó con los tres catálogos completos las 96 casillas que no eran «sí» (55 «no» y 41 «en parte»). Siguió una regla objetiva: **una casilla solo cambia si el elemento que la cubre no estaba entre los 3 que vio el autor**. Si lo tenía delante, se queda su juicio.
 
@@ -110,7 +110,7 @@ En la hoja, cada requisito se juzgaba con los 3 elementos más parecidos de cada
 **Límites de la comprobación:**
 - **No es a ciegas:** Claude sabía de qué propuesta era cada catálogo. Por eso la regla deja fuera lo que el autor ya vio.
 - **Solo busca lo que faltaba:** no rebaja casillas generosas del autor. Por ejemplo, FR-ADM 7 queda «en parte» en SOL y en la unión, aunque ninguno de sus requisitos compara análisis de varios usuarios. El efecto sería de medio requisito de prioridad 3 en cada uno.
-- **Pendiente:** que el autor confirme las 22 casillas.
+- **Confirmada por el autor** el 02-12-2026: las 22 casillas. `sprat-cobertura.cs calcular` las aplica desde `comprobacion-catalogo-completo.csv` y da las dos cifras en `sprat/cobertura.md`.
 
 **Límites:**
 - **Lo que se juzga son los 3 elementos más parecidos por embeddings.** Si el elemento que cubre un requisito no sale entre los 3, la fila queda en «no» aunque esté en el catálogo. Se comprobó después con los catálogos completos (sección anterior): cambian 22 casillas, todas hacia arriba.

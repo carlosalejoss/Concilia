@@ -4151,3 +4151,11 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
   - **Cambio de conclusión:** las diferencias de la hoja eran sobre todo un efecto de enseñar solo los 3 más parecidos.
   - La comprobación no es a ciegas y no rebaja casillas generosas (FR-ADM 7). Está pendiente de que el autor confirme las 22 casillas, que están en `sprat/revision/comprobacion-catalogo-completo.csv`.
 - **Docs:** `sprat.md`, plan, CLAUDE.md, trazabilidad y la memoria (nuevo párrafo en el punto 26).
+- **13:15, decisión del autor:**
+  - **Confirma las 22 casillas de SPRAT.** `sprat-cobertura.cs calcular` lee ahora `comprobacion-catalogo-completo.csv` y da en `sprat/cobertura.md` la cifra a ciegas y la de después de la comprobación (prioridad 1 y 2: 94, 96 y 96 %).
+  - **Para el 120, las dos medidas (a y b):**
+    - **(a)** las hojas enseñan los 5 elementos más parecidos, no 3 (`Shown = 5` en `un-solo-modelo.cs`);
+    - **(b)** nueva orden `comprobar`, que escribe `comprobacion.csv` con las casillas que lo mostrado puede haber decidido mal: las «no» y «en parte», las trampas resueltas «no preguntadas» y lo fuera de alcance «no incluido». Claude pone el veredicto con las propuestas completas y los ids que lo deciden. `calcular` aplica solo los cambios cuyos elementos existen en la propuesta y no estaban entre los mostrados (si no, da un aviso), y añade la tabla «tras la comprobación».
+  - **Probado** de principio a fin con «Clinicas Veterinarias v0.11» (`--sin-data`) en una carpeta temporal, que después se borró: 498 filas de cobertura con 5 elementos y 386 casillas que comprobar. De las cuatro casillas de prueba se aplicaron las 2 válidas; la que estaba a la vista y la del id que no existe se rechazaron con su aviso.
+  - Son scripts de evaluación: no cambian la plataforma ni los prompts de la versión congelada.
+- **La memoria** pasó de `memoria/tfg/` a dos copias, `memoria/tfg-v1/` y `memoria/tfg-v2/`, cambiadas a las 13:06. Las dos tienen el párrafo de la comprobación de SPRAT de las 12:36. Antes de tocarlas, Claude pregunta al autor cuál es la que se mantiene.

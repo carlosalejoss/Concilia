@@ -19,7 +19,9 @@
 //             cobertura de A, B y la unión frente a los 70 requisitos y frente a
 //             los 25 de prioridad 1 y 2, con «sí» = 1 y «en parte» = ½. Al lado, la
 //             estimación automática (el elemento más parecido desde 0,70), solo
-//             como comparación: la medida es la del autor.
+//             como comparación: la medida es la del autor. Si existe
+//             revision/comprobacion-catalogo-completo.csv (02-12-2026), añade la
+//             cobertura tras la comprobación con los catálogos completos.
 //
 // Uso:
 //   dotnet run scripts/evaluacion/sprat-cobertura.cs -- hojas ["PURE · sprat (evaluación 2)"] [--api http://127.0.0.1:8080]
@@ -124,20 +126,33 @@ void Calculate()
         .Select(r => (Row: r, Key: keys[r["fila"]]!)).ToList();
     var pending = rows.Count(x => Answer(x.Row["cubierta"]) is null);
 
+    // The check against the full catalogs (02-12-2026, confirmed by the author): the
+    // sheet showed only the 3 most similar elements. A cell changes only when the
+    // element that covers it was not among them («estaba_entre_los_3» = no).
+    var checkPath = Path.Combine(sheetFolder, "comprobacion-catalogo-completo.csv");
+    var checkedCells = File.Exists(checkPath)
+        ? ReadSheet(checkPath).Where(r => r["estaba_entre_los_3"] == "no" && Answer(r["comprobacion"]) is not null)
+            .ToDictionary(r => r["fila"], r => Answer(r["comprobacion"])!)
+        : [];
+    static double Score(string? answer) => answer switch { "sí" => 1.0, "en parte" => 0.5, _ => 0.0 };
+
     string Line(string slot, Func<JsonNode, bool> filter)
     {
         var mine = rows.Where(x => x.Key["propuesta"]!.GetValue<string>() == slot && filter(x.Key)).ToList();
         var answered = mine.Where(x => Answer(x.Row["cubierta"]) is not null).ToList();
-        var human = answered.Count == 0 ? double.NaN : answered.Average(x => Answer(x.Row["cubierta"]) switch { "sí" => 1.0, "en parte" => 0.5, _ => 0.0 });
+        var human = answered.Count == 0 ? double.NaN : answered.Average(x => Score(Answer(x.Row["cubierta"])));
+        var afterCheck = answered.Count == 0 ? double.NaN
+            : answered.Average(x => Score(checkedCells.GetValueOrDefault(x.Row["fila"]) ?? Answer(x.Row["cubierta"])));
         var auto = mine.Count == 0 ? double.NaN : mine.Average(x => x.Key["similitud"]!.GetValue<double>() >= 0.70 ? 1.0 : 0.0);
         string P(double v) => double.IsNaN(v) ? "—" : (v * 100).ToString("F1", es) + " %";
-        return $"| {(slot == "unión" ? "Unión" : slot)} | {P(human)} | {answered.Count} de {mine.Count} | {P(auto)} |";
+        return $"| {(slot == "unión" ? "Unión" : slot)} | {P(human)} | {P(afterCheck)} | {answered.Count} de {mine.Count} | {P(auto)} |";
     }
 
     var md = new StringBuilder();
     md.AppendLine("# SPRAT: cobertura del catálogo frente a los requisitos del documento");
     md.AppendLine();
     md.AppendLine($"Generado por `scripts/evaluacion/sprat-cobertura.cs` el {DateTime.Now:dd-MM-yyyy HH:mm}, con la hoja `revision/cobertura.csv` revisada por el autor a ciegas (sin saber de qué propuesta es cada fila). Cobertura = (sí + ½·en parte) / requisitos revisados. «Automática»: el elemento más parecido de la propuesta llega a 0,70 de similitud; solo para comparar, la medida es la del autor.");
+    md.AppendLine().AppendLine($"«Tras la comprobación»: con las {checkedCells.Count} casillas de `revision/comprobacion-catalogo-completo.csv` en las que el elemento que cubre el requisito estaba en el catálogo, pero no entre los 3 que enseñaba la hoja (comprobación de Claude con los catálogos completos, confirmada por el autor el 02-12-2026).");
     if (pending > 0) md.AppendLine().AppendLine($"**Faltan {pending} filas por revisar.**");
     foreach (var (title, filter) in new (string, Func<JsonNode, bool>)[]
              {
@@ -147,7 +162,7 @@ void Calculate()
              })
     {
         md.AppendLine().AppendLine($"## {title}").AppendLine();
-        md.AppendLine("| Propuesta | Cobertura (autor) | Revisadas | Automática |").AppendLine("| --- | --- | --- | --- |");
+        md.AppendLine("| Propuesta | Cobertura (autor, a ciegas) | Tras la comprobación | Revisadas | Automática |").AppendLine("| --- | --- | --- | --- | --- |");
         foreach (var slot in slots) md.AppendLine(Line(slot, filter));
     }
     File.WriteAllText(Path.Combine(folder, "cobertura.md"), md.ToString(), new UTF8Encoding(false));

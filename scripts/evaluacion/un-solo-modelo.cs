@@ -22,6 +22,14 @@
 //            fila, y el orden está mezclado con una semilla fija; el origen
 //            queda en claves.json. Un requisito con el mismo texto en dos
 //            propuestas (la unión copia muchos de A) sale una sola vez.
+//            Cada fila enseña los 5 elementos más parecidos de la propuesta (3
+//            hasta el 02-12-2026; decisión del autor tras la cobertura de SPRAT).
+//   comprobar Tras rellenar el autor las hojas, escribe comprobacion.csv con las
+//            casillas que los elementos mostrados pueden haber decidido mal, con
+//            su propuesta (no es a ciegas). Claude las comprueba con las
+//            propuestas completas y pone el veredicto y los ids que lo deciden.
+//            calcular solo aplica un cambio si ninguno de esos elementos estaba
+//            entre los mostrados (autor, 02-12-2026).
 //   calcular Lee las hojas rellenas y claves.json y escribe
 //            docs/evaluacion-2/un-solo-modelo-<tanda>.md con, por fase, la
 //            cobertura, la precisión, el F1, las trampas, el coste y los
@@ -40,6 +48,7 @@
 // Uso, desde la raíz del repositorio, con la aplicación en marcha:
 //   dotnet run scripts/evaluacion/un-solo-modelo.cs -- extraer "Clínicas eval" kimi
 //   dotnet run scripts/evaluacion/un-solo-modelo.cs -- hojas kimi
+//   dotnet run scripts/evaluacion/un-solo-modelo.cs -- comprobar kimi
 //   dotnet run scripts/evaluacion/un-solo-modelo.cs -- calcular kimi
 // Opciones: --api http://localhost:8080; en extraer, --data data y --sin-data;
 // en hojas, --referencia <fichero> (otra lista de funcionalidades, para probar).
@@ -60,7 +69,7 @@ var es = CultureInfo.GetCultureInfo("es-ES");
 var utf8Bom = new UTF8Encoding(true);
 var json = new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
 string[] Slots = ["A", "B", "unión"];
-const int SampleSize = 30, Seed = 120;
+const int SampleSize = 30, Seed = 120, Shown = 5;
 
 string Folder(string batch) => Path.Combine("docs", "evaluacion-2", "revision", batch);
 
@@ -72,11 +81,14 @@ switch (options.FirstOrDefault())
     case "hojas" when options.Count >= 2:
         await Sheets(options[1]);
         break;
+    case "comprobar" when options.Count >= 2:
+        CheckSheet(options[1]);
+        break;
     case "calcular" when options.Count >= 2:
         Calculate(options[1]);
         break;
     default:
-        Console.WriteLine("Uso: un-solo-modelo.cs extraer <prefijo> <tanda> [--data data] [--sin-data] | hojas <tanda> | calcular <tanda> [--api url]");
+        Console.WriteLine("Uso: un-solo-modelo.cs extraer <prefijo> <tanda> [--data data] [--sin-data] | hojas <tanda> | comprobar <tanda> | calcular <tanda> [--api url]");
         return 1;
 }
 return 0;
@@ -228,7 +240,9 @@ async Task Sheets(string batch)
         return items.Where(i => i.Id != skipId).Select(i => (i, VectorMath.Cosine(vectorCache[query], vectorCache[i.Text])))
             .OrderByDescending(x => x.Item2).Take(count).ToList();
     }
-    string Top3(string query, List<Item> items) => string.Join("\n", Nearest(query, items, 3).Select((x, n) => $"{n + 1}. {x.Item.Text}"));
+    // The 5 most similar elements (3 until 02-12-2026: in SPRAT, the element that covered
+    // a requirement was often 4th or lower, and the cell stayed «no»; author's decision).
+    string TopN(string query, List<Item> items) => string.Join("\n", Nearest(query, items, Shown).Select((x, n) => $"{n + 1}. {x.Item.Text}"));
 
     var keys = new JsonObject();
     var random = new Random(Seed);
@@ -239,7 +253,7 @@ async Task Sheets(string batch)
         var rows = new List<(string[] Cells, JsonObject Key)>();
         foreach (var trap in traps.Where(t => t.Kind is "abierta" or "resuelta"))
             foreach (var slot in Slots)
-                rows.Add(([trap.Id, trap.Kind, trap.Topic, trap.Says, trap.ResolvedIn, Top3($"{trap.Topic}. {trap.Says}", Of("preguntas", slot)), ""],
+                rows.Add(([trap.Id, trap.Kind, trap.Topic, trap.Says, trap.ResolvedIn, TopN($"{trap.Topic}. {trap.Says}", Of("preguntas", slot)), ""],
                     new JsonObject { ["trampa"] = trap.Id, ["tipo"] = trap.Kind, ["propuesta"] = slot }));
         WriteSheet(folder, "trampas-preguntas", ["trampa", "tipo", "tema", "que_dice_cada_documento", "se_resuelve_en", "preguntas_mas_parecidas", "trata"], rows, keys, random);
     }
@@ -249,7 +263,7 @@ async Task Sheets(string batch)
         var rows = new List<(string[] Cells, JsonObject Key)>();
         foreach (var trap in traps.Where(t => t.Kind is "resuelta" or "hueco" or "fuera de alcance"))
             foreach (var slot in Slots)
-                rows.Add(([trap.Id, trap.Kind, trap.Topic, trap.Says, trap.ResolvedIn, Top3($"{trap.Topic}. {trap.Says} {trap.ResolvedIn}", Of("catalogo", slot)), ""],
+                rows.Add(([trap.Id, trap.Kind, trap.Topic, trap.Says, trap.ResolvedIn, TopN($"{trap.Topic}. {trap.Says} {trap.ResolvedIn}", Of("catalogo", slot)), ""],
                     new JsonObject { ["trampa"] = trap.Id, ["tipo"] = trap.Kind, ["propuesta"] = slot }));
         WriteSheet(folder, "trampas-catalogo", ["trampa", "tipo", "tema", "que_dice_cada_documento", "se_resuelve_en", "requisitos_mas_parecidos", "correcto"], rows, keys, random);
     }
@@ -260,7 +274,7 @@ async Task Sheets(string batch)
         foreach (var feature in features)
             foreach (var phase in new[] { "catalogo", "backlog" })
                 foreach (var slot in Slots)
-                    rows.Add(([feature.Id, feature.Name, feature.Document, phase == "catalogo" ? "catálogo" : "backlog", Top3(feature.Name, Of(phase, slot)), ""],
+                    rows.Add(([feature.Id, feature.Name, feature.Document, phase == "catalogo" ? "catálogo" : "backlog", TopN(feature.Name, Of(phase, slot)), ""],
                         new JsonObject { ["funcionalidad"] = feature.Id, ["fase"] = phase, ["propuesta"] = slot }));
         WriteSheet(folder, "cobertura", ["funcionalidad", "nombre", "documento", "fase", "elementos_mas_parecidos", "cubierta"], rows, keys, random);
     }
@@ -374,6 +388,93 @@ Dictionary<string, (string? Faithful, string? Extra)> Reviewed(string batch)
     return reviewed;
 }
 
+// ======================================================================= comprobar
+
+// The cells of the review that the elements shown (the 5 most similar) may have
+// decided wrongly, because the element that decides them was further down: those
+// a hidden element could turn into «sí» (no and en parte), and, where «sí» is the
+// wrong answer or depends on something absent, those a hidden element could spoil
+// (a resolved trap «not asked», an out-of-scope trap «not included»). Writes
+// comprobacion.csv, not blind, with the proposal of each cell; Claude fills
+// «comprobacion» with the full proposals, and in «elementos» the ids that decide it.
+// calcular only applies a change when none of those elements was among the shown.
+void CheckSheet(string batch)
+{
+    var folder = Folder(batch);
+    var keys = JsonNode.Parse(File.ReadAllText(Path.Combine(folder, "claves.json")))!;
+    var csv = new StringBuilder();
+    csv.AppendLine(string.Join(";", CheckHeader().Select(Cell)));
+    var count = 0;
+    foreach (var (sheet, column, shownColumn) in CheckedSheets())
+        foreach (var row in ReadSheet(Path.Combine(folder, $"{sheet}.csv")))
+        {
+            var key = keys[sheet]![row["fila"]]!;
+            var answer = Answer(row[column]);
+            var kind = key["tipo"]?.GetValue<string>() ?? "";
+            var check = answer is "no" or "en parte"
+                || (sheet == "trampas-preguntas" && kind == "resuelta" && answer == "no")
+                || (sheet == "trampas-catalogo" && kind == "fuera de alcance" && answer == "sí");
+            if (!check) continue;
+            var what = sheet == "cobertura" ? $"{row["funcionalidad"]} · {row["nombre"]}" : $"{row["trampa"]} · {row["tema"]}";
+            csv.AppendLine(string.Join(";", new[] { sheet, row["fila"], what, kind, PhaseOf(sheet, key), key["propuesta"]!.GetValue<string>(),
+                answer!, row[shownColumn], "", "", "" }.Select(Cell)));
+            count++;
+        }
+    File.WriteAllText(Path.Combine(folder, "comprobacion.csv"), csv.ToString(), utf8Bom);
+    Console.WriteLine($"comprobacion.csv: {count} casillas que comprobar con las propuestas completas, en {folder}");
+}
+
+// The sheets the check covers: the column answered and the column with the elements shown.
+static (string Sheet, string Column, string Shown)[] CheckedSheets() =>
+[
+    ("cobertura", "cubierta", "elementos_mas_parecidos"),
+    ("trampas-preguntas", "trata", "preguntas_mas_parecidas"),
+    ("trampas-catalogo", "correcto", "requisitos_mas_parecidos"),
+];
+static string[] CheckHeader() => ["hoja", "fila", "que", "tipo", "fase", "propuesta", "autor", "mostrados", "comprobacion", "elementos", "motivo"];
+static string PhaseOf(string sheet, JsonNode key) => sheet switch
+{
+    "trampas-preguntas" => "preguntas",
+    "trampas-catalogo" => "catalogo",
+    _ => key["fase"]!.GetValue<string>(),
+};
+
+// The changes of comprobacion.csv that follow the rule, by (sheet, row): only
+// when the deciding elements exist in that proposal and none of them was shown.
+Dictionary<(string Sheet, string Row), string> CheckedCells(string folder, JsonNode keys, JsonNode inputs, List<string> warnings)
+{
+    var result = new Dictionary<(string, string), string>();
+    var path = Path.Combine(folder, "comprobacion.csv");
+    if (!File.Exists(path)) return result;
+    var sheets = CheckedSheets().ToDictionary(s => s.Sheet, s => ReadSheet(Path.Combine(folder, $"{s.Sheet}.csv")).ToDictionary(r => r["fila"]));
+    foreach (var c in ReadSheet(path))
+    {
+        var verdict = Answer(c["comprobacion"]);
+        if (verdict is null || verdict == Answer(c["autor"])) continue;
+        var where = $"comprobacion.csv, {c["hoja"]} fila {c["fila"]}";
+        var key = keys[c["hoja"]]![c["fila"]]!;
+        var phase = PhaseOf(c["hoja"], key);
+        var slot = key["propuesta"]!.GetValue<string>();
+        var proposal = inputs["fases"]!.AsArray().FirstOrDefault(p => p!["fase"]!.GetValue<string>() == phase)?["propuestas"]?[slot]?.AsArray() ?? [];
+        var ids = c["elementos"].Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        var texts = ids.Select(id => proposal.FirstOrDefault(e => e!["id"]!.GetValue<string>() == id)?["texto"]?.GetValue<string>()).ToList();
+        if (ids.Length == 0 || texts.Any(t => t is null))
+        {
+            warnings.Add($"{where}: sin elementos o con un id que no está en la propuesta; no se aplica.");
+            continue;
+        }
+        // The elements shown come from the sheet itself, not from comprobacion.csv.
+        var shown = sheets[c["hoja"]][c["fila"]][CheckedSheets().First(s => s.Sheet == c["hoja"]).Shown];
+        if (texts.Any(t => shown.Contains(t!)))
+        {
+            warnings.Add($"{where}: el elemento estaba entre los mostrados; se queda el juicio del autor.");
+            continue;
+        }
+        result[(c["hoja"], c["fila"])] = verdict;
+    }
+    return result;
+}
+
 // ======================================================================= calcular
 
 void Calculate(string batch)
@@ -410,9 +511,16 @@ void Calculate(string batch)
     var trapsC = Answered("trampas-catalogo", "correcto");
     var discrepancies = Answered("discrepancias", "real");
 
-    (double Value, int Cases) Coverage(string phase, string slot)
+    // The same answers after Claude's check with the full proposals (comprobacion.csv), if there is one.
+    var checkWarnings = new List<string>();
+    var checkedCells = CheckedCells(folder, keys, inputs, checkWarnings);
+    List<(Dictionary<string, string> Row, JsonNode Key)> AfterCheck(List<(Dictionary<string, string> Row, JsonNode Key)> rows, string name, string column) =>
+        rows.Select(x => checkedCells.TryGetValue((name, x.Row["fila"]), out var verdict)
+            ? (new Dictionary<string, string>(x.Row) { [column] = verdict }, x.Key) : x).ToList();
+
+    (double Value, int Cases) Coverage(string phase, string slot, List<(Dictionary<string, string> Row, JsonNode Key)>? from = null)
     {
-        var rows = coverage.Where(x => x.Key["fase"]!.GetValue<string>() == phase && x.Key["propuesta"]!.GetValue<string>() == slot).ToList();
+        var rows = (from ?? coverage).Where(x => x.Key["fase"]!.GetValue<string>() == phase && x.Key["propuesta"]!.GetValue<string>() == slot).ToList();
         return (rows.Count == 0 ? 0 : rows.Average(x => Score(Answer(x.Row["cubierta"]))), rows.Count);
     }
     (double Value, int Cases) Precision(string slot)
@@ -520,6 +628,36 @@ void Calculate(string batch)
         md.AppendLine($"- **{(phase == "catalogo" ? "Catálogo" : "Backlog")}:** {rows.Count(x => Answer(x.Row["real"]) == "sí")} de {rows.Count} eran algo que revisar de verdad.");
     }
     md.AppendLine();
+
+    // Claude's check with the full proposals: the author judged with the 5 most similar elements.
+    if (checkedCells.Count > 0 || checkWarnings.Count > 0)
+    {
+        var coverageChecked = AfterCheck(coverage, "cobertura", "cubierta");
+        var trapsQChecked = AfterCheck(trapsQ, "trampas-preguntas", "trata");
+        var trapsCChecked = AfterCheck(trapsC, "trampas-catalogo", "correcto");
+        string Pair((double Value, int Cases) before, (double Value, int Cases) after) => before.Cases == 0 ? "—"
+            : $"{(before.Value * 100).ToString("F0", es)} → {(after.Value * 100).ToString("F0", es)} %";
+        md.AppendLine("## Tras la comprobación con las propuestas completas");
+        md.AppendLine();
+        md.AppendLine($"El autor juzgó cada fila con los {Shown} elementos más parecidos de la propuesta. Claude comprobó con las propuestas completas las casillas que eso podía decidir mal " +
+            $"(`comprobacion.csv`, sin ciegas), y solo cambian las que dependen de un elemento que no estaba entre los mostrados: {checkedCells.Count}. Cada cifra, del juicio del autor a la de después de la comprobación.");
+        md.AppendLine();
+        md.AppendLine("| | Cobertura del catálogo | Cobertura del backlog | F1 del catálogo | Trampas abiertas que pregunta | Resueltas que pregunta de más | Trampas del catálogo bien tratadas |");
+        md.AppendLine("| --- | --- | --- | --- | --- | --- | --- |");
+        foreach (var slot in Slots)
+        {
+            var p = Precision(slot);
+            var (cb, ca) = (Coverage("catalogo", slot), Coverage("catalogo", slot, coverageChecked));
+            var f1 = p.Cases == 0 || cb.Cases == 0 ? "—" : $"{(F1(cb.Value, p.Value) * 100).ToString("F0", es)} → {(F1(ca.Value, p.Value) * 100).ToString("F0", es)} %";
+            md.AppendLine($"| {Name(slot)} | {Pair(cb, ca)} | {Pair(Coverage("backlog", slot), Coverage("backlog", slot, coverageChecked))} | {f1} | " +
+                $"{Pair(TrapScore(trapsQ, "trata", slot, "abierta"), TrapScore(trapsQChecked, "trata", slot, "abierta"))} | " +
+                $"{Pair(TrapScore(trapsQ, "trata", slot, "resuelta"), TrapScore(trapsQChecked, "trata", slot, "resuelta"))} | " +
+                $"{Pair(TrapScore(trapsC, "correcto", slot, "resuelta", "hueco", "fuera de alcance"), TrapScore(trapsCChecked, "correcto", slot, "resuelta", "hueco", "fuera de alcance"))} |");
+        }
+        md.AppendLine();
+        foreach (var w in checkWarnings) md.AppendLine($"- {w}");
+        if (checkWarnings.Count > 0) md.AppendLine();
+    }
 
     if (pending.Count > 0)
     {
