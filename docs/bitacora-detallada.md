@@ -4138,3 +4138,16 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **La unión nunca cubre más que el mejor de A y B;** cubre menos en 20 requisitos (16 de prioridad 3). La estimación automática (similitud ≥ 0,70) da entre el 16 y el 27 %, inútil.
 - **Límite:** se juzgó con los 3 elementos más parecidos de cada propuesta, así que las cifras absolutas pueden quedarse cortas, igual en las tres. Conviene comprobar FR-GSM 1 («add a new goal»), que no recoge ninguna.
 - **Docs:** `docs/evaluacion-2/sprat.md`, plan, CLAUDE.md, trazabilidad y punto 26 de la memoria (compila).
+
+## 02-12-2026, 12:36 (sesión, hito 27: SPRAT con los catálogos completos y el 119 tras la suspensión)
+
+- **El 119 tras la suspensión del equipo.** El catálogo 3 se lanzó el 01-12 a las 16:33 y el equipo se suspendió justo después. Docker se quedó congelado con el trabajo dentro, y el catálogo siguió al despertar el equipo hacia las 12:00 del 02-12. El script de espera tenía un tope de 2 horas de reloj, así que se rindió y avisó de un fallo que no era. Se relanzó sin tope y sin repetir el catálogo (`p119_resto2.py`, fuera del repositorio).
+- **Catálogo 3, válido a la primera.** El árbitro y B se detuvieron al compactar con la salida ya escrita, como en los catálogos 1 y 2, así que su consumo es estimado. Validado tal cual, con 8 discrepancias marcadas como revisadas. Backlog 1 lanzado a las 12:26.
+- **SPRAT con los catálogos completos** (a petición del autor). Claude repasó con los tres catálogos enteros las 96 casillas que no eran «sí», con una regla: una casilla solo cambia si el elemento que la cubre no estaba entre los 3 que vio el autor.
+  - Cambian 22 casillas, todas hacia arriba. Hay otras 4 en las que el elemento estaba a la vista y se quedan como las juzgó el autor.
+  - Ejemplos: FR-GSM 1 («add a new goal») está en las tres propuestas; FR-RACAF 1, como los tipos y objetos de datos de RACAF; FR-RS 1 y 2, en la plantilla de requisitos de la unión.
+  - Prioridad 1 y 2: SOL 94 %, Kimi 96 % y unión 96 %; a ciegas eran 78, 92 y 84 %. La unión ya no pierde nada respecto al mejor de A y B en lo que pidió el cliente.
+  - Prioridad 3: 50,0, 73,3 y 53,3 %. Se mantiene lo de P-001.
+  - **Cambio de conclusión:** las diferencias de la hoja eran sobre todo un efecto de enseñar solo los 3 más parecidos.
+  - La comprobación no es a ciegas y no rebaja casillas generosas (FR-ADM 7). Está pendiente de que el autor confirme las 22 casillas, que están en `sprat/revision/comprobacion-catalogo-completo.csv`.
+- **Docs:** `sprat.md`, plan, CLAUDE.md, trazabilidad y la memoria (nuevo párrafo en el punto 26).

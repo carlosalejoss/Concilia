@@ -64,7 +64,7 @@ Todo salió a la primera: ninguna reparación ni ejecución fallida, y todas con
 | Los 70 | 58,6 % | 75,7 % | 57,9 % |
 | *Estimación automática (similitud ≥ 0,70), los 70* | *22,9 %* | *27,1 %* | *15,7 %* |
 
-**Qué se ve:**
+**Qué se ve en el juicio a ciegas** (la comprobación con los catálogos completos, más abajo, cambia la primera conclusión):
 - **En lo que se pidió para esta versión, la unión mejora a SOL, pero no llega a Kimi:**
   - en las 25 de prioridad 1 y 2, Kimi recoge 22 enteras, la unión 19 y SOL 17;
   - la unión pierde algo respecto al mejor de los dos en 4: FR-RACAF 3, FR-RACAF 5 y FR-UA 3, que se quedan en «en parte», y FR-SSM 7, que se queda en «no»;
@@ -78,8 +78,42 @@ Todo salió a la primera: ninguna reparación ni ejecución fallida, y todas con
 - **La unión nunca cubre más que el mejor de A y B** en ningún requisito. Cubre menos en 20: 16 son de prioridad 3, aplazados, y 4 de prioridad 1 y 2.
 - **La estimación automática no sirve:** se queda entre el 16 y el 27 %, frente al 58–76 % del autor, por la diferencia de estilo entre EARS y el documento.
 
+### Comprobación con los catálogos completos (02-12-2026)
+
+En la hoja, cada requisito se juzgaba con los 3 elementos más parecidos de cada propuesta, no con el catálogo entero. Claude repasó con los tres catálogos completos las 96 casillas que no eran «sí» (55 «no» y 41 «en parte»). Siguió una regla objetiva: **una casilla solo cambia si el elemento que la cubre no estaba entre los 3 que vio el autor**. Si lo tenía delante, se queda su juicio.
+
+- **Resultado:** cambian 22 casillas, todas hacia arriba (`sprat/revision/comprobacion-catalogo-completo.csv`, con el elemento que cubre cada una y su texto). Hay otras 4 en las que Claude habría dado más, pero el elemento estaba a la vista, así que se quedan como las juzgó el autor.
+- **Ejemplos:**
+  - FR-GSM 1 («add a new goal») está en las tres propuestas: en la unión, «WHEN an analyst adds a goal…» (RF-040). No salió entre los 3 porque los más parecidos hablaban de editar y fusionar objetivos.
+  - FR-RACAF 1 («add new objects») está en las tres como la definición de tipos y objetos de datos de RACAF.
+  - FR-RS 1 y FR-RS 2 están en la unión como la plantilla de entrada de requisitos (RF-062).
+- **Por qué no es un error del autor:** juzgó bien lo que tenía delante. El fallo es del método: los embeddings comparan un estilo con otro y a veces no ponen arriba el elemento que cubre.
+
+| | SOL (A) | Kimi (B) | Unión |
+| --- | --- | --- | --- |
+| **Prioridad 1 y 2 (25), tras la comprobación** | 94,0 % | 96,0 % | **96,0 %** |
+| *Prioridad 1 y 2, juicio a ciegas del autor* | *78,0 %* | *92,0 %* | *84,0 %* |
+| Prioridad 3 (45), tras la comprobación | 50,0 % | 73,3 % | 53,3 % |
+| Los 70, tras la comprobación | 65,7 % | 81,4 % | 68,6 % |
+
+**Qué cambia en la conclusión:**
+- **En lo que el cliente pidió, las tres propuestas quedan casi iguales.**
+  - La unión empata con Kimi (96 %) y SOL queda medio requisito por detrás (94 %).
+  - La unión ya no pierde nada respecto al mejor de A y B en ningún requisito de prioridad 1 y 2.
+  - Lo único que falta en las tres es la delegación de roles en sentido estricto (FR-RACAF 11) y la lista de escenarios que comparten atributos (FR-SSM 7): las dos, «en parte».
+  - La diferencia que daba la hoja (78, 92 y 84 %) era sobre todo un efecto de qué elementos se enseñaban.
+- **En lo aplazado, se mantiene lo que ya se vio:**
+  - la unión queda en 14 requisitos por debajo de Kimi, todos de prioridad 3;
+  - Kimi escribió lo aplazado igualmente, y el árbitro lo quitó porque P-001 lo aplaza.
+- **La unión nunca cubre más que el mejor de A y B**, ni antes ni después de la comprobación.
+
+**Límites de la comprobación:**
+- **No es a ciegas:** Claude sabía de qué propuesta era cada catálogo. Por eso la regla deja fuera lo que el autor ya vio.
+- **Solo busca lo que faltaba:** no rebaja casillas generosas del autor. Por ejemplo, FR-ADM 7 queda «en parte» en SOL y en la unión, aunque ninguno de sus requisitos compara análisis de varios usuarios. El efecto sería de medio requisito de prioridad 3 en cada uno.
+- **Pendiente:** que el autor confirme las 22 casillas.
+
 **Límites:**
-- **Lo que se juzga son los 3 elementos más parecidos por embeddings.** Si el elemento que cubre un requisito no sale entre los 3, la fila queda en «no» aunque esté en el catálogo. Afecta igual a las tres propuestas, pero puede bajar las cifras absolutas. Por ejemplo, FR-GSM 1 («add a new goal»), que no recoge ninguna, es de las que conviene comprobar.
+- **Lo que se juzga son los 3 elementos más parecidos por embeddings.** Si el elemento que cubre un requisito no sale entre los 3, la fila queda en «no» aunque esté en el catálogo. Se comprobó después con los catálogos completos (sección anterior): cambian 22 casillas, todas hacia arriba.
 - **Un solo revisor y una sola ejecución.**
 - **El alcance lo fija una respuesta del cliente simulado** (P-001), dada con la regla del protocolo.
 
@@ -87,4 +121,6 @@ Todo salió a la primera: ninguna reparación ni ejecución fallida, y todas con
 
 Se pasó por Concilia, en inglés y sin tocar nada, un segundo documento público que trae su propia lista de requisitos escrita por sus autores. Salió a la primera, en un cuarto de hora y por menos de 2 dólares.
 
-Después, el autor comparó a ciegas, sin saber de qué modelo era cada propuesta, si los catálogos recogen esos 70 requisitos. En lo que el cliente pidió para esta versión, la versión final de Concilia recoge el 84 %, más que SOL solo (78 %) y menos que Kimi solo (92 %). En lo que el cliente dejó para más adelante, la versión final recoge menos, y es lo correcto: el árbitro quitó lo aplazado, y Kimi lo había escrito igualmente. Es una regla que no ha escrito nadie del proyecto.
+Después, el autor comparó a ciegas, sin saber de qué modelo era cada propuesta, si los catálogos recogen esos 70 requisitos. Para cada uno veía los 3 requisitos más parecidos de cada catálogo. En lo que el cliente pidió para esta versión, la versión final de Concilia recogía el 84 %, más que SOL solo (78 %) y menos que Kimi solo (92 %).
+
+Al repasar después los catálogos completos se vio que a veces el requisito que cubría no estaba entre esos 3. Con los catálogos enteros, la versión final recoge el 96 % de lo que pidió el cliente, igual que Kimi y un poco más que SOL (94 %). Lo que el cliente dejó para más adelante, la versión final lo recoge menos, y es lo correcto: el árbitro quitó lo aplazado, y Kimi lo había escrito igualmente. Es una regla que no ha escrito nadie del proyecto.
