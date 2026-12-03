@@ -4186,3 +4186,7 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
   - el autor juzga a ciegas, sin ver lo de Claude, una muestra en `revision/kimi/autor/`: las 39 discrepancias, 15 filas de cada hoja de trampas, 30 de la muestra y 100 de la cobertura (`muestra-autor`, semilla 121);
   - `acuerdo` mide el acuerdo (porcentaje y kappa de Cohen) en `docs/evaluacion-2/acuerdo-kimi.md` y escribe las hojas finales con la respuesta del autor donde la hay;
   - si coinciden poco, el autor revisa más filas. En la memoria se cuenta como «juez IA validado con el acuerdo con el autor».
+- **Paso 120, las hojas de Claude (03-12-2026).** Claude rellenó las 750 filas en `revision/kimi/claude/` leyendo solo las hojas, sin abrir `claves.json` ni `entradas.json`, y con los mismos criterios que se dieron al autor. Juzgó cada fila con los elementos mostrados; lo oculto se mira después, en `comprobar`.
+  - Resultados: discrepancias, 12 «sí» y 27 «no»; trampas de preguntas, 11 sí, 2 en parte y 44 no; trampas del catálogo, 58 sí y 8 no; muestra, los 90 requisitos fieles, sin repetir y sin sobrar; cobertura, 314 sí, 139 en parte y 45 no.
+  - Hubo un fallo de codificación: las respuestas pasadas por la entrada estándar se leyeron en cp1252. Se corrigió antes del commit y se comprobó que no queda ningún texto mal escrito.
+  - Las hojas van en un commit antes de ver las del autor, para que conste que los dos juicios son independientes.
