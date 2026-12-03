@@ -4179,3 +4179,4 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Cambio frente al plan:** las decisiones del cliente se respondieron con la regla del paso 105, la misma que en PURE y SPRAT, en lugar de «la primera opción», que no sirve cuando la sugerencia no da opciones.
 - **Docs:** `repeticiones.md`, plan, CLAUDE.md, trazabilidad, costes y el punto 27 de la memoria v2 (compila).
 - **Pendiente:** que el autor cierre el 119; después lanza `un-solo-modelo.cs extraer` para el 120.
+- **El autor cierra el 119** el 03-12-2026. Empieza el 120: el autor lanza `un-solo-modelo.cs extraer "Clínicas eval" kimi`.
