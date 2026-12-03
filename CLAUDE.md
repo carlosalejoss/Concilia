@@ -62,7 +62,7 @@ Hitos 0 a 5 completados. Hito 6 (catálogo v1.3) cerrado tras medir la v1.4 (ver
     - con dos modelos fuertes, Concilia queda al nivel del mejor, nunca es la peor y es algo más precisa, por unas 4,4 veces el coste; con LUNA (evaluación 1), empeoraba;
     - enseñar solo los 5 más parecidos subestima la cobertura en unos 15–16 puntos.
 
-    Siguiente: el 121 (SOL ‖ SOL), cuando el autor cierre el 120.
+    El autor cerró el 120 el 03-12-2026. Siguiente: el 121 (SOL ‖ SOL; instrucciones al día en el plan).
 
   Todo lo pendiente, en orden, está en «Lo que queda, en orden» de `docs/plan-de-construccion.md`; los pasos del hito 23 explican qué hace el autor y qué hace Claude. Se trabaja siguiendo `docs/plan-de-construccion.md`, un paso cada vez. El proyecto se llama Concilia desde el 13-10-2026 (antes ReqArbiter, nombre provisional).
 
