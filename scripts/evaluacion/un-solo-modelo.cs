@@ -756,8 +756,8 @@ void Calculate(string batch)
             : $"{(before.Value * 100).ToString("F0", es)} → {(after.Value * 100).ToString("F0", es)} %";
         md.AppendLine("## Tras la comprobación con las propuestas completas");
         md.AppendLine();
-        md.AppendLine($"El autor juzgó cada fila con los {Shown} elementos más parecidos de la propuesta. Claude comprobó con las propuestas completas las casillas que eso podía decidir mal " +
-            $"(`comprobacion.csv`, sin ciegas), y solo cambian las que dependen de un elemento que no estaba entre los mostrados: {checkedCells.Count}. Cada cifra, del juicio del autor a la de después de la comprobación.");
+        md.AppendLine($"Las hojas se juzgaron a ciegas con los {Shown} elementos más parecidos de la propuesta (Claude todas las filas y el autor una muestra; manda la respuesta del autor). Claude comprobó con las propuestas completas las casillas que eso podía decidir mal " +
+            $"(`comprobacion.csv`, sin ciegas), y solo cambian las que dependen de un elemento que no estaba entre los mostrados: {checkedCells.Count}. Cada cifra, del juicio a ciegas a la de después de la comprobación.");
         md.AppendLine();
         md.AppendLine("| | Cobertura del catálogo | Cobertura del backlog | F1 del catálogo | Trampas abiertas que pregunta | Resueltas que pregunta de más | Trampas del catálogo bien tratadas |");
         md.AppendLine("| --- | --- | --- | --- | --- | --- | --- |");

@@ -4190,3 +4190,28 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
   - Resultados: discrepancias, 12 «sí» y 27 «no»; trampas de preguntas, 11 sí, 2 en parte y 44 no; trampas del catálogo, 58 sí y 8 no; muestra, los 90 requisitos fieles, sin repetir y sin sobrar; cobertura, 314 sí, 139 en parte y 45 no.
   - Hubo un fallo de codificación: las respuestas pasadas por la entrada estándar se leyeron en cp1252. Se corrigió antes del commit y se comprobó que no queda ningún texto mal escrito.
   - Las hojas van en un commit antes de ver las del autor, para que conste que los dos juicios son independientes.
+
+## 03-12-2026, 13:20 (sesión, hito 27: paso 120 hecho)
+
+- **La muestra del autor, a ciegas:** las 39 discrepancias, 15 filas de cada hoja de trampas, 30 de la muestra y 100 de la cobertura, rellenadas archivo por archivo, con instrucciones de Claude para cada una. Formato comprobado sin revelar el acuerdo, para no influirle.
+- **Acuerdo** (`acuerdo kimi` → `docs/evaluacion-2/acuerdo-kimi.md`):
+  - discrepancias 95 % (kappa 0,87), trampas de preguntas 93 % (0,85), trampas del catálogo 93 % (0,84), muestra 90–100 % y cobertura 87 % (0,75);
+  - el kappa de `fiel` es 0 con un 90 % de acuerdo: Claude marcó «sí» en las 30 filas, y sin variación el kappa no puede pasar de 0;
+  - 20 diferencias, sin concentrarse en ninguna propuesta. En la cobertura, Claude fue más generoso en 7 y más estricto en 6. Los 3 «en parte» de la muestra que vio el autor eran de A y de B, así que el juicio de Claude acercaba los modelos solos a Concilia. En las hojas finales manda el autor.
+- **Comprobación con las propuestas completas** (`comprobar kimi`): 244 casillas. Claude las juzgó con las propuestas completas de `entradas.json`.
+  - **Primera revisión del autor** (`comprobacion-para-revisar.csv`): de acuerdo en 54 y en desacuerdo en 92. Fallo de la hoja de Claude: solo enseñaba los elementos nuevos y no los 5 ya juzgados, así que el autor juzgó cada elemento nuevo como si tuviera que cubrirlo todo. En 84 de las 92, lo que echaba en falta estaba entre los 5.
+  - **Segunda revisión** (`comprobacion-segunda-revision.csv`), con los 5 y los nuevos y la respuesta de Claude a cada nota: de acuerdo en 91 de 92. Claude dio la razón al autor en 8: el nivel 5 en el backlog, cargos de la visita, huecos de solo recepción, resultados en la app y agenda sin conexión. En la que no (F13, backlog de B) se quedó la respuesta del autor.
+  - **Resultado:** 140 cambios (96 de «en parte» a «sí», 34 de «no» a «sí» y 10 de «no» a «en parte»), en proporción parecida en A, B y la unión; ninguna trampa de preguntas cambia.
+- **Resultados** (`calcular kimi` → `un-solo-modelo-kimi.md`; análisis en `un-solo-modelo.md`). SOL, Kimi y Concilia, del juicio a ciegas a tras la comprobación:
+  - cobertura del catálogo: 78 → 95, 82 → 96 y 78 → 96 %;
+  - cobertura del backlog: 74 → 90, 70 → 86 y 79 → 93 %;
+  - precisión: 98, 97 y 100 %;
+  - trampas del catálogo: 100 % las tres;
+  - preguntas: abiertas 75, 100 y 100 % y resueltas de más 3, 0 y 7 %;
+  - discrepancias reales: 0 de 2 en el catálogo y 10 de 37 en el backlog;
+  - coste del flujo de clínicas: 1,10, 1,54 y 4,85 $; minutos: 9,2, 19,1 y 33,5.
+- **Conclusión:** con dos modelos fuertes, Concilia queda al nivel del mejor, nunca es la peor y es algo más precisa, por unas 4,4 veces el coste. Con LUNA (evaluación 1, PURE), la unión empeoraba frente a SOL solo. La hipótesis fuerte no se confirma; queda «cuándo compensa y a qué coste», y el 121 dirá si lo que aporta viene de usar modelos distintos.
+- **Conversación con el autor:** preguntó si el TFG pierde sentido. Claude respondió que no: es un resultado medido que reorienta las conclusiones hacia «cuándo sirve y cuánto cuesta», en la línea que pidió el ponente, y que conviene comentarlo con el ponente y la directora. También preguntó si un juez IA podía favorecer a alguna propuesta. Claude lo comprobó con `claves.json`, ya cerrada la parte a ciegas: no hay tendencia a favor de Concilia; si acaso, el juicio de Claude favorecía a los modelos solos en la precisión.
+- **Cambio en el script:** el texto de «Tras la comprobación» de `un-solo-modelo.cs` dice que juzgaron Claude todas las filas y el autor una muestra, en lugar de «el autor juzgó cada fila».
+- **Docs:** `un-solo-modelo.md`, `un-solo-modelo-kimi.md`, `acuerdo-kimi.md`, las hojas finales y las de revisión, plan, CLAUDE.md, trazabilidad y el punto 28 de la memoria v2.
+- **Pendiente:** que el autor cierre el 120. Siguiente, el 121 (SOL ‖ SOL): el autor cambia `RUNNER_PROVIDER_B` y el modelo B en `.env` y reinicia la API; antes, actualizar las instrucciones del paso, que aún nombran a LUNA.
