@@ -4160,3 +4160,22 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
   - Son scripts de evaluación: no cambian la plataforma ni los prompts de la versión congelada.
 - **La memoria** pasó de `memoria/tfg/` a dos copias, `memoria/tfg-v1/` y `memoria/tfg-v2/`, cambiadas a las 13:06. Las dos tienen el párrafo de la comprobación de SPRAT de las 12:36. Antes de tocarlas, Claude pregunta al autor cuál es la que se mantiene.
 - **La memoria, en la v2 (autor, 02-12-2026):** se trabaja en `memoria/tfg-v2/`; `memoria/tfg-v1/` es la primera versión, congelada. Añadido a la v2 que el autor confirmó las 22 casillas de SPRAT y lo que cambia en las hojas del 120 (5 elementos y la comprobación en los dos sentidos). La ruta, actualizada en el plan y en CLAUDE.md. `docs/contenido-memoria.md` no se toca, por decisión del autor del 01-12.
+
+## 03-12-2026, 08:50 (sesión, hito 27: paso 119 hecho)
+
+- **El 02-12 a las 13:26 se lanzó el backlog 3 sin esperar a las 17:10.** Cabía en la ventana de 5 horas de Go: quedaban 1,64 $ de Kimi y la parte de B de un backlog cuesta unos 0,68 $. Terminó válido a las 13:47. El primer intento de lanzarlo falló en el script de Claude, antes de llegar a la API: no lanzó nada ni gastó.
+- **Los 9 trabajos, válidos a la primera** (`repeticiones.cs` → `docs/evaluacion-2/repeticiones-tablas.md`; análisis en `repeticiones.md`). Dos reparaciones automáticas: `REF-FRAG` de B en el catálogo 2 y `CLAVE-DUP` del árbitro en el backlog 1.
+- **Lo que se parecen las repeticiones** (par «parecido» o «mismo»):
+  - preguntas: A 70 %, B 65 % y unión 73 %;
+  - catálogo: 99 % en las tres (con par «mismo», 71, 74 y 70 %); la unión oscila entre 239 y 268 requisitos;
+  - backlog: 90, 95 y 93 %.
+- **Lo vigilado del paso 143:**
+  - el árbitro de los 3 catálogos y el del backlog 2 se detuvieron al compactar con la salida escrita: van al límite del contexto;
+  - historias que juntan varias: 7, 9 y 4 (3–9 %);
+  - criterios sin citar: 182 de 442, 129 de 346 y 37 de 345 (11–41 %);
+  - discrepancias del backlog: 10, 0 y 10, y ninguna en las preguntas ni en el catálogo.
+- **Coste:** 16,14 $ para una empresa (18,95 $ a precio completo), de ello Kimi 4,73 $. Quedan de Go hasta el 11-12: 3,21 $ del mes y 2,76 $ de la semana.
+- **Incidencia:** la duración del catálogo 3 no sirve (1.193 minutos de reloj por la suspensión); su árbitro tardó 16,8 minutos reales. No se repitió: la salida es válida y la entrada, la misma.
+- **Cambio frente al plan:** las decisiones del cliente se respondieron con la regla del paso 105, la misma que en PURE y SPRAT, en lugar de «la primera opción», que no sirve cuando la sugerencia no da opciones.
+- **Docs:** `repeticiones.md`, plan, CLAUDE.md, trazabilidad, costes y el punto 27 de la memoria v2 (compila).
+- **Pendiente:** que el autor cierre el 119; después lanza `un-solo-modelo.cs extraer` para el 120.

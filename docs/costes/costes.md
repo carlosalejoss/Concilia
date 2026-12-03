@@ -1,6 +1,6 @@
 # Coste en tiempo y en dinero
 
-Generado por `scripts/evaluacion/costes.cs` el 01-12-2026 11:05, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
+Generado por `scripts/evaluacion/costes.cs` el 03-12-2026 08:47, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
 
 **Cómo leer las cifras:**
 - **Tokens:** los que da Claude Code al terminar cada ejecución. Una ejecución que la plataforma detuvo antes del final no tiene dato y se **estima** a partir de su consola (paso 95; error en `estimador.md`). Las cifras con estimación llevan `*`; las que tienen ejecuciones sin dato ni estimación son un mínimo y llevan `≥`.
@@ -175,6 +175,15 @@ Solo los trabajos del flujo, no los experimentos (los nuevos arbitrajes y la ron
 | PURE · sprat (evaluación 2) | Sugerencias de respuesta | 1 | 76.171 | 16.629 | 0,24 | 0,32 | 3 |
 | PURE · sprat (evaluación 2) | Catálogo | 1 | 378.088 | 56.224 | 0,93 | 1,32 | 6 |
 | **PURE · sprat (evaluación 2)** | **Total** | 3 | **698.380** | **114.938** | **1,81** | **2,55** | **14** |
+| Clínicas eval 1 | Preguntas | 1 | 444.684 | 56.737 | 0,95 | 1,46 | 8 |
+| Clínicas eval 1 | Sugerencias de respuesta | 1 | 153.727 | 18.588 | 0,31 | 0,49 | 3 |
+| Clínicas eval 1 | Catálogo | 3 | 1.669.854* | 360.516* | 6,62* | 6,94* | 1219 |
+| Clínicas eval 1 | Backlog | 3 | 1.748.280* | 387.703* | 6,36* | 7,37* | 46 |
+| **Clínicas eval 1** | **Total** | 8 | **4.016.545*** | **823.544*** | **14,24*** | **16,27*** | **1276** |
+| Clínicas eval 2 | Preguntas | 1 | 406.565 | 54.178 | 0,99 | 1,35 | 7 |
+| **Clínicas eval 2** | **Total** | 1 | **406.565** | **54.178** | **0,99** | **1,35** | **7** |
+| Clínicas eval 3 | Preguntas | 1 | 421.680 | 48.232 | 0,91 | 1,33 | 6 |
+| **Clínicas eval 3** | **Total** | 1 | **421.680** | **48.232** | **0,91** | **1,33** | **6** |
 
 ## 4. Antes y después: la misma fase con distintas versiones del prompt
 
