@@ -24,6 +24,14 @@
 //            propuestas (la unión copia muchos de A) sale una sola vez.
 //            Cada fila enseña los 5 elementos más parecidos de la propuesta (3
 //            hasta el 02-12-2026; decisión del autor tras la cobertura de SPRAT).
+//   muestra-autor  Quién juzga (autor, 03-12-2026): Claude rellena todas las
+//            filas en claude/, leyendo solo las hojas, y el autor juzga a ciegas,
+//            sin ver lo de Claude, una muestra de cada hoja en autor/: todas las
+//            discrepancias, 15 filas de cada hoja de trampas, 30 de la muestra
+//            y 100 de la cobertura.
+//   acuerdo  Mide el acuerdo entre los dos (porcentaje y kappa de Cohen) en
+//            docs/evaluacion-2/acuerdo-<tanda>.md y escribe las hojas finales:
+//            las de Claude, con la respuesta del autor donde la hay.
 //   comprobar Tras rellenar el autor las hojas, escribe comprobacion.csv con las
 //            casillas que los elementos mostrados pueden haber decidido mal, con
 //            su propuesta (no es a ciegas). Claude las comprueba con las
@@ -80,6 +88,12 @@ switch (options.FirstOrDefault())
         break;
     case "hojas" when options.Count >= 2:
         await Sheets(options[1]);
+        break;
+    case "muestra-autor" when options.Count >= 2:
+        AuthorSample(options[1]);
+        break;
+    case "acuerdo" when options.Count >= 2:
+        Agreement(options[1]);
         break;
     case "comprobar" when options.Count >= 2:
         CheckSheet(options[1]);
@@ -386,6 +400,109 @@ Dictionary<string, (string? Faithful, string? Extra)> Reviewed(string batch)
             reviewed[row["requisito"]] = (row["fiel"], row["sobra"]);
     }
     return reviewed;
+}
+
+// ================================================================ muestra-autor y acuerdo
+
+// Who judges (author, 03-12-2026): Claude fills every row of the sheets, reading only
+// the sheets (not claves.json nor entradas.json), in claude/; the author judges blind,
+// without seeing Claude's answers, a sample of each sheet in autor/. «acuerdo» measures
+// how much they agree on the rows both judged (before any discussion) and writes the
+// final sheets: Claude's answers, with the author's wherever the author answered.
+static (string Sheet, string[] Columns, int Rows)[] JudgedSheets() =>
+[
+    ("discrepancias", ["real"], int.MaxValue),
+    ("trampas-preguntas", ["trata"], 15),
+    ("trampas-catalogo", ["correcto"], 15),
+    ("muestra", ["fiel", "repetido", "sobra"], 30),
+    ("cobertura", ["cubierta"], 100),
+];
+
+void AuthorSample(string batch)
+{
+    var folder = Folder(batch);
+    Directory.CreateDirectory(Path.Combine(folder, "autor"));
+    Directory.CreateDirectory(Path.Combine(folder, "claude"));
+    var random = new Random(Seed + 1);
+    foreach (var (sheet, _, count) in JudgedSheets())
+    {
+        var source = Path.Combine(folder, $"{sheet}.csv");
+        var claude = Path.Combine(folder, "claude", $"{sheet}.csv");
+        if (!File.Exists(claude)) File.Copy(source, claude);
+        var text = File.ReadAllText(source).TrimStart('﻿');
+        var rows = ReadSheet(source);
+        var header = text[..text.IndexOf('\n')].TrimEnd('\r');
+        var chosen = rows.OrderBy(_ => random.Next()).Take(count).OrderBy(r => int.Parse(r["fila"])).ToList();
+        var csv = new StringBuilder().AppendLine(header);
+        foreach (var r in chosen) csv.AppendLine(string.Join(";", r.Values.Select(Cell)));
+        File.WriteAllText(Path.Combine(folder, "autor", $"{sheet}.csv"), csv.ToString(), utf8Bom);
+        Console.WriteLine($"autor/{sheet}.csv: {chosen.Count} de {rows.Count} filas");
+    }
+}
+
+void Agreement(string batch)
+{
+    var folder = Folder(batch);
+    var md = new StringBuilder();
+    md.AppendLine($"# Acuerdo entre el autor y Claude (paso 120): {batch}");
+    md.AppendLine();
+    md.AppendLine($"Generado por `scripts/evaluacion/un-solo-modelo.cs acuerdo` el {DateTime.Now:dd-MM-yyyy HH:mm}. Claude rellenó todas las filas leyendo solo las hojas (`claude/`); el autor juzgó a ciegas una muestra de cada hoja sin ver las respuestas de Claude (`autor/`). " +
+        "Acuerdo: la parte de las filas que los dos juzgaron con la misma respuesta; kappa de Cohen: el acuerdo descontado el que saldría por azar (1 es total; desde 0,6, sustancial; desde 0,8, casi perfecto). En las hojas finales manda la respuesta del autor donde la hay.");
+    md.AppendLine();
+    md.AppendLine("| Hoja | Columna | Filas de los dos | Acuerdo | Kappa |");
+    md.AppendLine("| --- | --- | --- | --- | --- |");
+    var differences = new List<string>();
+    var missingClaude = new List<string>();
+    foreach (var (sheet, columns, _) in JudgedSheets())
+    {
+        var claudePath = Path.Combine(folder, "claude", $"{sheet}.csv");
+        var claude = ReadSheet(claudePath);
+        var author = File.Exists(Path.Combine(folder, "autor", $"{sheet}.csv"))
+            ? ReadSheet(Path.Combine(folder, "autor", $"{sheet}.csv")).ToDictionary(r => r["fila"]) : [];
+        foreach (var column in columns)
+        {
+            var pairs = claude.Where(r => author.TryGetValue(r["fila"], out var a) && Answer(a[column]) is not null && Answer(r[column]) is not null)
+                .Select(r => (Fila: r["fila"], Claude: Answer(r[column])!, Author: Answer(author[r["fila"]][column])!)).ToList();
+            var n = pairs.Count;
+            var observed = n == 0 ? 0 : pairs.Count(p => p.Claude == p.Author) / (double)n;
+            var expected = n == 0 ? 0 : new[] { "sí", "en parte", "no" }
+                .Sum(k => pairs.Count(p => p.Claude == k) / (double)n * (pairs.Count(p => p.Author == k) / (double)n));
+            var kappa = expected >= 1 ? 1 : (observed - expected) / (1 - expected);
+            md.AppendLine($"| {sheet} | {column} | {n} | {(n == 0 ? "—" : (observed * 100).ToString("F0", es) + " %")} | {(n == 0 ? "—" : kappa.ToString("F2", es))} |");
+            differences.AddRange(pairs.Where(p => p.Claude != p.Author).Select(p => $"| {sheet} | {p.Fila} | {column} | {p.Claude} | {p.Author} |"));
+        }
+
+        // The final sheet: Claude's rows, with the author's answers wherever the author answered.
+        var header = ReadSheet(claudePath).FirstOrDefault()?.Keys.ToList() ?? [];
+        if (!header.Contains("juzga")) header.Add("juzga");
+        var csv = new StringBuilder().AppendLine(string.Join(";", header.Select(Cell)));
+        foreach (var r in claude)
+        {
+            var row = new Dictionary<string, string>(r);
+            var byAuthor = author.TryGetValue(r["fila"], out var a) && columns.All(c => Answer(a[c]) is not null);
+            if (byAuthor) foreach (var c in columns) row[c] = a![c];
+            row["juzga"] = byAuthor ? "autor" : "claude";
+            if (!byAuthor && columns.Any(c => Answer(r[c]) is null)) missingClaude.Add($"{sheet} fila {r["fila"]}");
+            csv.AppendLine(string.Join(";", header.Select(h => Cell(row.GetValueOrDefault(h, "")))));
+        }
+        File.WriteAllText(Path.Combine(folder, $"{sheet}.csv"), csv.ToString(), utf8Bom);
+    }
+    md.AppendLine();
+    md.AppendLine($"## Filas en las que no coincidieron ({differences.Count})");
+    md.AppendLine();
+    md.AppendLine("En la hoja final queda la respuesta del autor.");
+    md.AppendLine();
+    md.AppendLine("| Hoja | Fila | Columna | Claude | Autor |");
+    md.AppendLine("| --- | --- | --- | --- | --- |");
+    foreach (var d in differences) md.AppendLine(d);
+    if (missingClaude.Count > 0)
+    {
+        md.AppendLine();
+        md.AppendLine($"**Sin responder por nadie:** {missingClaude.Count} filas ({string.Join(", ", missingClaude.Take(20))}{(missingClaude.Count > 20 ? "…" : "")}).");
+    }
+    var output = Path.Combine("docs", "evaluacion-2", $"acuerdo-{batch}.md");
+    File.WriteAllText(output, md.ToString(), new UTF8Encoding(false));
+    Console.WriteLine($"Escrito {output} y las hojas finales en {folder} ({differences.Count} diferencias, {missingClaude.Count} filas sin responder).");
 }
 
 // ======================================================================= comprobar
