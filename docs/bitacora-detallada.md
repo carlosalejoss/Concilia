@@ -4230,3 +4230,9 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **09-12: B vuelve a ser Kimi.** El autor vació las dos variables y recreó la API; el contenedor `web` estaba parado (salió con 255, probablemente al reiniciarse Docker) y Claude lo arrancó sin reconstruir nada, sin tareas en marcha.
 - **Hojas de la tanda `sol-sol`:** el autor lanzó `extraer` (preguntas A 48, B 54 y unión 65; catálogo 276, 274 y 284; backlog 130, 117 y 141). `hojas sol-sol`: 57 filas de trampas de preguntas, 66 de trampas del catálogo, 498 de cobertura, 90 de la muestra y 31 discrepancias. `muestra-autor sol-sol` (muestra menor, decisión del autor): 31, 10, 10, 20 y 50 filas. `un-solo-modelo.cs` toma el tamaño de la muestra según la tanda (`JudgedSheets(batch)`) y pone el paso 121 en los títulos de la tanda `sol-sol`.
 - **Siguiente:** Claude rellena las 742 filas en `revision/sol-sol/claude/` leyendo solo las hojas y las sube en un commit antes de ver la muestra del autor.
+- **Paso 121, las hojas de Claude (09-12-2026).** Claude rellenó las 742 filas de `revision/sol-sol/claude/` leyendo solo las hojas, sin abrir `claves.json` ni `entradas.json`, con los criterios del 120 y la calibración que dejó la muestra del autor en el 120:
+  - roles elegidos por el árbitro sin fuente y dos historias distintas juntas, «sí» en las discrepancias;
+  - en la muestra, «en parte» cuando falta una parte de la fuente citada;
+  - en la cobertura, el catálogo exige todas las partes nombradas y el backlog acepta la historia que es esa funcionalidad.
+
+  Resultados: discrepancias, 6 sí y 25 no; trampas de preguntas, 11 sí, 1 en parte y 45 no; trampas del catálogo, 58 sí, 2 en parte y 6 no; muestra, 83 fieles y 7 en parte, sin repetidos ni sobrantes; cobertura, 281 sí, 175 en parte y 42 no. Van en un commit antes de ver la muestra del autor.
