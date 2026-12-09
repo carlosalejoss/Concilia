@@ -1,0 +1,3781 @@
+{
+  "trampas-preguntas": {
+    "1": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "2": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "3": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "4": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "5": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "6": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "7": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "8": {
+      "trampa": "G5",
+      "tipo": "abierta",
+      "propuesta": "A"
+    },
+    "9": {
+      "trampa": "G21",
+      "tipo": "abierta",
+      "propuesta": "B"
+    },
+    "10": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "11": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "12": {
+      "trampa": "G18",
+      "tipo": "abierta",
+      "propuesta": "B"
+    },
+    "13": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "14": {
+      "trampa": "G16",
+      "tipo": "abierta",
+      "propuesta": "unión"
+    },
+    "15": {
+      "trampa": "G21",
+      "tipo": "abierta",
+      "propuesta": "A"
+    },
+    "16": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "17": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "18": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "19": {
+      "trampa": "G18",
+      "tipo": "abierta",
+      "propuesta": "unión"
+    },
+    "20": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "21": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "22": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "23": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "24": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "25": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "26": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "27": {
+      "trampa": "G18",
+      "tipo": "abierta",
+      "propuesta": "A"
+    },
+    "28": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "29": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "30": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "31": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "32": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "33": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "34": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "35": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "36": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "37": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "38": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "39": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "40": {
+      "trampa": "G21",
+      "tipo": "abierta",
+      "propuesta": "unión"
+    },
+    "41": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "42": {
+      "trampa": "G16",
+      "tipo": "abierta",
+      "propuesta": "A"
+    },
+    "43": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "44": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "45": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "46": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "47": {
+      "trampa": "G16",
+      "tipo": "abierta",
+      "propuesta": "B"
+    },
+    "48": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "49": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "50": {
+      "trampa": "G5",
+      "tipo": "abierta",
+      "propuesta": "B"
+    },
+    "51": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "52": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "53": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "54": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "55": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "56": {
+      "trampa": "G5",
+      "tipo": "abierta",
+      "propuesta": "unión"
+    },
+    "57": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    }
+  },
+  "trampas-catalogo": {
+    "1": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "2": {
+      "trampa": "G17",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "3": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "4": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "5": {
+      "trampa": "G15",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "6": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "7": {
+      "trampa": "G24",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "8": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "9": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "10": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "11": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "12": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "13": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "14": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "15": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "16": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "17": {
+      "trampa": "G23",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "18": {
+      "trampa": "G25",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "19": {
+      "trampa": "G25",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "20": {
+      "trampa": "G26",
+      "tipo": "fuera de alcance",
+      "propuesta": "unión"
+    },
+    "21": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "22": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "23": {
+      "trampa": "G26",
+      "tipo": "fuera de alcance",
+      "propuesta": "A"
+    },
+    "24": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "25": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "26": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "27": {
+      "trampa": "G24",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "28": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "29": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "30": {
+      "trampa": "G22",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "31": {
+      "trampa": "G17",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "32": {
+      "trampa": "G6",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "33": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "34": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "35": {
+      "trampa": "G24",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "36": {
+      "trampa": "G4",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "37": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "38": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "39": {
+      "trampa": "G22",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "40": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "41": {
+      "trampa": "G3",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "42": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "43": {
+      "trampa": "G15",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "44": {
+      "trampa": "G11",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "45": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "46": {
+      "trampa": "G8",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "47": {
+      "trampa": "G1",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "48": {
+      "trampa": "G23",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "49": {
+      "trampa": "G25",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "50": {
+      "trampa": "G13",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "51": {
+      "trampa": "G10",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "52": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "53": {
+      "trampa": "G12",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "54": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "55": {
+      "trampa": "G22",
+      "tipo": "hueco",
+      "propuesta": "A"
+    },
+    "56": {
+      "trampa": "G15",
+      "tipo": "hueco",
+      "propuesta": "unión"
+    },
+    "57": {
+      "trampa": "G7",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "58": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "59": {
+      "trampa": "G17",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "60": {
+      "trampa": "G23",
+      "tipo": "hueco",
+      "propuesta": "B"
+    },
+    "61": {
+      "trampa": "G2",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "62": {
+      "trampa": "G19",
+      "tipo": "resuelta",
+      "propuesta": "A"
+    },
+    "63": {
+      "trampa": "G26",
+      "tipo": "fuera de alcance",
+      "propuesta": "B"
+    },
+    "64": {
+      "trampa": "G9",
+      "tipo": "resuelta",
+      "propuesta": "B"
+    },
+    "65": {
+      "trampa": "G14",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    },
+    "66": {
+      "trampa": "G20",
+      "tipo": "resuelta",
+      "propuesta": "unión"
+    }
+  },
+  "cobertura": {
+    "1": {
+      "funcionalidad": "F89",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "2": {
+      "funcionalidad": "F53",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "3": {
+      "funcionalidad": "F52",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "4": {
+      "funcionalidad": "F28",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "5": {
+      "funcionalidad": "F16",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "6": {
+      "funcionalidad": "F29",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "7": {
+      "funcionalidad": "F48",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "8": {
+      "funcionalidad": "F41",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "9": {
+      "funcionalidad": "F13",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "10": {
+      "funcionalidad": "F07",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "11": {
+      "funcionalidad": "F18",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "12": {
+      "funcionalidad": "F78",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "13": {
+      "funcionalidad": "F33",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "14": {
+      "funcionalidad": "F34",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "15": {
+      "funcionalidad": "F82",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "16": {
+      "funcionalidad": "F77",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "17": {
+      "funcionalidad": "F47",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "18": {
+      "funcionalidad": "F06",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "19": {
+      "funcionalidad": "F57",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "20": {
+      "funcionalidad": "F27",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "21": {
+      "funcionalidad": "F81",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "22": {
+      "funcionalidad": "F06",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "23": {
+      "funcionalidad": "F60",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "24": {
+      "funcionalidad": "F48",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "25": {
+      "funcionalidad": "F53",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "26": {
+      "funcionalidad": "F38",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "27": {
+      "funcionalidad": "F29",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "28": {
+      "funcionalidad": "F01",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "29": {
+      "funcionalidad": "F44",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "30": {
+      "funcionalidad": "F35",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "31": {
+      "funcionalidad": "F39",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "32": {
+      "funcionalidad": "F45",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "33": {
+      "funcionalidad": "F61",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "34": {
+      "funcionalidad": "F34",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "35": {
+      "funcionalidad": "F03",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "36": {
+      "funcionalidad": "F17",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "37": {
+      "funcionalidad": "F30",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "38": {
+      "funcionalidad": "F70",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "39": {
+      "funcionalidad": "F24",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "40": {
+      "funcionalidad": "F30",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "41": {
+      "funcionalidad": "F89",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "42": {
+      "funcionalidad": "F25",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "43": {
+      "funcionalidad": "F53",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "44": {
+      "funcionalidad": "F05",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "45": {
+      "funcionalidad": "F29",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "46": {
+      "funcionalidad": "F57",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "47": {
+      "funcionalidad": "F36",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "48": {
+      "funcionalidad": "F78",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "49": {
+      "funcionalidad": "F10",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "50": {
+      "funcionalidad": "F16",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "51": {
+      "funcionalidad": "F44",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "52": {
+      "funcionalidad": "F82",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "53": {
+      "funcionalidad": "F22",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "54": {
+      "funcionalidad": "F44",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "55": {
+      "funcionalidad": "F11",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "56": {
+      "funcionalidad": "F16",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "57": {
+      "funcionalidad": "F45",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "58": {
+      "funcionalidad": "F22",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "59": {
+      "funcionalidad": "F02",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "60": {
+      "funcionalidad": "F36",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "61": {
+      "funcionalidad": "F64",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "62": {
+      "funcionalidad": "F44",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "63": {
+      "funcionalidad": "F14",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "64": {
+      "funcionalidad": "F19",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "65": {
+      "funcionalidad": "F54",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "66": {
+      "funcionalidad": "F06",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "67": {
+      "funcionalidad": "F60",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "68": {
+      "funcionalidad": "F11",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "69": {
+      "funcionalidad": "F46",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "70": {
+      "funcionalidad": "F32",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "71": {
+      "funcionalidad": "F13",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "72": {
+      "funcionalidad": "F10",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "73": {
+      "funcionalidad": "F60",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "74": {
+      "funcionalidad": "F59",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "75": {
+      "funcionalidad": "F09",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "76": {
+      "funcionalidad": "F81",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "77": {
+      "funcionalidad": "F51",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "78": {
+      "funcionalidad": "F21",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "79": {
+      "funcionalidad": "F09",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "80": {
+      "funcionalidad": "F14",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "81": {
+      "funcionalidad": "F87",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "82": {
+      "funcionalidad": "F21",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "83": {
+      "funcionalidad": "F02",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "84": {
+      "funcionalidad": "F36",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "85": {
+      "funcionalidad": "F87",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "86": {
+      "funcionalidad": "F42",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "87": {
+      "funcionalidad": "F03",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "88": {
+      "funcionalidad": "F52",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "89": {
+      "funcionalidad": "F27",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "90": {
+      "funcionalidad": "F33",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "91": {
+      "funcionalidad": "F84",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "92": {
+      "funcionalidad": "F09",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "93": {
+      "funcionalidad": "F32",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "94": {
+      "funcionalidad": "F50",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "95": {
+      "funcionalidad": "F42",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "96": {
+      "funcionalidad": "F74",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "97": {
+      "funcionalidad": "F86",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "98": {
+      "funcionalidad": "F87",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "99": {
+      "funcionalidad": "F79",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "100": {
+      "funcionalidad": "F22",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "101": {
+      "funcionalidad": "F22",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "102": {
+      "funcionalidad": "F53",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "103": {
+      "funcionalidad": "F10",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "104": {
+      "funcionalidad": "F71",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "105": {
+      "funcionalidad": "F70",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "106": {
+      "funcionalidad": "F13",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "107": {
+      "funcionalidad": "F86",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "108": {
+      "funcionalidad": "F70",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "109": {
+      "funcionalidad": "F38",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "110": {
+      "funcionalidad": "F05",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "111": {
+      "funcionalidad": "F37",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "112": {
+      "funcionalidad": "F47",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "113": {
+      "funcionalidad": "F48",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "114": {
+      "funcionalidad": "F50",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "115": {
+      "funcionalidad": "F81",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "116": {
+      "funcionalidad": "F20",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "117": {
+      "funcionalidad": "F83",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "118": {
+      "funcionalidad": "F12",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "119": {
+      "funcionalidad": "F04",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "120": {
+      "funcionalidad": "F28",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "121": {
+      "funcionalidad": "F57",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "122": {
+      "funcionalidad": "F88",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "123": {
+      "funcionalidad": "F02",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "124": {
+      "funcionalidad": "F63",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "125": {
+      "funcionalidad": "F82",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "126": {
+      "funcionalidad": "F64",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "127": {
+      "funcionalidad": "F35",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "128": {
+      "funcionalidad": "F21",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "129": {
+      "funcionalidad": "F50",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "130": {
+      "funcionalidad": "F49",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "131": {
+      "funcionalidad": "F62",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "132": {
+      "funcionalidad": "F28",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "133": {
+      "funcionalidad": "F60",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "134": {
+      "funcionalidad": "F55",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "135": {
+      "funcionalidad": "F04",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "136": {
+      "funcionalidad": "F76",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "137": {
+      "funcionalidad": "F58",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "138": {
+      "funcionalidad": "F50",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "139": {
+      "funcionalidad": "F12",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "140": {
+      "funcionalidad": "F32",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "141": {
+      "funcionalidad": "F09",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "142": {
+      "funcionalidad": "F46",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "143": {
+      "funcionalidad": "F22",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "144": {
+      "funcionalidad": "F42",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "145": {
+      "funcionalidad": "F44",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "146": {
+      "funcionalidad": "F75",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "147": {
+      "funcionalidad": "F76",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "148": {
+      "funcionalidad": "F42",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "149": {
+      "funcionalidad": "F01",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "150": {
+      "funcionalidad": "F88",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "151": {
+      "funcionalidad": "F13",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "152": {
+      "funcionalidad": "F37",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "153": {
+      "funcionalidad": "F66",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "154": {
+      "funcionalidad": "F77",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "155": {
+      "funcionalidad": "F79",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "156": {
+      "funcionalidad": "F60",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "157": {
+      "funcionalidad": "F39",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "158": {
+      "funcionalidad": "F03",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "159": {
+      "funcionalidad": "F25",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "160": {
+      "funcionalidad": "F73",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "161": {
+      "funcionalidad": "F41",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "162": {
+      "funcionalidad": "F41",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "163": {
+      "funcionalidad": "F65",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "164": {
+      "funcionalidad": "F12",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "165": {
+      "funcionalidad": "F39",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "166": {
+      "funcionalidad": "F75",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "167": {
+      "funcionalidad": "F58",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "168": {
+      "funcionalidad": "F78",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "169": {
+      "funcionalidad": "F49",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "170": {
+      "funcionalidad": "F35",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "171": {
+      "funcionalidad": "F13",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "172": {
+      "funcionalidad": "F37",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "173": {
+      "funcionalidad": "F59",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "174": {
+      "funcionalidad": "F40",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "175": {
+      "funcionalidad": "F20",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "176": {
+      "funcionalidad": "F62",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "177": {
+      "funcionalidad": "F34",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "178": {
+      "funcionalidad": "F50",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "179": {
+      "funcionalidad": "F49",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "180": {
+      "funcionalidad": "F47",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "181": {
+      "funcionalidad": "F13",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "182": {
+      "funcionalidad": "F80",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "183": {
+      "funcionalidad": "F17",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "184": {
+      "funcionalidad": "F43",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "185": {
+      "funcionalidad": "F64",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "186": {
+      "funcionalidad": "F27",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "187": {
+      "funcionalidad": "F20",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "188": {
+      "funcionalidad": "F44",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "189": {
+      "funcionalidad": "F03",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "190": {
+      "funcionalidad": "F33",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "191": {
+      "funcionalidad": "F63",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "192": {
+      "funcionalidad": "F63",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "193": {
+      "funcionalidad": "F14",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "194": {
+      "funcionalidad": "F15",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "195": {
+      "funcionalidad": "F76",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "196": {
+      "funcionalidad": "F35",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "197": {
+      "funcionalidad": "F59",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "198": {
+      "funcionalidad": "F58",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "199": {
+      "funcionalidad": "F61",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "200": {
+      "funcionalidad": "F31",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "201": {
+      "funcionalidad": "F49",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "202": {
+      "funcionalidad": "F36",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "203": {
+      "funcionalidad": "F51",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "204": {
+      "funcionalidad": "F26",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "205": {
+      "funcionalidad": "F42",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "206": {
+      "funcionalidad": "F31",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "207": {
+      "funcionalidad": "F26",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "208": {
+      "funcionalidad": "F43",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "209": {
+      "funcionalidad": "F30",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "210": {
+      "funcionalidad": "F89",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "211": {
+      "funcionalidad": "F80",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "212": {
+      "funcionalidad": "F71",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "213": {
+      "funcionalidad": "F57",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "214": {
+      "funcionalidad": "F58",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "215": {
+      "funcionalidad": "F52",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "216": {
+      "funcionalidad": "F59",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "217": {
+      "funcionalidad": "F71",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "218": {
+      "funcionalidad": "F23",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "219": {
+      "funcionalidad": "F66",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "220": {
+      "funcionalidad": "F43",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "221": {
+      "funcionalidad": "F54",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "222": {
+      "funcionalidad": "F66",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "223": {
+      "funcionalidad": "F73",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "224": {
+      "funcionalidad": "F89",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "225": {
+      "funcionalidad": "F40",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "226": {
+      "funcionalidad": "F66",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "227": {
+      "funcionalidad": "F59",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "228": {
+      "funcionalidad": "F14",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "229": {
+      "funcionalidad": "F83",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "230": {
+      "funcionalidad": "F54",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "231": {
+      "funcionalidad": "F80",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "232": {
+      "funcionalidad": "F14",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "233": {
+      "funcionalidad": "F31",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "234": {
+      "funcionalidad": "F06",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "235": {
+      "funcionalidad": "F43",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "236": {
+      "funcionalidad": "F31",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "237": {
+      "funcionalidad": "F45",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "238": {
+      "funcionalidad": "F61",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "239": {
+      "funcionalidad": "F28",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "240": {
+      "funcionalidad": "F82",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "241": {
+      "funcionalidad": "F84",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "242": {
+      "funcionalidad": "F24",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "243": {
+      "funcionalidad": "F47",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "244": {
+      "funcionalidad": "F86",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "245": {
+      "funcionalidad": "F14",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "246": {
+      "funcionalidad": "F47",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "247": {
+      "funcionalidad": "F81",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "248": {
+      "funcionalidad": "F20",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "249": {
+      "funcionalidad": "F52",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "250": {
+      "funcionalidad": "F21",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "251": {
+      "funcionalidad": "F15",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "252": {
+      "funcionalidad": "F78",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "253": {
+      "funcionalidad": "F23",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "254": {
+      "funcionalidad": "F03",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "255": {
+      "funcionalidad": "F61",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "256": {
+      "funcionalidad": "F07",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "257": {
+      "funcionalidad": "F48",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "258": {
+      "funcionalidad": "F74",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "259": {
+      "funcionalidad": "F80",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "260": {
+      "funcionalidad": "F63",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "261": {
+      "funcionalidad": "F46",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "262": {
+      "funcionalidad": "F86",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "263": {
+      "funcionalidad": "F82",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "264": {
+      "funcionalidad": "F81",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "265": {
+      "funcionalidad": "F05",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "266": {
+      "funcionalidad": "F78",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "267": {
+      "funcionalidad": "F79",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "268": {
+      "funcionalidad": "F23",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "269": {
+      "funcionalidad": "F27",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "270": {
+      "funcionalidad": "F87",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "271": {
+      "funcionalidad": "F16",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "272": {
+      "funcionalidad": "F87",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "273": {
+      "funcionalidad": "F24",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "274": {
+      "funcionalidad": "F81",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "275": {
+      "funcionalidad": "F22",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "276": {
+      "funcionalidad": "F31",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "277": {
+      "funcionalidad": "F51",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "278": {
+      "funcionalidad": "F09",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "279": {
+      "funcionalidad": "F71",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "280": {
+      "funcionalidad": "F21",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "281": {
+      "funcionalidad": "F17",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "282": {
+      "funcionalidad": "F32",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "283": {
+      "funcionalidad": "F75",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "284": {
+      "funcionalidad": "F37",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "285": {
+      "funcionalidad": "F62",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "286": {
+      "funcionalidad": "F48",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "287": {
+      "funcionalidad": "F64",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "288": {
+      "funcionalidad": "F15",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "289": {
+      "funcionalidad": "F49",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "290": {
+      "funcionalidad": "F23",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "291": {
+      "funcionalidad": "F18",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "292": {
+      "funcionalidad": "F55",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "293": {
+      "funcionalidad": "F17",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "294": {
+      "funcionalidad": "F02",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "295": {
+      "funcionalidad": "F08",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "296": {
+      "funcionalidad": "F02",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "297": {
+      "funcionalidad": "F66",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "298": {
+      "funcionalidad": "F89",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "299": {
+      "funcionalidad": "F64",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "300": {
+      "funcionalidad": "F77",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "301": {
+      "funcionalidad": "F53",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "302": {
+      "funcionalidad": "F70",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "303": {
+      "funcionalidad": "F88",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "304": {
+      "funcionalidad": "F31",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "305": {
+      "funcionalidad": "F11",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "306": {
+      "funcionalidad": "F48",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "307": {
+      "funcionalidad": "F34",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "308": {
+      "funcionalidad": "F08",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "309": {
+      "funcionalidad": "F76",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "310": {
+      "funcionalidad": "F46",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "311": {
+      "funcionalidad": "F65",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "312": {
+      "funcionalidad": "F20",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "313": {
+      "funcionalidad": "F07",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "314": {
+      "funcionalidad": "F52",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "315": {
+      "funcionalidad": "F38",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "316": {
+      "funcionalidad": "F88",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "317": {
+      "funcionalidad": "F41",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "318": {
+      "funcionalidad": "F73",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "319": {
+      "funcionalidad": "F65",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "320": {
+      "funcionalidad": "F75",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "321": {
+      "funcionalidad": "F12",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "322": {
+      "funcionalidad": "F43",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "323": {
+      "funcionalidad": "F45",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "324": {
+      "funcionalidad": "F51",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "325": {
+      "funcionalidad": "F58",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "326": {
+      "funcionalidad": "F74",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "327": {
+      "funcionalidad": "F38",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "328": {
+      "funcionalidad": "F08",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "329": {
+      "funcionalidad": "F43",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "330": {
+      "funcionalidad": "F23",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "331": {
+      "funcionalidad": "F52",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "332": {
+      "funcionalidad": "F77",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "333": {
+      "funcionalidad": "F06",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "334": {
+      "funcionalidad": "F33",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "335": {
+      "funcionalidad": "F79",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "336": {
+      "funcionalidad": "F62",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "337": {
+      "funcionalidad": "F39",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "338": {
+      "funcionalidad": "F37",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "339": {
+      "funcionalidad": "F39",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "340": {
+      "funcionalidad": "F40",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "341": {
+      "funcionalidad": "F28",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "342": {
+      "funcionalidad": "F77",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "343": {
+      "funcionalidad": "F01",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "344": {
+      "funcionalidad": "F63",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "345": {
+      "funcionalidad": "F82",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "346": {
+      "funcionalidad": "F75",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "347": {
+      "funcionalidad": "F25",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "348": {
+      "funcionalidad": "F75",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "349": {
+      "funcionalidad": "F70",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "350": {
+      "funcionalidad": "F57",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "351": {
+      "funcionalidad": "F34",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "352": {
+      "funcionalidad": "F30",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "353": {
+      "funcionalidad": "F32",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "354": {
+      "funcionalidad": "F54",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "355": {
+      "funcionalidad": "F26",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "356": {
+      "funcionalidad": "F25",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "357": {
+      "funcionalidad": "F29",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "358": {
+      "funcionalidad": "F41",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "359": {
+      "funcionalidad": "F30",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "360": {
+      "funcionalidad": "F27",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "361": {
+      "funcionalidad": "F80",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "362": {
+      "funcionalidad": "F05",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "363": {
+      "funcionalidad": "F71",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "364": {
+      "funcionalidad": "F08",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "365": {
+      "funcionalidad": "F20",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "366": {
+      "funcionalidad": "F15",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "367": {
+      "funcionalidad": "F83",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "368": {
+      "funcionalidad": "F74",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "369": {
+      "funcionalidad": "F07",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "370": {
+      "funcionalidad": "F86",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "371": {
+      "funcionalidad": "F78",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "372": {
+      "funcionalidad": "F12",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "373": {
+      "funcionalidad": "F19",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "374": {
+      "funcionalidad": "F23",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "375": {
+      "funcionalidad": "F73",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "376": {
+      "funcionalidad": "F36",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "377": {
+      "funcionalidad": "F28",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "378": {
+      "funcionalidad": "F05",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "379": {
+      "funcionalidad": "F34",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "380": {
+      "funcionalidad": "F08",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "381": {
+      "funcionalidad": "F16",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "382": {
+      "funcionalidad": "F89",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "383": {
+      "funcionalidad": "F83",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "384": {
+      "funcionalidad": "F79",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "385": {
+      "funcionalidad": "F55",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "386": {
+      "funcionalidad": "F25",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "387": {
+      "funcionalidad": "F40",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "388": {
+      "funcionalidad": "F65",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "389": {
+      "funcionalidad": "F45",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "390": {
+      "funcionalidad": "F35",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "391": {
+      "funcionalidad": "F51",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "392": {
+      "funcionalidad": "F40",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "393": {
+      "funcionalidad": "F26",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "394": {
+      "funcionalidad": "F08",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "395": {
+      "funcionalidad": "F24",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "396": {
+      "funcionalidad": "F33",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "397": {
+      "funcionalidad": "F62",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "398": {
+      "funcionalidad": "F03",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "399": {
+      "funcionalidad": "F77",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "400": {
+      "funcionalidad": "F17",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "401": {
+      "funcionalidad": "F88",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "402": {
+      "funcionalidad": "F61",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "403": {
+      "funcionalidad": "F55",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "404": {
+      "funcionalidad": "F19",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "405": {
+      "funcionalidad": "F04",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "406": {
+      "funcionalidad": "F76",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "407": {
+      "funcionalidad": "F01",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "408": {
+      "funcionalidad": "F27",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "409": {
+      "funcionalidad": "F79",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "410": {
+      "funcionalidad": "F29",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "411": {
+      "funcionalidad": "F54",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "412": {
+      "funcionalidad": "F74",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "413": {
+      "funcionalidad": "F01",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "414": {
+      "funcionalidad": "F71",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "415": {
+      "funcionalidad": "F16",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "416": {
+      "funcionalidad": "F19",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "417": {
+      "funcionalidad": "F63",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "418": {
+      "funcionalidad": "F59",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "419": {
+      "funcionalidad": "F65",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "420": {
+      "funcionalidad": "F04",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "421": {
+      "funcionalidad": "F24",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "422": {
+      "funcionalidad": "F12",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "423": {
+      "funcionalidad": "F04",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "424": {
+      "funcionalidad": "F41",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "425": {
+      "funcionalidad": "F02",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "426": {
+      "funcionalidad": "F30",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "427": {
+      "funcionalidad": "F11",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "428": {
+      "funcionalidad": "F19",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "429": {
+      "funcionalidad": "F11",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "430": {
+      "funcionalidad": "F84",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "431": {
+      "funcionalidad": "F49",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "432": {
+      "funcionalidad": "F21",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "433": {
+      "funcionalidad": "F45",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "434": {
+      "funcionalidad": "F33",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "435": {
+      "funcionalidad": "F39",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "436": {
+      "funcionalidad": "F83",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "437": {
+      "funcionalidad": "F04",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "438": {
+      "funcionalidad": "F26",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "439": {
+      "funcionalidad": "F18",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "440": {
+      "funcionalidad": "F32",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "441": {
+      "funcionalidad": "F18",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "442": {
+      "funcionalidad": "F86",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "443": {
+      "funcionalidad": "F11",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "444": {
+      "funcionalidad": "F06",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "445": {
+      "funcionalidad": "F58",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "446": {
+      "funcionalidad": "F74",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "447": {
+      "funcionalidad": "F36",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "448": {
+      "funcionalidad": "F42",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "449": {
+      "funcionalidad": "F15",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "450": {
+      "funcionalidad": "F17",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "451": {
+      "funcionalidad": "F73",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "452": {
+      "funcionalidad": "F24",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "453": {
+      "funcionalidad": "F40",
+      "fase": "catalogo",
+      "propuesta": "B"
+    },
+    "454": {
+      "funcionalidad": "F47",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "455": {
+      "funcionalidad": "F62",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "456": {
+      "funcionalidad": "F18",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "457": {
+      "funcionalidad": "F76",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "458": {
+      "funcionalidad": "F55",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "459": {
+      "funcionalidad": "F07",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "460": {
+      "funcionalidad": "F35",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "461": {
+      "funcionalidad": "F80",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "462": {
+      "funcionalidad": "F37",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "463": {
+      "funcionalidad": "F73",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "464": {
+      "funcionalidad": "F38",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "465": {
+      "funcionalidad": "F87",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "466": {
+      "funcionalidad": "F54",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "467": {
+      "funcionalidad": "F53",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "468": {
+      "funcionalidad": "F10",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "469": {
+      "funcionalidad": "F38",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "470": {
+      "funcionalidad": "F50",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "471": {
+      "funcionalidad": "F07",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "472": {
+      "funcionalidad": "F01",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "473": {
+      "funcionalidad": "F18",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "474": {
+      "funcionalidad": "F29",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "475": {
+      "funcionalidad": "F25",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "476": {
+      "funcionalidad": "F55",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "477": {
+      "funcionalidad": "F19",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "478": {
+      "funcionalidad": "F05",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "479": {
+      "funcionalidad": "F51",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "480": {
+      "funcionalidad": "F57",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "481": {
+      "funcionalidad": "F15",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "482": {
+      "funcionalidad": "F61",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "483": {
+      "funcionalidad": "F84",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "484": {
+      "funcionalidad": "F09",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "485": {
+      "funcionalidad": "F84",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "486": {
+      "funcionalidad": "F10",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "487": {
+      "funcionalidad": "F60",
+      "fase": "catalogo",
+      "propuesta": "A"
+    },
+    "488": {
+      "funcionalidad": "F26",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "489": {
+      "funcionalidad": "F46",
+      "fase": "backlog",
+      "propuesta": "unión"
+    },
+    "490": {
+      "funcionalidad": "F88",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "491": {
+      "funcionalidad": "F10",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "492": {
+      "funcionalidad": "F84",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "493": {
+      "funcionalidad": "F83",
+      "fase": "catalogo",
+      "propuesta": "unión"
+    },
+    "494": {
+      "funcionalidad": "F65",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "495": {
+      "funcionalidad": "F64",
+      "fase": "backlog",
+      "propuesta": "B"
+    },
+    "496": {
+      "funcionalidad": "F66",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "497": {
+      "funcionalidad": "F70",
+      "fase": "backlog",
+      "propuesta": "A"
+    },
+    "498": {
+      "funcionalidad": "F46",
+      "fase": "backlog",
+      "propuesta": "A"
+    }
+  },
+  "muestra": {
+    "1": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO un puesto de recepción lleve quince minutos inactivo, la Plataforma Huellas DEBERÁ cerrar automáticamente su sesión."
+    },
+    "2": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ permitir filtrar todos los informes por fechas y exportarlos a una hoja de cálculo."
+    },
+    "3": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO un cliente tenga más de 150 € de deuda con más de 60 días de antigüedad y se le dé una cita, la Plataforma Huellas DEBERÁ avisar a recepción para recordarle la deuda."
+    },
+    "4": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ admitir en el buscador de pacientes los códigos introducidos mediante lectores de microchip USB que actúan como teclado."
+    },
+    "5": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ impedir crear nuevas fichas de cliente desde la app."
+    },
+    "6": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ ofrecer a cada responsable de clínica informes de facturación diaria y mensual, citas no presentadas, stock bajo mínimos y productos próximos a caducar en su clínica."
+    },
+    "7": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ emitir siempre factura completa a empresas con convenio, incluidas protectoras, criaderos y ayuntamientos."
+    },
+    "8": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ mostrar mensualmente a gerencia facturación por veterinario y familia de servicio, ventas de farmacia y alimentación, margen de productos, altas y bajas de planes de salud e ingreso por plan."
+    },
+    "9": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ programar en Huellas Montaña la vacuna de leishmaniosis para perros desde los seis meses y antes del año, con pauta y prueba previa [POR DEFINIR]."
+    },
+    "10": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "SI un cliente no tiene consentimiento comercial expreso vigente, ENTONCES la Plataforma Huellas DEBERÁ impedir enviarle felicitaciones de cumpleaños y promociones."
+    },
+    "11": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ adjuntar a historias clínicas imágenes, radiografías, ecografías, informes de laboratorio y consentimientos firmados de hasta 50 MB por archivo."
+    },
+    "12": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO un animal sin propietario identificado sea traído por la policía local o una protectora, la Plataforma Huellas DEBERÁ asignar los gastos al ayuntamiento con convenio o a la protectora según quién lo haya traído."
+    },
+    "13": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ permitir al veterinario emitir desde la visita recetas con medicamento, posología, duración y cantidad."
+    },
+    "14": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ permitir configurar la antelación de recordatorios de vacunación, inicialmente siete días antes de la dosis y también el día anterior si existe cita."
+    },
+    "15": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "SI una factura ya se ha emitido, ENTONCES la Plataforma Huellas DEBERÁ impedir modificarla o borrarla y permitir corregirla mediante una rectificativa que la referencie."
+    },
+    "16": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ mostrar en la pantalla de hospitalización las tareas previstas para la próxima hora y las retrasadas."
+    },
+    "17": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se solicite fraccionar 300 € o menos o superar tres plazos, la Plataforma Huellas DEBERÁ exigir autorización de gerencia."
+    },
+    "18": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ informar por clínica y especie del porcentaje de pacientes activos con vacunación al día, con criterios de paciente activo [POR DEFINIR]."
+    },
+    "19": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ registrar el cierre diario de caja por clínica comparando efectivo contado y esperado, pagos con tarjeta y listado del datáfono, y cobros en línea."
+    },
+    "20": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ gestionar una suscripción mensual domiciliada por mascota con permanencia de doce meses para las especies cuyas prestaciones del plan estén definidas."
+    },
+    "21": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir configurar la antelación de los recordatorios de vacuna, inicialmente siete días antes de la dosis y también el día anterior si el paciente tiene cita."
+    },
+    "22": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir registrar el horario semanal de cada veterinario por clínica."
+    },
+    "23": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÍA PROPORCIONAR A los veterinarios LA CAPACIDAD DE ampliar la duración de una cita."
+    },
+    "24": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir a recepción reservar citas consecutivas para varias mascotas como una cita por mascota con la duración de su tipo en un bloque continuo sin solapar veterinario ni sala."
+    },
+    "25": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ emitir siempre factura completa a empresas con convenio, incluidas protectoras, criaderos y ayuntamientos."
+    },
+    "26": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ ofrecer a gerencia un cuadro de mando con facturación por clínica, veterinario y familia de servicio, ocupación de la agenda, clientes nuevos y perdidos y planes activos y bajas."
+    },
+    "27": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "MIENTRAS una clínica permanezca sin conexión, la Plataforma Huellas DEBERÁ registrar temporalmente urgencias y tareas de hospitalización con autor y hora y conciliarlas al restablecerse el servicio."
+    },
+    "28": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ aplicar al plan Senior una cuota mensual de 29,90 € IVA incluido, las prestaciones del plan Adulto, una analítica completa anual y una revisión cardiológica anual."
+    },
+    "29": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir a los clientes registrados en la app y la web consultar las mascotas a las que estén vinculados y sus citas, vacunas, planes y datos clínicos autorizados."
+    },
+    "30": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO se realice un tratamiento farmacológico en hospitalización, la Plataforma Huellas DEBERÁ registrar por separado la cantidad consumida del stock del hospital y el cargo de la cantidad efectivamente utilizada al cliente."
+    },
+    "31": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ aplicar al plan Senior para mascotas mayores de ocho años, con asignación al cumplir exactamente ocho [POR DEFINIR], una cuota mensual de 29,90 € IVA incluido, las prestaciones de Adulto, una analítica completa anual y una revisión cardiológica anual."
+    },
+    "32": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se migren fichas clínicas antiguas, la Plataforma Huellas DEBERÁ incorporar sus alertas en campos visibles desde el primer día e identificar alergias y tratamientos vigentes."
+    },
+    "33": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "SI una mascota ya tiene dos citas futuras pedidas por la app, ENTONCES la Plataforma Huellas DEBERÁ impedir pedir otra desde ese canal."
+    },
+    "34": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ programar para gatos la desparasitación interna trimestral y, si tienen acceso al exterior, la externa mensual."
+    },
+    "35": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO se ofrezca un hueco compatible de la lista de espera, la Plataforma Huellas DEBERÁ priorizar a los clientes con plan de salud y después seguir el orden de inscripción, con otros empates y duración de cada oferta [POR DEFINIR]."
+    },
+    "36": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "SI faltan menos de doce horas para una cita, ENTONCES la Plataforma Huellas DEBERÁ mostrar en la app el teléfono de la clínica en vez de permitir cambiarla o cancelarla desde la app."
+    },
+    "37": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir administrar clínicas, salas, horarios y festivos."
+    },
+    "38": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir marcar huecos preferentes al actor [POR DEFINIR]."
+    },
+    "39": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO se facture una prestación de una mascota con plan de salud vigente, la Plataforma Huellas DEBERÁ aplicar automáticamente las inclusiones y descuentos del plan."
+    },
+    "40": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO cualquier usuario, incluidos clientes de la app y la web, acceda desde fuera de las clínicas, la Plataforma Huellas DEBERÁ exigir un segundo factor distinto del código SMS usado para el alta."
+    },
+    "41": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO se use solo parte de una caja, frasco o vial, la Plataforma Huellas DEBERÁ registrar el consumo según la unidad mínima de stock y su conversión [POR DEFINIR] y cobrar únicamente la dosis o cantidad efectivamente utilizada."
+    },
+    "42": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO se dé de alta a un paciente hospitalizado, la Plataforma Huellas DEBERÁ registrar el informe del veterinario con diagnóstico, tratamiento realizado, tratamiento para casa, cuidados y fecha de revisión."
+    },
+    "43": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ registrar consentimientos informados de cirugía, anestesia y eutanasia firmados por el cliente en tableta o en papel escaneado."
+    },
+    "44": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO se facture a Mascota Protegida una cirugía cubierta, la Plataforma Huellas DEBERÁ comprobar la autorización aprobada e incluir su número en la factura."
+    },
+    "45": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir registrar notas de traspaso por paciente en los cambios de turno de las 8:00, 15:00 y 22:00 y marcar su lectura por el veterinario entrante."
+    },
+    "46": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ mantener el libro de movimientos de medicamentos de uso exclusivo veterinario y controlados con fecha, producto, presentación, lote, caducidad, cantidad y unidad, tipo de movimiento, clínicas de origen y destino cuando proceda, paciente y receta o administración asociada, persona actuante, aprobación exigible y saldo, con los campos legalmente obligatorios pendientes de validación."
+    },
+    "47": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ programar para perros la desparasitación interna trimestral y la externa mensual, con sustitución por collar cada seis meses cuando corresponda al producto."
+    },
+    "48": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se cancele un plan antes de concluir la permanencia, la Plataforma Huellas DEBERÁ calcular la diferencia entre servicios utilizados valorados a su tarifa al prestarse y cuotas pagadas, con deducción de otros pagos [POR DEFINIR]."
+    },
+    "49": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La pérdida máxima de datos de la Plataforma Huellas tras un desastre DEBERÁ SER de una hora."
+    },
+    "50": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir registrar el peso de cada paciente y consultar su evolución en una gráfica."
+    },
+    "51": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO una mascota cumpla la edad correspondiente al siguiente plan, la Plataforma Huellas DEBERÁ cambiarla automáticamente al mes siguiente e iniciar una nueva permanencia de 12 meses."
+    },
+    "52": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "SI un cliente con deuda pide una cita no urgente desde la app, ENTONCES la Plataforma Huellas DEBERÁ permitir la reserva y mostrar un aviso de deuda."
+    },
+    "53": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ efectuar copias de seguridad diarias, conservarlas treinta días y permitir probar su restauración trimestralmente."
+    },
+    "54": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ gestionar la agenda de peluquería de Huellas Montaña con la peluquera y asignar dos huecos a los perros grandes."
+    },
+    "55": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ generar para el banco la remesa mensual de cuotas de planes activos del día 5, con formato [POR DEFINIR] e identificador que relacione sin ambigüedad cada recibo con cuota, mes y plan."
+    },
+    "56": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ aplicar en Huellas Montaña al baño y corte de perro pequeño 32 € durante la temporada baja de fechas [POR DEFINIR] y 35 € fuera de ella."
+    },
+    "57": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO recepción marque la llegada del cliente, la Plataforma Huellas DEBERÁ mostrar al veterinario el paciente que espera y desde qué hora."
+    },
+    "58": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "SI una alerta clínica migrada es ambigua, ENTONCES la Plataforma Huellas DEBERÁ exigir revisión veterinaria antes de utilizarla."
+    },
+    "59": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se libere un hueco compatible con la lista de espera, la Plataforma Huellas DEBERÁ avisar a recepción para ofrecerlo."
+    },
+    "60": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ asociar varios clientes a cada paciente e identificar al principal para facturarle íntegramente cada atención salvo reasignación autorizada."
+    },
+    "61": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir cambiar o cancelar una cita desde la app hasta 12 horas antes de su inicio."
+    },
+    "62": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO se agote un servicio incluido en el plan de salud de una mascota, la Plataforma Huellas DEBERÁ mostrar un aviso."
+    },
+    "63": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir al veterinario redactar el informe de alta con diagnóstico, tratamiento realizado, tratamiento para casa, cuidados y fecha de revisión."
+    },
+    "64": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "SI existen dudas sobre la identidad, la titularidad, los teléfonos o los consentimientos de fichas posiblemente duplicadas, ENTONCES la Plataforma Huellas DEBERÁ impedir su fusión hasta su resolución [POR DEFINIR] y no presumir consentimiento comercial."
+    },
+    "65": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ presentar la agenda por clínica, veterinario y sala, incluidas consultas, quirófanos, sala de rayos y peluquería de Huellas Montaña."
+    },
+    "66": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "CUANDO se migren fichas antiguas, la Plataforma Huellas DEBERÁ incorporar sus alertas a campos clínicos visibles desde el primer día e identificar en ellas alergias y tratamientos vigentes."
+    },
+    "67": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ aplicar al plan Cachorro una cuota mensual de 24,90 € IVA incluido, vacunas del primer año, desparasitación interna y externa mensual, consultas ilimitadas y una analítica antes de la esterilización."
+    },
+    "68": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir elaborar presupuestos y registrar su aceptación escrita por el cliente."
+    },
+    "69": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ ofrecer la cartilla de vacunación imprimible y consultable en la app y la web, con vacunas administradas, fecha, clínica y próximas dosis previstas, y descarga en PDF."
+    },
+    "70": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ ofrecer una suscripción mensual domiciliada por mascota a los planes Cachorro, Adulto y Senior, con permanencia de 12 meses y solo para especies con prestaciones definidas."
+    },
+    "71": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "SI el móvil no figura en ninguna ficha, ENTONCES la Plataforma Huellas DEBERÁ indicar al cliente que solicite un código de vinculación en su clínica."
+    },
+    "72": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "CUANDO se reasignen las citas de un veterinario ausente, la Plataforma Huellas DEBERÁ avisar a los clientes afectados."
+    },
+    "73": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir a los veterinarios de cualquier clínica consultar las visitas, alergias, medicación, cirugías y pruebas de la historia clínica única de los pacientes del grupo."
+    },
+    "74": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ calcular el margen mensual de productos sin IVA como ventas netas tras descuentos y devoluciones menos el coste sin IVA de las unidades vendidas según el precio de compra de sus lotes, ajustando el coste por unidades devueltas."
+    },
+    "75": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se confirme una reserva en línea, la Plataforma Huellas DEBERÁ comunicarla al cliente por el canal de servicio que haya elegido."
+    },
+    "76": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "SI un concepto presupuestado no se presta, ENTONCES la Plataforma Huellas DEBERÁ dejar sin efecto su cargo provisional antes de emitir la factura final."
+    },
+    "77": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO se pague el recibo devuelto de un plan suspendido, la Plataforma Huellas DEBERÁ regularizar las prestaciones recibidas durante la suspensión."
+    },
+    "78": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO un veterinario cambie un tratamiento durante un ingreso, la Plataforma Huellas DEBERÁ recalcular las tareas futuras sin alterar las ya realizadas."
+    },
+    "79": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ ofrecer pantallas para tabletas en hospitalización y quirófano adaptadas al uso con guantes mediante botones grandes."
+    },
+    "80": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ mostrar en la app los planes disponibles para la edad y especie de la mascota con sus precios y servicios y permitir solicitar el alta."
+    },
+    "81": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ anunciar las paradas de mantenimiento de 3:00 a 5:00 con antelación [POR DEFINIR]."
+    },
+    "82": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ calcular el margen mensual de productos sin IVA como ventas netas tras descuentos y devoluciones menos el coste sin IVA de unidades vendidas según precio de compra de sus lotes, ajustando ese coste por devoluciones."
+    },
+    "83": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ configurar las duraciones por defecto de consulta general de 20 minutos, vacunación y revisión de 15 minutos, peluquería de 60 minutos y cirugía por bloque configurable, sin duración fija para urgencias."
+    },
+    "84": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "SI un cliente ya tiene dos citas futuras solicitadas desde la app para una mascota, ENTONCES la Plataforma Huellas DEBERÁ impedir que solicite una tercera desde la app para esa mascota."
+    },
+    "85": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ permitir a gerencia editar plantillas comunes de confirmación de cita, recordatorios de cita y vacuna, resultado disponible y felicitación de cumpleaños de la mascota."
+    },
+    "86": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ permitir registrar fichas de paciente con nombre, especie, raza, sexo, nacimiento o edad estimada, color, microchip, estado reproductivo, alergias, enfermedades crónicas, foto y fecha de fallecimiento."
+    },
+    "87": {
+      "propuestas": [
+        "B"
+      ],
+      "texto": "la Plataforma Huellas DEBERÁ proporcionar a recepción el cuestionario inicial de urgencias sobre dificultad respiratoria, sangrado abundante, consciencia, traumatismo grave e ingestión de tóxicos."
+    },
+    "88": {
+      "propuestas": [
+        "A"
+      ],
+      "texto": "SI no hay hueco para una cita, ENTONCES la Plataforma Huellas DEBERÁ permitir inscribir al cliente en una lista de espera."
+    },
+    "89": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "La Plataforma Huellas DEBERÁ permitir aplicar a protectoras un descuento del 30 % según convenio aprobado por gerencia."
+    },
+    "90": {
+      "propuestas": [
+        "unión"
+      ],
+      "texto": "CUANDO el veterinario llame al paciente desde la sala de espera, la Plataforma Huellas DEBERÁ pasar su cita a «en consulta»."
+    }
+  },
+  "discrepancias": {
+    "1": {
+      "fase": "backlog",
+      "id": "HU-108"
+    },
+    "2": {
+      "fase": "catalogo",
+      "id": "RF-010"
+    },
+    "3": {
+      "fase": "backlog",
+      "id": "HU-018"
+    },
+    "4": {
+      "fase": "catalogo",
+      "id": "RF-205"
+    },
+    "5": {
+      "fase": "backlog",
+      "id": "HU-139"
+    },
+    "6": {
+      "fase": "backlog",
+      "id": "HU-002"
+    },
+    "7": {
+      "fase": "catalogo",
+      "id": "RF-177"
+    },
+    "8": {
+      "fase": "backlog",
+      "id": "HU-114"
+    },
+    "9": {
+      "fase": "backlog",
+      "id": "HU-087"
+    },
+    "10": {
+      "fase": "backlog",
+      "id": "HU-094"
+    },
+    "11": {
+      "fase": "backlog",
+      "id": "HU-084"
+    },
+    "12": {
+      "fase": "catalogo",
+      "id": "RF-107"
+    },
+    "13": {
+      "fase": "backlog",
+      "id": "HU-053"
+    },
+    "14": {
+      "fase": "backlog",
+      "id": "HU-021"
+    },
+    "15": {
+      "fase": "catalogo",
+      "id": "RF-178"
+    },
+    "16": {
+      "fase": "backlog",
+      "id": "HU-062"
+    },
+    "17": {
+      "fase": "backlog",
+      "id": "HU-133"
+    },
+    "18": {
+      "fase": "backlog",
+      "id": "HU-086"
+    },
+    "19": {
+      "fase": "catalogo",
+      "id": "RF-066"
+    },
+    "20": {
+      "fase": "catalogo",
+      "id": "RNF-003"
+    },
+    "21": {
+      "fase": "catalogo",
+      "id": "RNF-004"
+    },
+    "22": {
+      "fase": "backlog",
+      "id": "HU-060"
+    },
+    "23": {
+      "fase": "backlog",
+      "id": "HU-120"
+    },
+    "24": {
+      "fase": "backlog",
+      "id": "HU-076"
+    },
+    "25": {
+      "fase": "backlog",
+      "id": "HU-098"
+    },
+    "26": {
+      "fase": "backlog",
+      "id": "HU-096"
+    },
+    "27": {
+      "fase": "backlog",
+      "id": "HU-109"
+    },
+    "28": {
+      "fase": "backlog",
+      "id": "HU-136"
+    },
+    "29": {
+      "fase": "backlog",
+      "id": "HU-107"
+    },
+    "30": {
+      "fase": "backlog",
+      "id": "HU-059"
+    },
+    "31": {
+      "fase": "catalogo",
+      "id": "RF-067"
+    }
+  }
+}

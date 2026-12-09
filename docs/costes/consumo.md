@@ -1,6 +1,6 @@
 # Consumo de los modelos
 
-Generado por `scripts/evaluacion/costes.cs` el 03-12-2026 08:47, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
+Generado por `scripts/evaluacion/costes.cs` el 04-12-2026 10:24, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
 
 **Cómo leer las cifras:**
 - **Todo lo que se ha ejecutado,** también los experimentos y los intentos fallidos: todo cuenta en el límite.
@@ -35,7 +35,7 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 | Proveedor | Modelo | Ejecuciones | Tokens de entrada | Tokens de salida | De ellos, leídos de la caché | Coste (USD) | A precio completo (USD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | suscripción del autor | claude-sonnet-5-5 | 5 | ≥ 2.459.131 | ≥ 644.901 | — | sin precio | sin precio |
-| pasarela | SS - GPT-6-SOL | 547 | 71.608.675* | 10.456.583* | 5.613.001 | 237,68* | 247,78* |
+| pasarela | SS - GPT-6-SOL | 575 | 77.144.571* | 11.348.140* | 7.955.919 | 253,45* | 267,77* |
 | pasarela | SS - GPT-6.1-SOL | 15 | ≥ 5.819.406 | ≥ 312.408 | — | ≥ 14,76 | ≥ 14,76 |
 | pasarela | SS - GPT-6-LUNA | 111 | ≥ 14.408.431 | ≥ 2.111.683 | 50.155 | ≥ 2,49 | ≥ 2,50 |
 | OpenCode Go (suscripción) | kimi-k3.1-pro | 23 | 2.215.447* | 619.221* | 323.554 | 10,04* | 10,62* |
@@ -48,6 +48,9 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 
 | Proyecto | Tareas | Pasarela (USD) | OpenCode Go (USD) | Total (USD) | A precio completo (USD) | Última tarea |
 | --- | --- | --- | --- | --- | --- | --- |
+| Clínicas SOL-SOL 1 | 8 | 14,13* | — | 14,13* | 17,31* | 04-12-2026 10:14 |
+| Clínicas SOL-SOL 3 | 1 | 0,79 | — | 0,79 | 1,32 | 04-12-2026 09:38 |
+| Clínicas SOL-SOL 2 | 1 | 0,84 | — | 0,84 | 1,36 | 04-12-2026 09:32 |
 | Clínicas eval 1 | 8 | 10,22* | 4,02* | 14,24* | 16,27* | 02-12-2026 13:26 |
 | Clínicas eval 3 | 1 | 0,59 | 0,32 | 0,91 | 1,33 | 01-12-2026 11:20 |
 | Clínicas eval 2 | 1 | 0,60 | 0,39 | 0,99 | 1,35 | 01-12-2026 11:13 |
@@ -76,6 +79,59 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 ## 4. Cada tarea, por proyecto
 
 De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuenta también los intentos repetidos.
+
+### Clínicas SOL-SOL 1
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 04-12-2026 10:14 | Catálogo (`7e411657`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 120.336 | 28.324 | 0,43 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 375.745* | 61.173* | 1,36* |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 122.680 | 29.551 | 0,45 |
+| | **Total de la tarea** | | | | | 3 | **618.761*** | **119.048*** | **2,24*** |
+| 04-12-2026 10:04 | Catálogo (`61f14b23`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 179.764 | 27.464 | 0,43 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 262.713* | 61.079* | 1,14* |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 181.476 | 30.335 | 0,47 |
+| | **Total de la tarea** | | | | | 3 | **623.953*** | **118.878*** | **2,04*** |
+| 04-12-2026 09:54 | Backlog (`ad19cb05`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 160.518 | 33.798 | 0,48 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 317.448 | 44.408 | 0,65 |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 159.644 | 32.084 | 0,47 |
+| | **Total de la tarea** | | | | | 3 | **637.610** | **110.290** | **1,60** |
+| 04-12-2026 09:45 | Backlog (`c127d3b2`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 104.273 | 31.156 | 0,44 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 308.502 | 36.017 | 0,57 |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 127.247* | 38.656* | 0,64* |
+| | **Total de la tarea** | | | | | 3 | **540.022*** | **105.829*** | **1,66*** |
+| 04-12-2026 09:12 | Backlog (`f8e609f4`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 161.964 | 34.467 | 0,49 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 669.457* | 86.529* | 2,20* |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 106.445 | 31.752 | 0,45 |
+| | **Total de la tarea** | | | | | 3 | **937.866*** | **152.748*** | **3,15*** |
+| 04-12-2026 09:03 | Catálogo (`c7019260`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 180.404 | 28.999 | 0,45 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 401.833* | 66.840* | 1,47* |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 121.244 | 29.795 | 0,45 |
+| | **Total de la tarea** | | | | | 3 | **703.481*** | **125.634*** | **2,37*** |
+| 04-12-2026 08:58 | Sugerencias de respuesta (`9d63b2e4`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 154.998 | 14.961 | 0,27 |
+| | **Total de la tarea** | | | | | 1 | **154.998** | **14.961** | **0,27** |
+| 04-12-2026 08:52 | Preguntas (`260b178d`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 124.684 | 15.571 | 0,26 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 213.446 | 17.803 | 0,31 |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 125.465 | 14.302 | 0,25 |
+| | **Total de la tarea** | | | | | 3 | **463.595** | **47.676** | **0,81** |
+
+### Clínicas SOL-SOL 3
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 04-12-2026 09:38 | Preguntas (`e4c2b68f`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 124.063 | 15.329 | 0,25 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 181.999 | 18.084 | 0,32 |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 123.557 | 12.460 | 0,22 |
+| | **Total de la tarea** | | | | | 3 | **429.619** | **45.873** | **0,79** |
+
+### Clínicas SOL-SOL 2
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 04-12-2026 09:32 | Preguntas (`aab93c4f`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 124.572 | 16.696 | 0,27 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 175.722 | 19.129 | 0,32 |
+|  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 125.697 | 14.795 | 0,25 |
+| | **Total de la tarea** | | | | | 3 | **425.991** | **50.620** | **0,84** |
 
 ### Clínicas eval 1
 

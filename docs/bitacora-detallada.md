@@ -4216,3 +4216,17 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Docs:** `un-solo-modelo.md`, `un-solo-modelo-kimi.md`, `acuerdo-kimi.md`, las hojas finales y las de revisión, plan, CLAUDE.md, trazabilidad y el punto 28 de la memoria v2.
 - **Pendiente:** que el autor cierre el 120. Siguiente, el 121 (SOL ‖ SOL): el autor cambia `RUNNER_PROVIDER_B` y el modelo B en `.env` y reinicia la API; antes, actualizar las instrucciones del paso, que aún nombran a LUNA.
 - **El autor cierra el 120** el 03-12-2026. Las instrucciones del 121 quedan al día en el plan: hay que cambiar `RUNNER_PROVIDER_B=LiteLlm` además de `RUNNER_MODEL_B`, porque dos papeles con el mismo modelo deben tener el mismo proveedor. El coste estimado baja a unos 5 $ por vuelta y 15 $ las tres, sin gastar Go.
+- **Paso 121, decisiones del autor (03-12-2026, como recomendaba Claude):** Claude lanza las ejecuciones por la API, como en el 119: una vuelta, su coste y el visto bueno del autor para las otras dos. Las hojas, como en el 120, pero con una muestra a ciegas del autor de unas 100 filas, porque el juicio de Claude ya quedó validado.
+
+## 09-12-2026, 12:45 (sesión, hito 27: paso 121, ejecuciones y hojas)
+
+- **04-12: la API no arrancaba con SOL en B.** El contenedor seguía siendo el de antes porque `docker compose up -d` no veía cambios en `.env`; el autor dejó una sola línea de cada variable y lo recreó con `--force-recreate`. Desde entonces A y B se ejecutaron con `SS - GPT-6-SOL` por la pasarela (comprobado en los runs del primer trabajo).
+- **Las 3 vueltas de SOL ‖ SOL (04-12, de 08:52 a 10:22, lanzadas por Claude por la API):** los 9 trabajos válidos a la primera, sin reparaciones (`docs/evaluacion-2/sol-sol/repeticiones-tablas.md`).
+  - Estructura del 119, con un cambio de orden: los backlogs 2 y 3 se hicieron sobre el catálogo 1 validado, antes de los catálogos 2 y 3, para que los tres backlogs tengan la misma entrada.
+  - Respuestas con la regla del paso 105: 45 decisiones del cliente (`sol-sol/respuestas-decisiones-cliente-1.json`) y 20 con la sugerencia.
+  - Lo que se parecen las repeticiones (parecido o mismo): preguntas, A 69 %, B 67 % y unión 79 %; catálogo, 99, 98 y 98 %; backlog, 95, 91 y 95 %.
+  - A y B coinciden mucho entre sí: en el catálogo 1, 252 de 284 requisitos están en las dos propuestas y solo 9 son únicamente de B.
+  - Coste: 15,76* $ para una empresa (19,99 $ a precio completo), sin Go. El árbitro del backlog 1, detenido al compactar, se estima en 2,20* $; los de los backlogs 2 y 3, con dato real, costaron 0,57 y 0,65 $.
+- **09-12: B vuelve a ser Kimi.** El autor vació las dos variables y recreó la API; el contenedor `web` estaba parado (salió con 255, probablemente al reiniciarse Docker) y Claude lo arrancó sin reconstruir nada, sin tareas en marcha.
+- **Hojas de la tanda `sol-sol`:** el autor lanzó `extraer` (preguntas A 48, B 54 y unión 65; catálogo 276, 274 y 284; backlog 130, 117 y 141). `hojas sol-sol`: 57 filas de trampas de preguntas, 66 de trampas del catálogo, 498 de cobertura, 90 de la muestra y 31 discrepancias. `muestra-autor sol-sol` (muestra menor, decisión del autor): 31, 10, 10, 20 y 50 filas. `un-solo-modelo.cs` toma el tamaño de la muestra según la tanda (`JudgedSheets(batch)`) y pone el paso 121 en los títulos de la tanda `sol-sol`.
+- **Siguiente:** Claude rellena las 742 filas en `revision/sol-sol/claude/` leyendo solo las hojas y las sube en un commit antes de ver la muestra del autor.

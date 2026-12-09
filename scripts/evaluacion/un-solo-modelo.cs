@@ -409,14 +409,23 @@ Dictionary<string, (string? Faithful, string? Extra)> Reviewed(string batch)
 // without seeing Claude's answers, a sample of each sheet in autor/. «acuerdo» measures
 // how much they agree on the rows both judged (before any discussion) and writes the
 // final sheets: Claude's answers, with the author's wherever the author answered.
-static (string Sheet, string[] Columns, int Rows)[] JudgedSheets() =>
-[
-    ("discrepancias", ["real"], int.MaxValue),
-    ("trampas-preguntas", ["trata"], 15),
-    ("trampas-catalogo", ["correcto"], 15),
-    ("muestra", ["fiel", "repetido", "sobra"], 30),
-    ("cobertura", ["cubierta"], 100),
-];
+// The sample of SOL against SOL (step 121, author, 03-12-2026) is smaller, about 100 rows:
+// Claude's judgement was already validated against the author in step 120.
+static (string Sheet, string[] Columns, int Rows)[] JudgedSheets(string batch)
+{
+    var small = batch == "sol-sol";
+    return
+    [
+        ("discrepancias", ["real"], int.MaxValue),
+        ("trampas-preguntas", ["trata"], small ? 10 : 15),
+        ("trampas-catalogo", ["correcto"], small ? 10 : 15),
+        ("muestra", ["fiel", "repetido", "sobra"], small ? 20 : 30),
+        ("cobertura", ["cubierta"], small ? 50 : 100),
+    ];
+}
+
+// The step of the plan each batch belongs to: SOL against SOL is step 121.
+static int StepOf(string batch) => batch == "sol-sol" ? 121 : 120;
 
 void AuthorSample(string batch)
 {
@@ -424,7 +433,7 @@ void AuthorSample(string batch)
     Directory.CreateDirectory(Path.Combine(folder, "autor"));
     Directory.CreateDirectory(Path.Combine(folder, "claude"));
     var random = new Random(Seed + 1);
-    foreach (var (sheet, _, count) in JudgedSheets())
+    foreach (var (sheet, _, count) in JudgedSheets(batch))
     {
         var source = Path.Combine(folder, $"{sheet}.csv");
         var claude = Path.Combine(folder, "claude", $"{sheet}.csv");
@@ -444,7 +453,7 @@ void Agreement(string batch)
 {
     var folder = Folder(batch);
     var md = new StringBuilder();
-    md.AppendLine($"# Acuerdo entre el autor y Claude (paso 120): {batch}");
+    md.AppendLine($"# Acuerdo entre el autor y Claude (paso {StepOf(batch)}): {batch}");
     md.AppendLine();
     md.AppendLine($"Generado por `scripts/evaluacion/un-solo-modelo.cs acuerdo` el {DateTime.Now:dd-MM-yyyy HH:mm}. Claude rellenó todas las filas leyendo solo las hojas (`claude/`); el autor juzgó a ciegas una muestra de cada hoja sin ver las respuestas de Claude (`autor/`). " +
         "Acuerdo: la parte de las filas que los dos juzgaron con la misma respuesta; kappa de Cohen: el acuerdo descontado el que saldría por azar (1 es total; desde 0,6, sustancial; desde 0,8, casi perfecto). En las hojas finales manda la respuesta del autor donde la hay.");
@@ -453,7 +462,7 @@ void Agreement(string batch)
     md.AppendLine("| --- | --- | --- | --- | --- |");
     var differences = new List<string>();
     var missingClaude = new List<string>();
-    foreach (var (sheet, columns, _) in JudgedSheets())
+    foreach (var (sheet, columns, _) in JudgedSheets(batch))
     {
         var claudePath = Path.Combine(folder, "claude", $"{sheet}.csv");
         var claude = ReadSheet(claudePath);
@@ -614,7 +623,7 @@ void Calculate(string batch)
     string Ratio(double value, int cases) => cases == 0 ? "—" : $"{(value * 100).ToString("F0", es)} % (n = {cases})";
 
     var md = new StringBuilder();
-    md.AppendLine($"# Concilia frente a un solo modelo (paso 120): {batch}");
+    md.AppendLine($"# Concilia frente a un solo modelo (paso {StepOf(batch)}): {batch}");
     md.AppendLine();
     md.AppendLine($"Generado por `scripts/evaluacion/un-solo-modelo.cs` el {DateTime.Now:dd-MM-yyyy HH:mm} con las hojas de `docs/evaluacion-2/revision/{batch}/` " +
         $"(proyecto «{inputs["proyecto"]}», extraído el {inputs["fecha"]}). A solo y B solo son las propuestas de A y B del mismo trabajo; Concilia, la unión del árbitro. " +

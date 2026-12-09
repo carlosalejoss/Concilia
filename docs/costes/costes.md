@@ -1,6 +1,6 @@
 # Coste en tiempo y en dinero
 
-Generado por `scripts/evaluacion/costes.cs` el 03-12-2026 08:47, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
+Generado por `scripts/evaluacion/costes.cs` el 04-12-2026 10:24, con los datos guardados de cada ejecución. Material para justificar los cambios del TFG también por lo que cuestan.
 
 **Cómo leer las cifras:**
 - **Tokens:** los que da Claude Code al terminar cada ejecución. Una ejecución que la plataforma detuvo antes del final no tiene dato y se **estima** a partir de su consola (paso 95; error en `estimador.md`). Las cifras con estimación llevan `*`; las que tienen ejecuciones sin dato ni estimación son un mínimo y llevan `≥`.
@@ -184,6 +184,15 @@ Solo los trabajos del flujo, no los experimentos (los nuevos arbitrajes y la ron
 | **Clínicas eval 2** | **Total** | 1 | **406.565** | **54.178** | **0,99** | **1,35** | **7** |
 | Clínicas eval 3 | Preguntas | 1 | 421.680 | 48.232 | 0,91 | 1,33 | 6 |
 | **Clínicas eval 3** | **Total** | 1 | **421.680** | **48.232** | **0,91** | **1,33** | **6** |
+| Clínicas SOL-SOL 1 | Preguntas | 1 | 463.595 | 47.676 | 0,81 | 1,40 | 7 |
+| Clínicas SOL-SOL 1 | Sugerencias de respuesta | 1 | 154.998 | 14.961 | 0,27 | 0,46 | 3 |
+| Clínicas SOL-SOL 1 | Catálogo | 3 | 1.946.195* | 363.560* | 6,64* | 7,53* | 26 |
+| Clínicas SOL-SOL 1 | Backlog | 3 | 2.115.498* | 368.867* | 6,40* | 7,92* | 28 |
+| **Clínicas SOL-SOL 1** | **Total** | 8 | **4.680.286*** | **795.064*** | **14,13*** | **17,31*** | **64** |
+| Clínicas SOL-SOL 2 | Preguntas | 1 | 425.991 | 50.620 | 0,84 | 1,36 | 6 |
+| **Clínicas SOL-SOL 2** | **Total** | 1 | **425.991** | **50.620** | **0,84** | **1,36** | **6** |
+| Clínicas SOL-SOL 3 | Preguntas | 1 | 429.619 | 45.873 | 0,79 | 1,32 | 6 |
+| **Clínicas SOL-SOL 3** | **Total** | 1 | **429.619** | **45.873** | **0,79** | **1,32** | **6** |
 
 ## 4. Antes y después: la misma fase con distintas versiones del prompt
 
