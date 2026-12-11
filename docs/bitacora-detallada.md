@@ -4320,4 +4320,4 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Comprobado en un Linux con otro `gh` en el PATH, como en el CI** (contenedor aparte, con la imagen del SDK de .NET 10): sin el arreglo fallan los mismos 10; con él, la suite completa pasa, 1.087 tests y 6 saltados (los del modelo de embeddings). En Windows, los 10 pasan.
 - **La versión congelada no cambia:** solo se toca un fichero de `tests/`; ni `src/` ni los prompts, así que la etiqueta `evaluacion-2` y los resultados siguen valiendo.
 - **Corrige lo dicho en el paso 133:** allí se arreglaron estos 10 tests para PowerShell, pero en el CI seguían fallando.
-- **Pendiente:** que el autor suba el commit y mire que el CI queda en verde. El aviso de Node.js 20 de las acciones del CI no es un error; no se toca.
+- **En verde en GitHub el mismo día,** con el commit `31555f3` subido a petición del autor: los tres trabajos del CI, sin errores. El aviso de Node.js 20 de las acciones del CI no es un error; no se toca.
