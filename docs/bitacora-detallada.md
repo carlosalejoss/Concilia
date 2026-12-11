@@ -4262,3 +4262,23 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Coste:** Kimi, 1,29 $ (0,46, 0,47 y 0,36); SOL, unos 2,85* $ (0,34 y 0,36 las preguntas; 1,09* y 1,06* los catálogos).
 - **Un fallo del script de lanzamiento, no de la plataforma:** tras el primer arbitraje se paró porque miraba un campo de estado que no existe; ahora mira `succeeded` del informe.
 - **Aplazado al lunes 14-12-2026 (autor):** el primer catálogo con Kimi iba a las 15:20, en la siguiente ventana de 5 horas de Go, pero el equipo no estará disponible. Ese día la semana de Go ya se habrá renovado (14-12 a la 01:00): 7,50 $ de la semana y 3 $ por ventana. Uno por ventana; se mira el coste real del primero antes de lanzar el segundo.
+
+## 11-12-2026, 12:28 (sesión, memoria: v2 y v3, sin código)
+
+- **02-12: correcciones del ponente a la primera versión.** El título y la propuesta hablan de evaluar el uso de los LLM; la plataforma es el instrumento, no el protagonista. La primera versión queda congelada en `memoria/tfg-v1/`.
+- **03-12: la v2** (`memoria/tfg-v2/`) reorienta la memoria hacia esa evaluación, cuenta la empresa y el equipo con lo que dio el autor y quita las prácticas. Enviada al ponente.
+- **Tutoría del 10-12, indicaciones para la memoria (contadas por el autor el 11-12):**
+  - 5 capítulos: Introducción, Especificación del sistema, Construcción del sistema, Validación de la solución y Conclusiones. Sustituye a la estructura de 3 capítulos del 22-10;
+  - «Concilia» fuera de todo el documento, anexos incluidos; como mucho, una frase en el trabajo futuro;
+  - en la validación, contar las dos evaluaciones y comentar los resultados, con el método sin detalle exhaustivo;
+  - un anexo con los requisitos y otro que explique los proyectos de prueba;
+  - la extensión, la portada y el resumen, bien por ahora.
+- **La v3** (`memoria/tfg-v3/`), con la lista de cambios confirmada antes por el autor:
+  - los capítulos 2 y 3 llevan el texto de las secciones 2.1 y 2.2 de la v2 casi sin cambios; el 4 se escribe tras los pasos 136 y 137, y SOL ‖ SOL tendrá su propia sección;
+  - anexo nuevo con 88 requisitos (58 RF, 8 RI, 12 RNF, 5 RA y 5 RT) en EARS y MASTeR, recopilados a partir de lo construido, y así lo dice el anexo. Los redactó Claude; falta la revisión del autor;
+  - anexo «Proyectos de prueba», con clínicas, Microcare y SPRAT;
+  - en el anexo de entregables, la exportación a GitHub al día con el paso 142;
+  - quedan como excepción la dirección del repositorio y las órdenes que usan su nombre (autor).
+- **Incidencia encontrada al escribir los requisitos:** el capítulo de construcción dice que las discrepancias no impiden validar, pero en el código una discrepancia sin revisar sí lo impide (`CatalogDraft.cs` y `BacklogDraft.cs`). El error ya estaba en la v2. No se ha corregido: es del punto 2, y el autor pidió que se le avise antes.
+- **Cifras:** 112 páginas con anexos; 11.204 palabras de texto corrido, sin la validación.
+- **Pendiente:** que el autor compare la v3 con la v2, decida sobre esa frase y revise el anexo de requisitos antes de enviarla al ponente.
