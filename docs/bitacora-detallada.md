@@ -4311,3 +4311,13 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Pendiente:** la respuesta del ponente, sobre los capítulos 1 a 3 y sobre la propuesta. No se empieza nada hasta tenerla.
 - **Guardado el análisis de los criterios repetidos** en `docs/evaluacion-2/criterios-repetidos.md`: lo hizo Claude el mismo día en otra sesión, y sus cifras solo estaban allí y en el correo. 26 de 80 historias con más de un criterio tienen alguno repetido; es la lectura de Claude, sin revisar por el autor. También descarta la solución anterior, los embeddings.
 - **Decisión del autor:** queda todo a la espera de la respuesta del ponente o del final de la evaluación.
+
+## 11-12-2026, 13:58 (sesión, el CI de GitHub en rojo)
+
+- **Qué pasaba:** el trabajo `api` del CI fallaba en los 10 tests de `GitHubScriptTests`. Los 7 envíos a GitHub desde el 13-11 (el primero con el código del paso 142) terminaron en rojo, siempre solo por estos tests (6 el primer día, 10 desde el 17-11).
+- **Causa, del test y no de la plataforma:** el test escribe un `gh` falso y lo pone el primero en el PATH, pero sin permiso de ejecución. En Windows no importa; en Linux, bash se lo salta y ejecuta el `gh` real que trae el servidor de GitHub, que pide un token y para el script. No llegó a crear nada en GitHub.
+- **Arreglo:** el test da permiso de ejecución al `gh` falso cuando no está en Windows.
+- **Comprobado en un Linux con otro `gh` en el PATH, como en el CI** (contenedor aparte, con la imagen del SDK de .NET 10): sin el arreglo fallan los mismos 10; con él, la suite completa pasa, 1.087 tests y 6 saltados (los del modelo de embeddings). En Windows, los 10 pasan.
+- **La versión congelada no cambia:** solo se toca un fichero de `tests/`; ni `src/` ni los prompts, así que la etiqueta `evaluacion-2` y los resultados siguen valiendo.
+- **Corrige lo dicho en el paso 133:** allí se arreglaron estos 10 tests para PowerShell, pero en el CI seguían fallando.
+- **Pendiente:** que el autor suba el commit y mire que el CI queda en verde. El aviso de Node.js 20 de las acciones del CI no es un error; no se toca.

@@ -214,7 +214,12 @@ public class GitHubScriptTests
         {
             _state = Directory.CreateDirectory(Path.Combine(_temp.Path, "gh")).FullName;
             _bin = Directory.CreateDirectory(Path.Combine(_temp.Path, "bin")).FullName;
-            File.WriteAllText(Path.Combine(_bin, "gh"), FakeGh.ReplaceLineEndings("\n"));
+            var gh = Path.Combine(_bin, "gh");
+            File.WriteAllText(gh, FakeGh.ReplaceLineEndings("\n"));
+            // On Linux, bash skips a file of the PATH without the execute permission
+            // and would run the real gh, the one GitHub Actions has installed.
+            if (!OperatingSystem.IsWindows())
+                File.SetUnixFileMode(gh, UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute);
             File.WriteAllText(Path.Combine(_state, "tipos.txt"), string.Join("\n", issueTypes ?? []) + "\n");
             foreach (var file in new[] { "llamadas.log", "issues.tsv", "proyectos.tsv", "campos.tsv", "items.tsv" })
                 File.WriteAllText(Path.Combine(_state, file), "");
