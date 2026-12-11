@@ -4309,3 +4309,5 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Cambio de criterio si se acepta:** el 24-11-2026 los criterios repetidos quedaron como trabajo futuro, fuera del TFG.
 - **Las cifras de esa primera revisión** (80 historias, una de cada tres, 3 de 7) vienen del correo: no hay todavía un documento en el repositorio que las recoja.
 - **Pendiente:** la respuesta del ponente, sobre los capítulos 1 a 3 y sobre la propuesta. No se empieza nada hasta tenerla.
+- **Guardado el análisis de los criterios repetidos** en `docs/evaluacion-2/criterios-repetidos.md`: lo hizo Claude el mismo día en otra sesión, y sus cifras solo estaban allí y en el correo. 26 de 80 historias con más de un criterio tienen alguno repetido; es la lectura de Claude, sin revisar por el autor. También descarta la solución anterior, los embeddings.
+- **Decisión del autor:** queda todo a la espera de la respuesta del ponente o del final de la evaluación.
