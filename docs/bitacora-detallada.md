@@ -4295,3 +4295,17 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Incidencia:** al buscar la fecha de la imagen de la web, Claude usó `docker inspect` con solo el campo de la fecha, pese a que las reglas lo prohíben. No mostró ninguna variable de entorno.
 - **Decidido por el autor el mismo día:** se añade a la sección 2.2 y al diagrama de alto nivel que el backlog parte del catálogo validado y de las respuestas, no de la documentación. Queda pendiente solo lo de las tres capturas.
 - **El autor revisa el anexo A** (los 88 requisitos del prototipo) y lo da por bueno. La versión para el ponente es `memoria/tfg-v3/memoria-v3.pdf`, con el correo ya redactado.
+
+## 11-12-2026, 13:19 (sesión, la v3 enviada al ponente)
+
+- **El autor envía la v3 al ponente** el 11-12-2026 (`memoria/tfg-v3/memoria-v3.pdf`), que sustituye a la v2. El correo cuenta los cambios, dice que el capítulo 4 sigue pendiente y le pide que revise sobre todo los capítulos 1, 2 y 3.
+- **En el mismo correo, una propuesta del autor sobre los duplicados del backlog,** a partir de una idea hablada en la tutoría del 10-12: que el árbitro, al terminar de unir los dos backlogs, revise otra vez en busca de duplicados. El autor la ve útil, pero en una ejecución aparte y no en el mismo prompt:
+  - **qué pasa hoy:** no hay historias repetidas, sino criterios de aceptación repetidos dentro de una misma historia, en más o menos una de cada tres (primera revisión de 80 historias de cinco backlogs). No falta información, pero el backlog es más largo;
+  - **en el catálogo, no:** en las muestras de la evaluación no apareció ningún requisito repetido;
+  - **por qué aparte:** el árbitro va al límite del contexto (3 de 7 backlogs se detuvieron por eso justo después de escribir), trabaja con un resumen de los criterios y, si revisa y corrige a la vez, no se puede comparar el antes y el después;
+  - **cómo:** la segunda ejecución recibe solo el backlog unido, con el texto completo de los criterios, y devuelve los que sobran, cuál los cubre y por qué. Antes de quitarlos, la plataforma comprueba que no se pierde ningún dato numérico y que ninguna historia se queda sin criterios;
+  - **cuándo:** después del paso 136, para no cambiar la versión que se está evaluando; uno o dos días de trabajo;
+  - **sin repetir la evaluación:** la memoria diría que los resultados son de la versión anterior y que esto es una mejora posterior, con una comprobación pequeña sobre los backlogs que ya hay.
+- **Cambio de criterio si se acepta:** el 24-11-2026 los criterios repetidos quedaron como trabajo futuro, fuera del TFG.
+- **Las cifras de esa primera revisión** (80 historias, una de cada tres, 3 de 7) vienen del correo: no hay todavía un documento en el repositorio que las recoja.
+- **Pendiente:** la respuesta del ponente, sobre los capítulos 1 a 3 y sobre la propuesta. No se empieza nada hasta tenerla.
