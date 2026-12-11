@@ -62,7 +62,13 @@ Hitos 0 a 5 completados. Hito 6 (catálogo v1.3) cerrado tras medir la v1.4 (ver
     - con dos modelos fuertes, Concilia queda al nivel del mejor, nunca es la peor y es algo más precisa, por unas 4,4 veces el coste; con LUNA (evaluación 1), empeoraba;
     - enseñar solo los 5 más parecidos subestima la cobertura en unos 15–16 puntos.
 
-    El autor cerró el 120 el 03-12-2026. Siguiente: el 121 (SOL ‖ SOL; instrucciones al día en el plan).
+    El autor cerró el 120 el 03-12-2026. Paso 121 hecho el 11-12-2026 (`docs/evaluacion-2/sol-sol.md`):
+    - las 3 vueltas con B = SOL por la pasarela (04-12-2026), 9 trabajos válidos a la primera, 15,76* $, sin Go; B volvió a ser Kimi el 09-12-2026;
+    - Claude juzgó a ciegas las 742 filas y el autor una muestra de 121: acuerdo del 60 al 100 %, kappa 0,17–1; **sin recalificar** (autor, 10-12-2026, como recomendaba Claude);
+    - la comprobación cambia 166 casillas, revisadas por el autor; en 9 del backlog (F54, F55 y F65) se aplica el criterio del 120 (autor, 11-12-2026, como recomendaba Claude);
+    - Concilia SOL ‖ SOL frente a SOL ‖ Kimi: cobertura del catálogo 96 y 96 %, del backlog 94 y 93 %, precisión 97 y 100 %, coste medio del flujo de clínicas 5,17* y 5,27* $. Lo que aporta Concilia viene de hacer dos intentos y fusionarlos, no del fabricante del segundo modelo.
+
+    Tutoría del 10-12-2026: el ponente da por buena la conclusión. Siguiente: el 136 (sesgo del árbitro, con tope de consumo de Go), cuando el autor cierre el 121.
 
   Todo lo pendiente, en orden, está en «Lo que queda, en orden» de `docs/plan-de-construccion.md`; los pasos del hito 23 explican qué hace el autor y qué hace Claude. Se trabaja siguiendo `docs/plan-de-construccion.md`, un paso cada vez. El proyecto se llama Concilia desde el 13-10-2026 (antes ReqArbiter, nombre provisional).
 
