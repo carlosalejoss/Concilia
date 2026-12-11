@@ -68,7 +68,7 @@ Hitos 0 a 5 completados. Hito 6 (catálogo v1.3) cerrado tras medir la v1.4 (ver
     - la comprobación cambia 166 casillas, revisadas por el autor; en 9 del backlog (F54, F55 y F65) se aplica el criterio del 120 (autor, 11-12-2026, como recomendaba Claude);
     - Concilia SOL ‖ SOL frente a SOL ‖ Kimi: cobertura del catálogo 96 y 96 %, del backlog 94 y 93 %, precisión 97 y 100 %, coste medio del flujo de clínicas 5,17* y 5,27* $. Lo que aporta Concilia viene de hacer dos intentos y fusionarlos, no del fabricante del segundo modelo.
 
-    Tutoría del 10-12-2026: el ponente da por buena la conclusión. Siguiente: el 136 (sesgo del árbitro, con tope de consumo de Go), cuando el autor cierre el 121.
+    Tutoría del 10-12-2026: el ponente da por buena la conclusión. El autor cerró el 121 el 11-12-2026. Paso 136 (sesgo del árbitro) a medias: en las preguntas, Kimi no prefiere su propuesta (11–12 solo de B con los dos árbitros); faltan los 3 arbitrajes de catálogo con Kimi, uno por ventana de 5 horas de Go, desde el lunes 14-12-2026 (autor).
 
   Todo lo pendiente, en orden, está en «Lo que queda, en orden» de `docs/plan-de-construccion.md`; los pasos del hito 23 explican qué hace el autor y qué hace Claude. Se trabaja siguiendo `docs/plan-de-construccion.md`, un paso cada vez. El proyecto se llama Concilia desde el 13-10-2026 (antes ReqArbiter, nombre provisional).
 

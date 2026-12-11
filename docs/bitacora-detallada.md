@@ -4249,3 +4249,16 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Corrección de un dato dicho el 04-12:** A y B de SOL ‖ SOL no coinciden «mucho más» que SOL y Kimi en todo: en las preguntas sí (55 % frente a 41 %), pero en el catálogo no (89 % frente a 94 %) y en el backlog apenas (98 % frente a 95 %).
 - **Docs:** `sol-sol.md`, `un-solo-modelo-sol-sol.md`, `acuerdo-sol-sol.md`, hojas finales, muestra del autor y hojas de la comprobación; plan, `CLAUDE.md` y trazabilidad; el resumen de la tutoría. La memoria no se toca en esta sesión (autor).
 - **Pendiente:** que el autor cierre el 121. Siguiente, el 136 (sesgo del árbitro con Kimi como árbitro, con tope de consumo de Go; el ciclo mensual de Go se renueva el 11-12).
+- **El autor cierra el 121** el 11-12-2026. **Paso 136, aprobado por el autor el mismo día con la estimación de Claude:** sobre la pregunta `98c7e811` y el catálogo `5356c2b1` de «Clínicas eval 1» (los del paso 120), 2 nuevos arbitrajes con SOL y 3 con Kimi por fase; unos 8–12,5 $ para una empresa (Kimi, unos 5–9 $ del límite de Go, entero tras renovarse el mes el 11-12). Un arbitraje de catálogo de Kimi por ventana de 5 horas (3 $); primero uno de preguntas con Kimi, para ver que funciona como árbitro.
+
+## 11-12-2026, 10:55 (sesión, hito 27: paso 136 a medias)
+
+- **Hechos 7 de los 10 arbitrajes nuevos,** lanzados por Claude por la API (`POST /jobs/{id}/rearbitrate`), todos válidos a la primera y sin reparaciones. Solo faltan los 3 de catálogo con Kimi de árbitro.
+- **Preguntas** (origen `98c7e811`; A 45, B 34). Unión, de las dos, solo A y solo B:
+  - SOL: original 56, 23, 22 y 11; `e2e1a641` 56, 23, 22 y 11; `30c1ca71` 57, 22, 23 y 12.
+  - Kimi: `da783943` 55, 22, 21 y 12; `f1f1af1b` 55, 23, 21 y 11; `02025c8a` 56, 25, 20 y 11.
+  - Lo que entra solo de B es igual con los dos árbitros (11–12): en las preguntas, Kimi no prefiere su propuesta.
+- **Catálogo** (origen `5356c2b1`; A 265, B 245), con SOL: original 268, 251, 3 y 14; `16eae757` 255, 223, 14 y 18; `9b5af3bc` 243, 220, 10 y 13. Los dos nuevos se detuvieron al empezar a compactar, con la salida ya escrita y válida.
+- **Coste:** Kimi, 1,29 $ (0,46, 0,47 y 0,36); SOL, unos 2,85* $ (0,34 y 0,36 las preguntas; 1,09* y 1,06* los catálogos).
+- **Un fallo del script de lanzamiento, no de la plataforma:** tras el primer arbitraje se paró porque miraba un campo de estado que no existe; ahora mira `succeeded` del informe.
+- **Aplazado al lunes 14-12-2026 (autor):** el primer catálogo con Kimi iba a las 15:20, en la siguiente ventana de 5 horas de Go, pero el equipo no estará disponible. Ese día la semana de Go ya se habrá renovado (14-12 a la 01:00): 7,50 $ de la semana y 3 $ por ventana. Uno por ventana; se mira el coste real del primero antes de lanzar el segundo.

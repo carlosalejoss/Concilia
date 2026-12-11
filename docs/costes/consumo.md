@@ -1,6 +1,6 @@
 # Consumo de los modelos
 
-Generado por `scripts/evaluacion/costes.cs` el 04-12-2026 10:24, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
+Generado por `scripts/evaluacion/costes.cs` el 11-12-2026 10:46, con los datos guardados de cada ejecución (paso 144). Se regenera tras cada tarea, junto con `costes.md`.
 
 **Cómo leer las cifras:**
 - **Todo lo que se ha ejecutado,** también los experimentos y los intentos fallidos: todo cuenta en el límite.
@@ -14,17 +14,17 @@ Un solo límite para toda la cuenta (comprobado con la consola de OpenCode el 12
 
 | Ventana | Desde | Se reinicia | Usado | Queda | Queda, en dólares de cada modelo |
 | --- | --- | --- | --- | --- | --- |
-| Mes | 11-11 00:00 | 11-12 00:00 | 79 %*† | 21 % | kimi-k3.1-pro 3,21 $, gemini-4-argon 6,43 $, claude-haiku-5-5 3,21 $ |
-| Semana | 30-11 01:00 | 07-12 01:00 | 63 %* | 37 % | kimi-k3.1-pro 2,76 $, gemini-4-argon 5,53 $, claude-haiku-5-5 2,76 $ |
-| 5 horas | — | — | 0 % | 100 % | kimi-k3.1-pro 3,00 $, gemini-4-argon 6,00 $, claude-haiku-5-5 3,00 $ |
+| Mes | 11-12 00:00 | 11-01 00:00 | 9 % | 91 % | kimi-k3.1-pro 13,71 $, gemini-4-argon 27,43 $, claude-haiku-5-5 13,71 $ |
+| Semana | 07-12 01:00 | 14-12 01:00 | 17 % | 83 % | kimi-k3.1-pro 6,21 $, gemini-4-argon 12,43 $, claude-haiku-5-5 6,21 $ |
+| 5 horas | 11-12 10:18 | 11-12 15:18 | 43 % | 57 % | kimi-k3.1-pro 1,71 $, gemini-4-argon 3,43 $, claude-haiku-5-5 1,71 $ |
 
 Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descuento de Argon):
 
 | Modelo | Mes | Semana | 5 horas |
 | --- | --- | --- | --- |
-| kimi-k3.1-pro | 10,04 $ | 4,74 $ | — |
-| gemini-4-argon | 3,44 $ | 0,00 $ | — |
-| claude-haiku-5-5 | 0,02 $ | 0,00 $ | — |
+| kimi-k3.1-pro | 1,29 $ | 1,29 $ | 1,29 $ |
+| gemini-4-argon | 0,00 $ | 0,00 $ | 0,00 $ |
+| claude-haiku-5-5 | 0,00 $ | 0,00 $ | 0,00 $ |
 
 `†`: incluye consumo que la plataforma no registra (ejecuciones cortadas o canceladas, sin evento final), tomado de la consola de OpenCode (`_go.ajustes` en `precios.json`):
 
@@ -35,10 +35,10 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 | Proveedor | Modelo | Ejecuciones | Tokens de entrada | Tokens de salida | De ellos, leídos de la caché | Coste (USD) | A precio completo (USD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | suscripción del autor | claude-sonnet-5-5 | 5 | ≥ 2.459.131 | ≥ 644.901 | — | sin precio | sin precio |
-| pasarela | SS - GPT-6-SOL | 575 | 77.144.571* | 11.348.140* | 7.955.919 | 253,45* | 267,77* |
+| pasarela | SS - GPT-6-SOL | 579 | 78.150.718* | 11.502.678* | 8.348.577 | 256,30* | 271,33* |
 | pasarela | SS - GPT-6.1-SOL | 15 | ≥ 5.819.406 | ≥ 312.408 | — | ≥ 14,76 | ≥ 14,76 |
 | pasarela | SS - GPT-6-LUNA | 111 | ≥ 14.408.431 | ≥ 2.111.683 | 50.155 | ≥ 2,49 | ≥ 2,50 |
-| OpenCode Go (suscripción) | kimi-k3.1-pro | 23 | 2.215.447* | 619.221* | 323.554 | 10,04* | 10,62* |
+| OpenCode Go (suscripción) | kimi-k3.1-pro | 26 | 2.856.796* | 698.629* | 762.594 | 11,33* | 12,70* |
 | OpenCode Go (suscripción) | gemini-4-argon | 5 | 237.264* | 137.861* | 62.784 | 3,47* | 3,71* |
 | OpenCode Go (suscripción) | claude-haiku-5-5 | 1 | 42.258 | 5.704 | 24.162 | 0,02 | 0,04 |
 
@@ -48,10 +48,10 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 
 | Proyecto | Tareas | Pasarela (USD) | OpenCode Go (USD) | Total (USD) | A precio completo (USD) | Última tarea |
 | --- | --- | --- | --- | --- | --- | --- |
+| Clínicas eval 1 | 15 | 13,07* | 5,31* | 18,38* | 21,90* | 11-12-2026 10:40 |
 | Clínicas SOL-SOL 1 | 8 | 14,13* | — | 14,13* | 17,31* | 04-12-2026 10:14 |
 | Clínicas SOL-SOL 3 | 1 | 0,79 | — | 0,79 | 1,32 | 04-12-2026 09:38 |
 | Clínicas SOL-SOL 2 | 1 | 0,84 | — | 0,84 | 1,36 | 04-12-2026 09:32 |
-| Clínicas eval 1 | 8 | 10,22* | 4,02* | 14,24* | 16,27* | 02-12-2026 13:26 |
 | Clínicas eval 3 | 1 | 0,59 | 0,32 | 0,91 | 1,33 | 01-12-2026 11:20 |
 | Clínicas eval 2 | 1 | 0,60 | 0,39 | 0,99 | 1,35 | 01-12-2026 11:13 |
 | PURE · sprat (evaluación 2) | 3 | 1,26 | 0,55 | 1,81 | 2,55 | 26-11-2026 12:18 |
@@ -79,6 +79,55 @@ Lo gastado en cada ventana, por modelo (en dólares de su límite, con el descue
 ## 4. Cada tarea, por proyecto
 
 De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuenta también los intentos repetidos.
+
+### Clínicas eval 1
+
+| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11-12-2026 10:40 | Nuevo arbitraje (catálogo) (`9b5af3bc`) | válido | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 250.973* | 55.887* | 1,06* |
+| | **Total de la tarea** | | | | | 1 | **250.973*** | **55.887*** | **1,06*** |
+| 11-12-2026 10:36 | Nuevo arbitraje (catálogo) (`16eae757`) | válido | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 251.435* | 59.149* | 1,09* |
+| | **Total de la tarea** | | | | | 1 | **251.435*** | **59.149*** | **1,09*** |
+| 11-12-2026 10:34 | Nuevo arbitraje (preguntas) (`30c1ca71`) | válido | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 277.744 | 20.468 | 0,36 |
+| | **Total de la tarea** | | | | | 1 | **277.744** | **20.468** | **0,36** |
+| 11-12-2026 10:31 | Nuevo arbitraje (preguntas) (`e2e1a641`) | válido | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 225.995 | 19.034 | 0,34 |
+| | **Total de la tarea** | | | | | 1 | **225.995** | **19.034** | **0,34** |
+| 11-12-2026 10:27 | Nuevo arbitraje (preguntas) (`02025c8a`) | válido | Árbitro | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 117.497 | 25.162 | 0,36 |
+| | **Total de la tarea** | | | | | 1 | **117.497** | **25.162** | **0,36** |
+| 11-12-2026 10:22 | Nuevo arbitraje (preguntas) (`f1f1af1b`) | válido | Árbitro | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 261.523 | 28.008 | 0,47 |
+| | **Total de la tarea** | | | | | 1 | **261.523** | **28.008** | **0,47** |
+| 11-12-2026 10:17 | Nuevo arbitraje (preguntas) (`da783943`) | válido | Árbitro | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 262.329 | 26.238 | 0,46 |
+| | **Total de la tarea** | | | | | 1 | **262.329** | **26.238** | **0,46** |
+| 02-12-2026 13:26 | Backlog (`752277fb`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 116.802 | 27.950 | 0,40 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 441.310 | 43.303 | 0,66 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 87.286* | 49.893* | 0,67* |
+| | **Total de la tarea** | | | | | 3 | **645.398*** | **121.146*** | **1,74*** |
+| 02-12-2026 12:39 | Backlog (`ec8fd756`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.433 | 29.035 | 0,42 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 367.369* | 79.481* | 1,53* |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 103.176* | 47.966* | 0,69* |
+| | **Total de la tarea** | | | | | 3 | **588.978*** | **156.482*** | **2,63*** |
+| 02-12-2026 12:26 | Backlog (`50a9c3f9`) | válido, 1 repetición | A | SS - GPT-6-SOL | pasarela | 1 | 99.641 | 31.853 | 0,45 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 2 | 327.144* | 28.564* | 0,88* |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 87.119* | 49.658* | 0,67* |
+| | **Total de la tarea** | | | | | 4 | **513.904*** | **110.075*** | **1,99*** |
+| 01-12-2026 16:33 | Catálogo (`96d27a29`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.289 | 27.300 | 0,42 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 470.680* | 60.796* | 1,55* |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 133.046* | 35.140* | 0,62* |
+| | **Total de la tarea** | | | | | 3 | **722.015*** | **123.236*** | **2,58*** |
+| 01-12-2026 11:44 | Catálogo (`960e38f6`) | válido, 1 repetición | A | SS - GPT-6-SOL | pasarela | 1 | 119.441 | 28.276 | 0,43 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 298.239* | 58.748* | 1,18* |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 2 | 123.730* | 30.729* | 0,51* |
+| | **Total de la tarea** | | | | | 4 | **541.410*** | **117.753*** | **2,12*** |
+| 01-12-2026 11:32 | Catálogo (`5356c2b1`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.860 | 26.945 | 0,41 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 201.315* | 60.226* | 1,00* |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 86.254* | 32.356* | 0,50* |
+| | **Total de la tarea** | | | | | 3 | **406.429*** | **119.527*** | **1,91*** |
+| 01-12-2026 11:27 | Sugerencias de respuesta (`1119c84f`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 153.727 | 18.588 | 0,31 |
+| | **Total de la tarea** | | | | | 1 | **153.727** | **18.588** | **0,31** |
+| 01-12-2026 11:05 | Preguntas (`98c7e811`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 79.599 | 14.739 | 0,24 |
+|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 205.569 | 20.286 | 0,34 |
+|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 159.516 | 21.712 | 0,37 |
+| | **Total de la tarea** | | | | | 3 | **444.684** | **56.737** | **0,95** |
 
 ### Clínicas SOL-SOL 1
 
@@ -132,41 +181,6 @@ De la más reciente a la más antigua. Una fila por papel; «Ejecuciones» cuent
 |  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 175.722 | 19.129 | 0,32 |
 |  | |  | B | SS - GPT-6-SOL | pasarela | 1 | 125.697 | 14.795 | 0,25 |
 | | **Total de la tarea** | | | | | 3 | **425.991** | **50.620** | **0,84** |
-
-### Clínicas eval 1
-
-| Fecha | Tarea | Resultado | Papel | Modelo | Proveedor | Ejecuciones | Tokens de entrada | Tokens de salida | Coste (USD) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02-12-2026 13:26 | Backlog (`752277fb`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 116.802 | 27.950 | 0,40 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 441.310 | 43.303 | 0,66 |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 87.286* | 49.893* | 0,67* |
-| | **Total de la tarea** | | | | | 3 | **645.398*** | **121.146*** | **1,74*** |
-| 02-12-2026 12:39 | Backlog (`ec8fd756`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.433 | 29.035 | 0,42 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 367.369* | 79.481* | 1,53* |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 103.176* | 47.966* | 0,69* |
-| | **Total de la tarea** | | | | | 3 | **588.978*** | **156.482*** | **2,63*** |
-| 02-12-2026 12:26 | Backlog (`50a9c3f9`) | válido, 1 repetición | A | SS - GPT-6-SOL | pasarela | 1 | 99.641 | 31.853 | 0,45 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 2 | 327.144* | 28.564* | 0,88* |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 87.119* | 49.658* | 0,67* |
-| | **Total de la tarea** | | | | | 4 | **513.904*** | **110.075*** | **1,99*** |
-| 01-12-2026 16:33 | Catálogo (`96d27a29`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.289 | 27.300 | 0,42 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 470.680* | 60.796* | 1,55* |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 133.046* | 35.140* | 0,62* |
-| | **Total de la tarea** | | | | | 3 | **722.015*** | **123.236*** | **2,58*** |
-| 01-12-2026 11:44 | Catálogo (`960e38f6`) | válido, 1 repetición | A | SS - GPT-6-SOL | pasarela | 1 | 119.441 | 28.276 | 0,43 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 298.239* | 58.748* | 1,18* |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 2 | 123.730* | 30.729* | 0,51* |
-| | **Total de la tarea** | | | | | 4 | **541.410*** | **117.753*** | **2,12*** |
-| 01-12-2026 11:32 | Catálogo (`5356c2b1`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 118.860 | 26.945 | 0,41 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 201.315* | 60.226* | 1,00* |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 86.254* | 32.356* | 0,50* |
-| | **Total de la tarea** | | | | | 3 | **406.429*** | **119.527*** | **1,91*** |
-| 01-12-2026 11:27 | Sugerencias de respuesta (`1119c84f`) | válido | Sugerencias | SS - GPT-6-SOL | pasarela | 1 | 153.727 | 18.588 | 0,31 |
-| | **Total de la tarea** | | | | | 1 | **153.727** | **18.588** | **0,31** |
-| 01-12-2026 11:05 | Preguntas (`98c7e811`) | válido | A | SS - GPT-6-SOL | pasarela | 1 | 79.599 | 14.739 | 0,24 |
-|  | |  | Árbitro | SS - GPT-6-SOL | pasarela | 1 | 205.569 | 20.286 | 0,34 |
-|  | |  | B | kimi-k3.1-pro | OpenCode Go (suscripción) | 1 | 159.516 | 21.712 | 0,37 |
-| | **Total de la tarea** | | | | | 3 | **444.684** | **56.737** | **0,95** |
 
 ### Clínicas eval 3
 
