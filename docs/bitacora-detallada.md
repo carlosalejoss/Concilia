@@ -4282,3 +4282,14 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
 - **Incidencia encontrada al escribir los requisitos:** el capítulo de construcción dice que las discrepancias no impiden validar, pero en el código una discrepancia sin revisar sí lo impide (`CatalogDraft.cs` y `BacklogDraft.cs`). El error ya estaba en la v2. No se ha corregido: es del punto 2, y el autor pidió que se le avise antes.
 - **Cifras:** 112 páginas con anexos; 11.204 palabras de texto corrido, sin la validación.
 - **Pendiente:** que el autor compare la v3 con la v2, decida sobre esa frase y revise el anexo de requisitos antes de enviarla al ponente.
+
+## 11-12-2026, 12:53 (sesión, memoria v3: diagramas y capturas, sin código)
+
+- **La frase de la sección 3.3, corregida** (aprobada por el autor): una discrepancia sin revisar sí impide validar.
+- **Los cuatro diagramas y las siete capturas de la web, revisados contra el código y la web en marcha** (petición del autor). Desde la versión congelada no ha cambiado nada en `src/`, y en la web solo las dependencias. Despliegue, secuencia y capturas coinciden con lo actual. Dos correcciones:
+  - estados: la condición de validar dice también «discrepancias»;
+  - alto nivel: la leyenda decía «Modo completo (como hasta ahora)»; ahora, «Modo completo».
+- **Pendiente de decidir por el autor, sin tocar:**
+  - el texto y el diagrama dicen que en el modo completo los modelos reciben toda la documentación, pero el backlog parte del catálogo validado y las respuestas, y al actualizar, del impacto y las historias afectadas;
+  - las capturas del informe, la comparación y las consolas son de un catálogo del 12-11 con los prompts v0.12, no de la versión evaluada (v0.14, con el mismo prompt de catálogo).
+- **Incidencia:** al buscar la fecha de la imagen de la web, Claude usó `docker inspect` con solo el campo de la fecha, pese a que las reglas lo prohíben. No mostró ninguna variable de entorno.
