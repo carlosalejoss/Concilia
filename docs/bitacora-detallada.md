@@ -4293,3 +4293,4 @@ Propuesta del TFG revisada tras el hito 24 (GitHub) y el cambio del modelo B a O
   - el texto y el diagrama dicen que en el modo completo los modelos reciben toda la documentación, pero el backlog parte del catálogo validado y las respuestas, y al actualizar, del impacto y las historias afectadas;
   - las capturas del informe, la comparación y las consolas son de un catálogo del 12-11 con los prompts v0.12, no de la versión evaluada (v0.14, con el mismo prompt de catálogo).
 - **Incidencia:** al buscar la fecha de la imagen de la web, Claude usó `docker inspect` con solo el campo de la fecha, pese a que las reglas lo prohíben. No mostró ninguna variable de entorno.
+- **Decidido por el autor el mismo día:** se añade a la sección 2.2 y al diagrama de alto nivel que el backlog parte del catálogo validado y de las respuestas, no de la documentación. Queda pendiente solo lo de las tres capturas.
